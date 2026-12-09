@@ -23,9 +23,9 @@ Python の標準ライブラリだけで動きます（追加インストール�
 
 ## 公開までの手順
 
-1. GitHub で新しいリポジトリ（例: `equal-love-site`、Public）を作り、このフォルダの中身をすべてアップロードする。
+1. GitHub で新しいリポジトリ（例: `ikonoijoy`、Public）を作り、このフォルダの中身をすべてアップロードする。
 2. リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `/docs` にする。
-   数分後に `https://ユーザー名.github.io/equal-love-site/` で公開されます。
+   数分後に `https://ユーザー名.github.io/ikonoijoy/` で公開されます。
 3. `config.json` の `site_url` を、手順2で公開されたURLに書き換える。
 4. **Actions** タブで「update」を開き、「Run workflow」で一度手動で動かして、正しく動くか確かめる。
    以後は30分ごとに自動で動きます。
