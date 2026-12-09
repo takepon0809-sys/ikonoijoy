@@ -20,12 +20,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;900&display=swap">
-<link rel="stylesheet" href="../style.css?v=6a8a55a9">
+<link rel="stylesheet" href="../style.css?v=263f7562">
 </head>
 <body>
 <header><div class="wrap head">
   <a class="logo" href="../">今日の<span>イコノイジョイ</span><small>非公式ファンサイト</small></a>
-  <nav><a href="../">今日・これから</a><a href="../equal-love/">=LOVE</a><a href="../not-equal-me/">≠ME</a><a href="../nearly-equal-joy/">≒JOY</a><a href="../members/">メンバー別</a><a href="../archive/">過去の予定</a></nav>
+  <nav><a class="nt" href="../">今日・これから</a><a class="nt ng-equal-love" href="../equal-love/">=LOVE</a><a class="nt ng-not-equal-me" href="../not-equal-me/">≠ME</a><a class="nt ng-nearly-equal-joy" href="../nearly-equal-joy/">≒JOY</a><a class="nt" href="../members/">メンバー別</a><a class="nt" href="../archive/">過去の予定</a></nav>
 </div></header>
 
 <div class="wrap today-wrap"><section class="card today" id="today"><div class="today-head"><span class="today-label">TODAY</span><b>12/9</b><span class="wd">(水)</span></div><p class="today-count">今日は <b>4件</b> の予定があります</p><a class="tev" href="https://not-equal-me.jp/schedule/detail/8393" target="_blank" rel="noopener" data-groups="not-equal-me" data-members="林澪花 宮野陽菜 吉野心春"><span class="ttime">05:25</span><div><span class="tag tv">TV</span><div class="t">フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春</div><div class="m">林澪花・宮野陽菜・吉野心春</div></div></a><a class="tev" href="https://not-equal-me.jp/schedule/detail/8113" target="_blank" rel="noopener" data-groups="not-equal-me" data-members=""><span class="ttime">18:30</span><div><span class="tag tv">TV</span><div class="t">フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME</div><div class="m">〜21:54 ／ ≠ME</div></div></a><a class="tev" href="https://not-equal-me.jp/schedule/detail/7391" target="_blank" rel="noopener" data-groups="not-equal-me" data-members="櫻井もも"><span class="ttime">終日</span><div><span class="tag tv">TV</span><div class="t">BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも</div><div class="m">櫻井もも</div></div></a><a class="tev" href="https://not-equal-me.jp/schedule/detail/6288" target="_blank" rel="noopener" data-groups="not-equal-me" data-members=""><span class="ttime">終日</span><div><span class="tag radio">ラジオ</span><div class="t">mellow-fan・ABCラジオ「ノイミーステーション」</div><div class="m">毎週水曜日25:00〜26:00 ／ ≠ME</div></div></a><p class="today-none-filter hidden">選んだ条件の今日の予定はありません</p><div class="share" data-text="今日 12/9(水) のノイミーは4件📺
@@ -75,6 +75,15 @@
 <footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
 最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; 2026 今日のイコノイジョイ（非公式ファンサイト）</footer>
 <script>
+// 今いるページのタブに色を付ける（トップは完全一致、ほかは配下も含む）
+(function () {
+  var here = location.pathname.replace(/index\.html$/, ''), best = null;
+  document.querySelectorAll('nav .nt').forEach(function (a) {
+    var p = new URL(a.href, location.href).pathname.replace(/index\.html$/, '');
+    if (here === p || (here.indexOf(p) === 0 && (!best || p.length > best.p.length))) best = { a: a, p: p };
+  });
+  if (best) { best.a.classList.add('on'); }
+})();
 // シェアボタン
 document.querySelectorAll('.share').forEach(function (box) {
   var text = box.dataset.text, url = box.dataset.url;
