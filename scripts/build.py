@@ -350,7 +350,10 @@ def main():
         "TITLE": e(title), "ADSENSE_HEAD": adsense_head, "YEAR": str(today.year),
         "CSSV": hashlib.md5(css.encode()).hexdigest()[:8],
         "UPDATED": f"{updated.month}/{updated.day} {updated:%H:%M}",
-        "X": x_html(cfg), "AD": ad_html(cfg),
+        "X": x_html(cfg), "AD": ad_html(cfg), "SITE": e(site),
+        "SITE_SHARE": share_html(
+            f"=LOVE（イコールラブ）の今日の予定・出演情報がひと目でわかる非公式ファンサイト「{title}」"
+            "\n#イコラブ #イコールラブ", site),
     }
 
     def page(rel_path, root, page_title, desc, body):
@@ -473,6 +476,11 @@ def main():
                + "".join(f"<url><loc>{e(u)}</loc><lastmod>{today.isoformat()}</lastmod></url>\n"
                          for u in urls) + "</urlset>\n")
     write_page("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n")
+    # 画像（シェア用カード・アイコン）
+    for name in ("ogp.png", "apple-touch-icon.png"):
+        src = os.path.join(ROOT, "scripts", "assets", name)
+        with open(src, "rb") as fi, open(os.path.join(DOCS_DIR, name), "wb") as fo:
+            fo.write(fi.read())
     # GitHub Pages で Jekyll 処理をさせない
     open(os.path.join(DOCS_DIR, ".nojekyll"), "w").close()
     print(f"built {len(urls)} pages")
