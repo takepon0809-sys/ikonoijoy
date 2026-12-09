@@ -1,0 +1,41 @@
+name: update
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # 30分ごと（GitHub 側の都合で数分〜十数分遅れることがあります）
+  workflow_dispatch:         # 手動実行ボタン
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 情報を集める
+        run: python scripts/collect.py
+      - name: サイトを作る
+        run: python scripts/build.py
+      - name: X に投稿する
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: python scripts/post_x.py
+      - name: 変更を保存する
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add docs state
+          git diff --cached --quiet || git commit -m "自動更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
+          git push

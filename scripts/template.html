@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}（非公式）｜今週のTV・ラジオ・ライブ予定</title>
+<meta name="description" content="=LOVE（イコールラブ）とメンバーのTV・ラジオ・雑誌・ライブ予定を公式情報から自動でまとめている非公式ファンサイトです。">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta property="og:title" content="{{TITLE}}（非公式）">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{SITE_URL}}">
+{{ADSENSE_HEAD}}
+<style>
+  :root{
+    --bg:#fdf8fa; --card:#fff; --ink:#2b2430; --sub:#7a6f7f; --line:#efe3ea;
+    --accent:#e4578f; --accent-soft:#fde7f0; --mint:#3aa99f; --mint-soft:#e3f5f3;
+    --amber:#c98a12; --amber-soft:#fbf1dc;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic","IPAPGothic",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  header{background:var(--card);border-bottom:1px solid var(--line)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .head{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:bold;font-size:20px}
+  .logo span{color:var(--accent)}
+  .logo small{font-size:11px;color:var(--sub);font-weight:normal;margin-left:8px;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+  nav a{color:var(--sub);font-size:14px;margin-left:20px}
+  nav a:hover{color:var(--accent)}
+  .hero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:28px 0}
+  .hero h1{margin:0 0 4px;font-size:24px}
+  .hero p{margin:0;color:var(--sub);font-size:14px}
+  .updated{display:inline-block;margin-top:10px;font-size:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--sub)}
+  .updated b{color:var(--mint)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+  .chip{font:inherit;font-size:13px;padding:5px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);cursor:pointer}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  main.wrap{display:grid;grid-template-columns:1fr 320px;gap:24px;padding-top:24px;padding-bottom:40px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:24px}
+  .card h2{font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+  .card h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .day{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:84px 1fr;gap:12px}
+  .day:first-of-type{border-top:none}
+  .day.hidden{display:none}
+  .date{text-align:center}
+  .date b{display:block;font-size:22px;line-height:1.1}
+  .date span{font-size:12px;color:var(--sub)}
+  .date.today b,.date.today span{color:var(--accent)}
+  .ev{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-radius:8px}
+  .ev:hover .t{color:var(--accent)}
+  .hidden{display:none!important}
+  .tag{flex:none;font-size:11px;padding:2px 8px;border-radius:4px;font-weight:bold;margin-top:2px;min-width:44px;text-align:center}
+  .tv{background:var(--accent-soft);color:var(--accent)}
+  .radio{background:var(--mint-soft);color:var(--mint)}
+  .magazine,.release{background:var(--amber-soft);color:var(--amber)}
+  .live{background:#ece8fb;color:#6a55c9}
+  .stream{background:#e6f0fb;color:#3871b8}
+  .ev .t{font-size:14px}
+  .ev .m{font-size:12px;color:var(--sub)}
+  .news ul{margin:0;padding:0}
+  .news li{list-style:none;border-top:1px solid var(--line);padding:10px 0;font-size:14px;display:flex;gap:10px;align-items:flex-start}
+  .news li:first-child{border-top:none}
+  .news li a:hover{color:var(--accent)}
+  .src{flex:none;font-size:11px;color:var(--sub);width:72px;line-height:1.4}
+  .new{flex:none;color:var(--accent);font-size:11px;font-weight:bold}
+  .pr{font-size:10px;border:1px solid var(--sub);color:var(--sub);border-radius:3px;padding:0 4px;margin-left:auto;font-weight:normal}
+  .item{padding:10px 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:none}
+  .item .t{font-size:13px;font-weight:bold;display:block}
+  .item .m{font-size:12px;color:var(--sub)}
+  .btns{display:flex;gap:6px;margin-top:6px}
+  .btn{font-size:11px;padding:3px 10px;border-radius:6px;color:#fff}
+  .amz{background:#232f3e}.rkt{background:#bf0000}
+  .x-cta{background:#111;color:#fff;border:none}
+  .x-cta p{font-size:13px;color:#ccc;margin:0 0 12px}
+  .x-cta .follow{display:block;text-align:center;background:#fff;color:#111;border-radius:999px;padding:8px;font-weight:bold;font-size:14px}
+  .ad{margin-bottom:24px}
+  .links a{display:block;font-size:13px;padding:6px 0;border-top:1px solid var(--line)}
+  .links a:first-of-type{border-top:none}
+  .links a:hover{color:var(--accent)}
+  .empty{color:var(--sub);font-size:14px}
+  footer{border-top:1px solid var(--line);background:#fff;font-size:12px;color:var(--sub);padding:18px 0;text-align:center}
+  @media (max-width:760px){
+    main.wrap{grid-template-columns:1fr}
+    nav{display:none}
+    .hero h1{font-size:20px}
+    .wrap{padding:0 12px}
+    .card{padding:14px 14px}
+    .day{grid-template-columns:52px 1fr;gap:8px}
+    .date span{font-size:11px}
+    .tag{min-width:38px;padding:2px 4px}
+    .src{width:54px}
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+  <div class="logo"><span>=LOVE</span> スケジュール<small>非公式ファンサイト</small></div>
+  <nav><a href="#schedule">スケジュール</a><a href="#news">新着ニュース</a><a href="#releases">発売情報</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>今後2週間の出演・イベント予定</h1>
+  <p>公式サイトと公式YouTubeの更新を自動でチェックしてまとめています</p>
+  <span class="updated">最終チェック <b>{{UPDATED}}</b>（30分ごとに自動更新）</span>
+  <div class="chips"><button class="chip on" data-m="">全員</button>{{CHIPS}}</div>
+</div></section>
+
+<main class="wrap">
+  <div>
+    <div class="card" id="schedule">
+      <h2><span class="dot"></span>スケジュール</h2>
+      {{SCHEDULE}}
+    </div>
+    <div class="card news" id="news">
+      <h2><span class="dot" style="background:var(--mint)"></span>新着ニュース・動画（自動取得）</h2>
+      <ul>{{NEWS}}</ul>
+    </div>
+  </div>
+  <aside>
+    <div id="releases">{{RELEASES}}</div>
+    {{X}}
+    {{AD}}
+    <div class="card links">
+      <h2><span class="dot" style="background:var(--sub)"></span>公式リンク</h2>
+      <a href="https://equal-love.jp/" target="_blank" rel="noopener">公式サイト</a>
+      <a href="https://equal-love.jp/schedule" target="_blank" rel="noopener">公式スケジュール</a>
+      <a href="https://www.youtube.com/channel/UCv7VutirxDn3RWIJXI68n_A" target="_blank" rel="noopener">公式YouTube</a>
+      <a href="https://x.com/equal_love_12" target="_blank" rel="noopener">公式X</a>
+      <a href="https://store.plusmember.jp/equallove/" target="_blank" rel="noopener">公式ショップ</a>
+    </div>
+  </aside>
+</main>
+<footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
+最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; {{YEAR}} 非公式ファンサイト</footer>
+<script>
+// メンバーで絞り込み
+document.querySelectorAll('.chip').forEach(function (c) {
+  c.addEventListener('click', function () {
+    document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === c); });
+    var m = c.dataset.m;
+    document.querySelectorAll('[data-members]').forEach(function (el) {
+      var list = el.dataset.members.split(' ');
+      el.classList.toggle('hidden', !!m && list.indexOf(m) < 0);
+    });
+    document.querySelectorAll('.day').forEach(function (d) {
+      d.classList.toggle('hidden', !d.querySelector('.ev:not(.hidden)'));
+    });
+    var rel = document.querySelector('#releases .card');
+    if (rel) rel.classList.toggle('hidden', !rel.querySelector('.item:not(.hidden)'));
+  });
+});
+</script>
+</body>
+</html>
