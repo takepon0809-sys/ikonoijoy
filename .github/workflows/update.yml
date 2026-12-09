@@ -38,4 +38,5 @@ jobs:
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add docs state
           git diff --cached --quiet || git commit -m "自動更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
-          git push
+          # 手動の変更と重なって push できないときは、次回の実行に任せる
+          git push || echo "他の更新と重なったため、今回の保存はスキップしました（次回の実行で反映されます）"

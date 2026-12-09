@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://takepon0809-sys.github.io/equal-love-site/sitemap.xml

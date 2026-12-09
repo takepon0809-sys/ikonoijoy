@@ -1,4 +1,5 @@
 """state/data.json から docs/index.html（公開するページ）を作る。"""
+import hashlib
 import html
 import json
 import os
@@ -138,15 +139,15 @@ def today_html(data, today):
     return f'<section class="card today" id="today">{head}{body}</section>'
 
 
-def schedule_html(data, today):
+def schedule_html(data, today, span=SCHEDULE_DAYS):
     days = {}
     for s in data["schedule"]:
         d = date.fromisoformat(s["date"])
         # 今日の分は上の「今日の予定」に出すので、ここは明日から
-        if today < d <= today + timedelta(days=SCHEDULE_DAYS):
+        if today < d <= today + timedelta(days=span):
             days.setdefault(d, []).append(s)
     if not days:
-        return '<p class="empty">この先2週間の予定はまだ発表されていません</p>'
+        return '<p class="empty">この先の予定はまだ発表されていません</p>'
     rows = []
     for d in sorted(days):
         evs = []
@@ -167,8 +168,10 @@ def schedule_html(data, today):
     return "".join(rows)
 
 
-def news_html(data, now):
-    items = sorted(data["news"] + data["youtube"], key=lambda x: x["date"], reverse=True)[:14]
+def news_html(data, now, limit=14):
+    items = sorted(data["news"] + data["youtube"], key=lambda x: x["date"], reverse=True)[:limit]
+    if not items:
+        return '<li class="empty">最近のニュース・動画はありません</li>'
     out = []
     recent = (now.date() - timedelta(days=2)).isoformat()
     for n in items:
@@ -215,39 +218,146 @@ def ad_html(cfg):
             '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>')
 
 
+def for_member(data, name):
+    """そのメンバーの分だけに絞ったデータ。予定はグループでの出演も含める。"""
+    d = dict(data)
+    d["schedule"] = [x for x in data["schedule"]
+                     if name in x["members"] or "グループ" in x["members"]]
+    d["news"] = [x for x in data["news"] if name in x["members"]]
+    d["youtube"] = [x for x in data["youtube"] if name in x["members"]]
+    return d
+
+
+def next_solo(data, name, today):
+    """そのメンバー個人の、今日以降で一番近い予定。"""
+    items = sorted((x for x in data["schedule"]
+                    if name in x["members"] and x["date"] >= today.isoformat()),
+                   key=lambda x: (x["date"], x.get("time") or "99"))
+    return items[0] if items else None
+
+
+def profiles_by_name(data):
+    ps = {p["name"]: p for p in data.get("profiles", [])}
+    # プロフィールが取れていなくてもページは作れるようにする
+    return {m: ps.get(m, {"name": m, "yomi": "", "slug": "", "profile": "", "links": []})
+            for m in MEMBERS}
+
+
+def slug_of(p):
+    return p["slug"] or f"m{MEMBERS.index(p['name']) + 1}"
+
+
+def read_tpl(name):
+    with open(os.path.join(ROOT, "scripts", name), encoding="utf-8") as f:
+        return f.read()
+
+
+def fill(tpl, values):
+    for k, v in values.items():
+        tpl = tpl.replace("{{" + k + "}}", v)
+    return tpl
+
+
+def write_page(rel_path, html_text):
+    path = os.path.join(DOCS_DIR, rel_path)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(html_text)
+
+
 def main():
     cfg = load_config()
     data = load_json("data.json", None)
     now = now_jst()
     today = now.date()
     updated = datetime.fromisoformat(data["updated_at"])
-    chips = "".join(f'<button class="chip" data-m="{e(m)}">{e(m)}</button>'
-                    for m in ["グループ"] + MEMBERS)
+    site = cfg["site_url"].rstrip("/") + "/"
+    title = cfg["site_title"]
+    css = read_tpl("style.css")
     adsense_head = ""
     if cfg.get("adsense_client"):
         adsense_head = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/'
                         f'adsbygoogle.js?client={e(cfg["adsense_client"])}" crossorigin="anonymous"></script>')
-    with open(os.path.join(ROOT, "scripts", "template.html"), encoding="utf-8") as f:
-        tpl = f.read()
-    page = (tpl
-            .replace("{{TITLE}}", e(cfg["site_title"]))
-            .replace("{{SITE_URL}}", e(cfg["site_url"]))
-            .replace("{{ADSENSE_HEAD}}", adsense_head)
-            .replace("{{UPDATED}}", f"{updated.month}/{updated.day} {updated:%H:%M}")
-            .replace("{{CHIPS}}", chips)
-            .replace("{{TODAY}}", today_html(data, today))
-            .replace("{{SCHEDULE}}", schedule_html(data, today))
-            .replace("{{NEWS}}", news_html(data, now))
-            .replace("{{RELEASES}}", releases_html(data, today, cfg))
-            .replace("{{X}}", x_html(cfg))
-            .replace("{{AD}}", ad_html(cfg))
-            .replace("{{YEAR}}", str(today.year)))
-    os.makedirs(DOCS_DIR, exist_ok=True)
-    with open(os.path.join(DOCS_DIR, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page)
+    layout = read_tpl("layout.html")
+    common_vals = {
+        "TITLE": e(title), "ADSENSE_HEAD": adsense_head, "YEAR": str(today.year),
+        "CSSV": hashlib.md5(css.encode()).hexdigest()[:8],
+        "UPDATED": f"{updated.month}/{updated.day} {updated:%H:%M}",
+        "X": x_html(cfg), "AD": ad_html(cfg),
+    }
+
+    def page(rel_path, root, page_title, desc, body):
+        canonical = site + rel_path.replace("index.html", "")
+        # 本文を先に差し込んでから、本文内の {{ROOT}} なども含めて一度に置き換える
+        html_text = fill(layout.replace("{{BODY}}", body),
+                         {**common_vals, "ROOT": root, "PAGE_TITLE": e(page_title),
+                          "DESCRIPTION": e(desc), "CANONICAL": e(canonical)})
+        write_page(rel_path, html_text)
+        return canonical
+
+    urls = []
+    profiles = profiles_by_name(data)
+
+    # トップページ
+    chips = "".join(f'<button class="chip" data-m="{e(m)}">{e(m)}</button>'
+                    for m in ["グループ"] + MEMBERS)
+    body = fill(read_tpl("index_body.html"), {
+        "CHIPS": chips, "TODAY": today_html(data, today),
+        "SCHEDULE": schedule_html(data, today), "NEWS": news_html(data, now),
+        "RELEASES": releases_html(data, today, cfg)})
+    urls.append(page("index.html", "", f"{title}（非公式）｜=LOVE（イコールラブ）のTV・ラジオ・ライブ予定",
+                     "=LOVE（イコールラブ）とメンバーの今日の予定、TV・ラジオ・雑誌・ライブの出演情報を"
+                     "公式情報から自動でまとめている非公式ファンサイトです。", body))
+
+    # メンバー一覧
+    cards = []
+    for m in MEMBERS:
+        p = profiles[m]
+        nx = next_solo(data, m, today)
+        if nx:
+            d = date.fromisoformat(nx["date"])
+            when = "今日" if d == today else date_label(d)
+            nx_html = f'<div class="nx"><span>{when}</span>{e(nx["title"])}</div>'
+        else:
+            nx_html = '<div class="nx none">個人の予定はまだ発表されていません</div>'
+        cards.append(f'<a class="mcard" href="{slug_of(p)}/"><b>{e(m)}</b>'
+                     f'<small>{e(p["yomi"])}</small>{nx_html}</a>')
+    urls.append(page("members/index.html", "../", f"メンバー別の出演予定｜{title}（=LOVE 非公式）",
+                     "=LOVE（イコールラブ）メンバー10人それぞれの出演予定・最新ニュースのページ一覧です。",
+                     fill(read_tpl("members_index_body.html"), {"CARDS": "".join(cards)})))
+
+    # メンバーごとのページ
+    member_tpl = read_tpl("member_body.html")
+    for m in MEMBERS:
+        p = profiles[m]
+        md = for_member(data, m)
+        sns = []
+        if p["profile"]:
+            sns.append(f'<a class="main" href="{e(p["profile"])}" target="_blank" rel="noopener">公式プロフィール</a>')
+        sns += [f'<a href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["label"])}</a>'
+                for l in p["links"]]
+        others = "".join(f'<a href="../{slug_of(profiles[o])}/">{e(o)}</a>'
+                         for o in MEMBERS if o != m)
+        body = fill(member_tpl, {
+            "NAME": e(m), "YOMI": e(p["yomi"]), "SNS": "".join(sns),
+            "TODAY": today_html(md, today), "SCHEDULE": schedule_html(md, today, span=45),
+            "NEWS": news_html(md, now, limit=20), "RELEASES": releases_html(md, today, cfg),
+            "OTHERS": others})
+        urls.append(page(f"members/{slug_of(p)}/index.html", "../../",
+                         f"{m}の出演予定・スケジュール｜{title}（=LOVE 非公式）",
+                         f"=LOVE（イコールラブ）{m}のTV・ラジオ・雑誌・配信の出演予定と最新ニュースを"
+                         "公式情報から自動でまとめています（非公式ファンサイト）。", body))
+
+    # CSS・検索エンジン向けファイル
+    write_page("style.css", css)
+    write_page("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + "".join(f"<url><loc>{e(u)}</loc><lastmod>{today.isoformat()}</lastmod></url>\n"
+                         for u in urls) + "</urlset>\n")
+    write_page("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n")
     # GitHub Pages で Jekyll 処理をさせない
     open(os.path.join(DOCS_DIR, ".nojekyll"), "w").close()
-    print("built docs/index.html")
+    print(f"built {len(urls)} pages")
 
 
 if __name__ == "__main__":

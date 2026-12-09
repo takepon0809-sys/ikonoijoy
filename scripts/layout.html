@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{PAGE_TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{CANONICAL}}">
+<meta property="og:title" content="{{PAGE_TITLE}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{CANONICAL}}">
+{{ADSENSE_HEAD}}
+<link rel="stylesheet" href="{{ROOT}}style.css?v={{CSSV}}">
+</head>
+<body>
+<header><div class="wrap head">
+  <a class="logo" href="{{ROOT}}">今日の<span>イコラブ</span><small>非公式ファンサイト</small></a>
+  <nav><a href="{{ROOT}}">今日・これから</a><a href="{{ROOT}}members/">メンバー別</a><a href="{{ROOT}}#news">新着ニュース</a></nav>
+</div></header>
+
+{{BODY}}
+<footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
+最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; {{YEAR}} {{TITLE}}（非公式ファンサイト）</footer>
+<script>
+// メンバーで絞り込み
+document.querySelectorAll('.chip').forEach(function (c) {
+  c.addEventListener('click', function () {
+    document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === c); });
+    var m = c.dataset.m;
+    document.querySelectorAll('[data-members]').forEach(function (el) {
+      var list = el.dataset.members.split(' ');
+      el.classList.toggle('hidden', !!m && list.indexOf(m) < 0);
+    });
+    document.querySelectorAll('.day').forEach(function (d) {
+      d.classList.toggle('hidden', !d.querySelector('.ev:not(.hidden)'));
+    });
+    var tn = document.querySelector('.today-none-filter');
+    if (tn) tn.classList.toggle('hidden', !!document.querySelector('.tev:not(.hidden)'));
+    var rel = document.querySelector('#releases .card');
+    if (rel) rel.classList.toggle('hidden', !rel.querySelector('.item:not(.hidden)'));
+  });
+});
+</script>
+</body>
+</html>

@@ -1,5 +1,232 @@
 {
- "updated_at": "2026-12-09T19:02+09:00",
+ "updated_at": "2026-12-09T19:34+09:00",
+ "profiles": [
+  {
+   "name": "大谷映美里",
+   "yomi": "Otani Emiri",
+   "slug": "otani_emiri",
+   "profile": "https://equal-love.jp/feature/otani_emiri",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_EMIRI_OTANI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/otani_emiri"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/otani_emiri/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@equal_love_emiri"
+    }
+   ]
+  },
+  {
+   "name": "大場花菜",
+   "yomi": "Oba Hana",
+   "slug": "oba_hana",
+   "profile": "https://equal-love.jp/feature/oba_hana",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_HANA_OBA"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/hana_oba"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/oba_hana_?igshid=NTc4MTIwNjQ2YQ=="
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@equal_love_hana_"
+    },
+    {
+     "label": "ブログ",
+     "url": "https://ameblo.jp/equal-oba/"
+    }
+   ]
+  },
+  {
+   "name": "音嶋莉沙",
+   "yomi": "Otoshima Risa",
+   "slug": "otoshima_risa",
+   "profile": "https://equal-love.jp/feature/otoshima_risa",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_RISA_OTOSHIMA"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/otoshima_risa"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/otoshima_risa/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@equal_love_risa_"
+    }
+   ]
+  },
+  {
+   "name": "齋藤樹愛羅",
+   "yomi": "Saito Kiara",
+   "slug": "saito_kiara",
+   "profile": "https://equal-love.jp/feature/saito_kiara",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_KIARA_SAITO"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/saitou_kiara"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/saito_kiara_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@equal_love_kiara"
+    }
+   ]
+  },
+  {
+   "name": "佐々木舞香",
+   "yomi": "Sasaki Maika",
+   "slug": "sasaki_maika",
+   "profile": "https://equal-love.jp/feature/sasaki_maika",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_MAIKA_SASAKI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/sasaki_maika"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/maika_sasaki_"
+    }
+   ]
+  },
+  {
+   "name": "髙松瞳",
+   "yomi": "Takamatsu Hitomi",
+   "slug": "takamatsu_hitomi",
+   "profile": "https://equal-love.jp/feature/takamatsu_hitomi",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_HITOMI_TAKAMATSU"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/takamatsuhitomi"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/takamatsu__hitomi/"
+    }
+   ]
+  },
+  {
+   "name": "瀧脇笙古",
+   "yomi": "Takiwaki Shoko",
+   "slug": "takiwaki_shoko",
+   "profile": "https://equal-love.jp/feature/takiwaki_shoko",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_SHOKO_TAKIWAKI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/shoko_takiwaki"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/takiwaki_shoko_/"
+    }
+   ]
+  },
+  {
+   "name": "野口衣織",
+   "yomi": "Noguchi Iori",
+   "slug": "noguchi_iori",
+   "profile": "https://equal-love.jp/feature/noguchi_iori",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_IORI_NOGUCHI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/noguchi_iori"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/noguchi_iori_"
+    }
+   ]
+  },
+  {
+   "name": "諸橋沙夏",
+   "yomi": "Morohashi Sana",
+   "slug": "morohashi_sana",
+   "profile": "https://equal-love.jp/feature/morohashi_sana",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_SANA_MOROHASHI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/morohashi_sana"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/morohashi_sana/"
+    }
+   ]
+  },
+  {
+   "name": "山本杏奈",
+   "yomi": "Yamamoto Anna",
+   "slug": "yamamoto_anna",
+   "profile": "https://equal-love.jp/feature/yamamoto_anna",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/LOVE_ANNA_YAMAMOTO"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/yamamoto_anna_"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/yamamoto_anna_"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@equal_love_anna"
+    }
+   ]
+  }
+ ],
+ "profiles_date": "2026-12-09",
  "news": [
   {
    "id": "news-12524",

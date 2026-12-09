@@ -4,134 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>今日のイコラブ（非公式）｜=LOVE（イコールラブ）のTV・ラジオ・ライブ予定</title>
-<meta name="description" content="=LOVE（イコールラブ）とメンバーのTV・ラジオ・雑誌・ライブ予定を公式情報から自動でまとめている非公式ファンサイトです。">
+<meta name="description" content="=LOVE（イコールラブ）とメンバーの今日の予定、TV・ラジオ・雑誌・ライブの出演情報を公式情報から自動でまとめている非公式ファンサイトです。">
 <link rel="canonical" href="https://takepon0809-sys.github.io/equal-love-site/">
-<meta property="og:title" content="今日のイコラブ（非公式）">
+<meta property="og:title" content="今日のイコラブ（非公式）｜=LOVE（イコールラブ）のTV・ラジオ・ライブ予定">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://takepon0809-sys.github.io/equal-love-site/">
 
-<style>
-  :root{
-    --bg:#fdf8fa; --card:#fff; --ink:#2b2430; --sub:#7a6f7f; --line:#efe3ea;
-    --accent:#e4578f; --accent-soft:#fde7f0; --mint:#3aa99f; --mint-soft:#e3f5f3;
-    --amber:#c98a12; --amber-soft:#fbf1dc;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic","IPAPGothic",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  a{color:inherit;text-decoration:none}
-  header{background:var(--card);border-bottom:1px solid var(--line)}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-  .head{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-weight:bold;font-size:20px}
-  .logo span{color:var(--accent)}
-  .logo small{font-size:11px;color:var(--sub);font-weight:normal;margin-left:8px;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
-  nav a{color:var(--sub);font-size:14px;margin-left:20px}
-  nav a:hover{color:var(--accent)}
-  .hero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:24px 0;margin-top:20px}
-  .hero h1{margin:0 0 4px;font-size:24px}
-  .hero p{margin:0;color:var(--sub);font-size:14px}
-  .updated{display:inline-block;margin-top:10px;font-size:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--sub)}
-  .updated b{color:var(--mint)}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
-  .chip{font:inherit;font-size:13px;padding:5px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);cursor:pointer}
-  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
-  main.wrap{display:grid;grid-template-columns:1fr 320px;gap:24px;padding-top:24px;padding-bottom:40px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:24px}
-  .card h2{font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px}
-  .card h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
-  .day{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:84px 1fr;gap:12px}
-  .day:first-of-type{border-top:none}
-  .day.hidden{display:none}
-  .date{text-align:center}
-  .date b{display:block;font-size:22px;line-height:1.1}
-  .date span{font-size:12px;color:var(--sub)}
-  .date.today b,.date.today span{color:var(--accent)}
-  .ev{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-radius:8px}
-  .ev:hover .t{color:var(--accent)}
-  .hidden{display:none!important}
-  .tag{flex:none;font-size:11px;padding:2px 8px;border-radius:4px;font-weight:bold;margin-top:2px;min-width:44px;text-align:center}
-  .tv{background:var(--accent-soft);color:var(--accent)}
-  .radio{background:var(--mint-soft);color:var(--mint)}
-  .magazine,.release{background:var(--amber-soft);color:var(--amber)}
-  .live{background:#ece8fb;color:#6a55c9}
-  .stream{background:#e6f0fb;color:#3871b8}
-  .ev .t{font-size:14px}
-  .ev .m{font-size:12px;color:var(--sub)}
-  .news ul{margin:0;padding:0}
-  .news li{list-style:none;border-top:1px solid var(--line);padding:10px 0;font-size:14px;display:flex;gap:10px;align-items:flex-start}
-  .news li:first-child{border-top:none}
-  .news li a:hover{color:var(--accent)}
-  .src{flex:none;font-size:11px;color:var(--sub);width:72px;line-height:1.4}
-  .new{flex:none;color:var(--accent);font-size:11px;font-weight:bold}
-  .pr{font-size:10px;border:1px solid var(--sub);color:var(--sub);border-radius:3px;padding:0 4px;margin-left:auto;font-weight:normal}
-  .item{padding:10px 0;border-top:1px solid var(--line)}
-  .item:first-of-type{border-top:none}
-  .item .t{font-size:13px;font-weight:bold;display:block}
-  .item .m{font-size:12px;color:var(--sub)}
-  .btns{display:flex;gap:6px;margin-top:6px}
-  .btn{font-size:11px;padding:3px 10px;border-radius:6px;color:#fff}
-  .amz{background:#232f3e}.rkt{background:#bf0000}
-  .x-cta{background:#111;color:#fff;border:none}
-  .x-cta p{font-size:13px;color:#ccc;margin:0 0 12px}
-  .x-cta .follow{display:block;text-align:center;background:#fff;color:#111;border-radius:999px;padding:8px;font-weight:bold;font-size:14px}
-  .ad{margin-bottom:24px}
-  .links a{display:block;font-size:13px;padding:6px 0;border-top:1px solid var(--line)}
-  .links a:first-of-type{border-top:none}
-  .links a:hover{color:var(--accent)}
-  .empty{color:var(--sub);font-size:14px}
-  /* 今日の予定 */
-  .today-wrap{padding-top:20px}
-  .today-wrap .today{margin-bottom:0}
-  .today{border:2px solid var(--accent);background:linear-gradient(160deg,#fff 55%,#fdeef4);padding:20px 22px}
-  .today-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
-  .today-label{font-size:11px;font-weight:bold;letter-spacing:.1em;color:#fff;background:var(--accent);border-radius:4px;padding:2px 8px;align-self:center}
-  .today-head b{font-size:30px;line-height:1}
-  .today-head .wd{font-size:15px;color:var(--sub)}
-  .today-title{margin-left:auto;font-size:13px;color:var(--accent);font-weight:bold}
-  .today-count{font-size:13px;color:var(--sub);margin:0 0 6px}
-  .today-count b{color:var(--accent)}
-  .tev{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 0;border-top:1px dashed var(--line)}
-  .tev:first-of-type{border-top:none}
-  .tev:hover .t{color:var(--accent)}
-  .ttime{font-size:20px;font-weight:bold;color:var(--accent);line-height:1.3}
-  .tev .t{font-size:16px;font-weight:bold;margin-top:4px}
-  .tev .m{font-size:12px;color:var(--sub)}
-  .today-empty{font-size:16px;font-weight:bold;margin:8px 0 4px}
-  .today-none-filter{font-size:14px;color:var(--sub);margin:8px 0 0}
-  .next{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
-  .next-label{margin:0 0 6px;font-size:13px;color:var(--sub)}
-  .next-label b{color:var(--accent);font-size:15px}
-  .next ul{margin:0;padding-left:18px;font-size:14px}
-  .next li{margin:3px 0}
-  .next li a:hover{color:var(--accent)}
-  .next li.more{list-style:none;margin-left:-18px;color:var(--sub);font-size:12px}
-  footer{border-top:1px solid var(--line);background:#fff;font-size:12px;color:var(--sub);padding:18px 0;text-align:center}
-  @media (max-width:760px){
-    main.wrap{grid-template-columns:1fr}
-    nav{display:none}
-    .hero h1{font-size:20px}
-    .wrap{padding:0 12px}
-    .card{padding:14px 14px}
-    .day{grid-template-columns:52px 1fr;gap:8px}
-    .date span{font-size:11px}
-    .tag{min-width:38px;padding:2px 4px}
-    .tev{grid-template-columns:54px 1fr;gap:8px}
-    .ttime{font-size:17px}
-    .today{padding:16px}
-    .today-wrap{padding-top:12px}
-    .hero{padding:16px 0}
-    .hero h1{font-size:16px}
-    .hero p{display:none}
-    .chips{margin-top:12px;gap:6px}
-    .chip{font-size:12px;padding:4px 10px}
-    .src{width:54px}
-  }
-</style>
+<link rel="stylesheet" href="style.css?v=a19e4746">
 </head>
 <body>
 <header><div class="wrap head">
-  <div class="logo">今日の<span>イコラブ</span><small>非公式ファンサイト</small></div>
-  <nav><a href="#schedule">スケジュール</a><a href="#news">新着ニュース</a><a href="#releases">発売情報</a></nav>
+  <a class="logo" href="">今日の<span>イコラブ</span><small>非公式ファンサイト</small></a>
+  <nav><a href="">今日・これから</a><a href="members/">メンバー別</a><a href="#news">新着ニュース</a></nav>
 </div></header>
 
 <div class="wrap today-wrap"><section class="card today" id="today"><div class="today-head"><span class="today-label">TODAY</span><b>12/9</b><span class="wd">(水)</span></div><p class="today-empty">今日の予定はありません</p><div class="next"><p class="next-label">次の予定は <b>明日</b> 12/10(木)</p><ul><li><a href="https://equal-love.jp/schedule/detail/10506" target="_blank" rel="noopener">19:00 SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』</a></li></ul></div></section></div>
@@ -139,8 +23,9 @@
 <section class="hero"><div class="wrap">
   <h1>=LOVE の今日の予定と、これからの出演情報</h1>
   <p>公式サイトと公式YouTubeの更新を自動でチェックしてまとめています</p>
-  <span class="updated">最終チェック <b>12/9 19:02</b>（30分ごとに自動更新）</span>
+  <span class="updated">最終チェック <b>12/9 19:34</b>（30分ごとに自動更新）</span>
   <div class="chips"><button class="chip on" data-m="">全員</button><button class="chip" data-m="グループ">グループ</button><button class="chip" data-m="大谷映美里">大谷映美里</button><button class="chip" data-m="大場花菜">大場花菜</button><button class="chip" data-m="音嶋莉沙">音嶋莉沙</button><button class="chip" data-m="齋藤樹愛羅">齋藤樹愛羅</button><button class="chip" data-m="佐々木舞香">佐々木舞香</button><button class="chip" data-m="髙松瞳">髙松瞳</button><button class="chip" data-m="瀧脇笙古">瀧脇笙古</button><button class="chip" data-m="野口衣織">野口衣織</button><button class="chip" data-m="諸橋沙夏">諸橋沙夏</button><button class="chip" data-m="山本杏奈">山本杏奈</button></div>
+  <a class="to-members" href="members/">メンバーごとの専用ページはこちら ›</a>
 </div></section>
 
 <main class="wrap">
@@ -168,6 +53,7 @@
     </div>
   </aside>
 </main>
+
 <footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
 最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; 2026 今日のイコラブ（非公式ファンサイト）</footer>
 <script>

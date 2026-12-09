@@ -11,8 +11,9 @@
 
 | ファイル | 役割 |
 |---|---|
-| `scripts/collect.py` | 公式サイトのニュース・スケジュール（今月と来月）と、公式YouTubeのRSSを取得 |
-| `scripts/build.py` + `scripts/template.html` | 取得したデータから公開ページを作成 |
+| `scripts/collect.py` | 公式サイトのニュース・スケジュール（今月と来月）、メンバーの公式SNSリンク（1日1回）、公式YouTubeのRSSを取得 |
+| `scripts/build.py` | 取得したデータから公開ページ（トップ・メンバー一覧・メンバー別10ページ・sitemap.xml）を作成 |
+| `scripts/layout.html` / `index_body.html` / `member_body.html` / `members_index_body.html` / `style.css` | ページの見た目（共通部分・各ページの中身・デザイン） |
 | `scripts/post_x.py` | 新着を X に投稿（1回の実行で最大3件） |
 | `config.json` | サイトのURL、Xアカウント、アフィリエイトID、AdSense ID |
 | `state/` | 取得データと「既読」の記録（自動で更新・保存されます） |

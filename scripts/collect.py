@@ -128,6 +128,29 @@ def add_times(entries, today):
     save_json("details.json", cache)
 
 
+# ---------- メンバーのプロフィール（公式SNSへのリンク） ----------
+SNS_LABEL = {"x_twitter": "X", "instagram": "Instagram", "tiktok": "TikTok",
+             "showroom": "SHOWROOM", "ab": "ブログ"}
+
+
+def collect_profiles():
+    page = fetch(f"{BASE}/feature/profile")
+    members = []
+    for block in page.split('<a href="/feature/')[1:]:
+        slug = block.split('"', 1)[0]
+        m = re.search(r'<p class="name">(.*?)<span class="yomi">(.*?)</span>', block, re.S)
+        if not m:
+            continue
+        name = clean(m.group(1)).replace(" ", "").replace("　", "")
+        links = []
+        for cls, url in re.findall(r'<li class="([\w_]+)"><a href="([^"]+)"', block.split("</ul>")[0]):
+            if cls in SNS_LABEL:
+                links.append({"label": SNS_LABEL[cls], "url": url.strip()})
+        members.append({"name": name, "yomi": clean(m.group(2)).title(), "slug": slug,
+                        "profile": f"{BASE}/feature/{slug}", "links": links})
+    return members
+
+
 # ---------- YouTube ----------
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
@@ -170,8 +193,20 @@ def main():
         print("schedule failed:", ex)
         schedule = load_json("data.json", {}).get("schedule", [])
 
+    # プロフィールは1日1回だけ取り直す
+    old = load_json("data.json", {})
+    profiles = old.get("profiles", [])
+    if not profiles or old.get("profiles_date") != today.isoformat():
+        try:
+            polite_sleep()
+            profiles = collect_profiles() or profiles
+        except Exception as ex:
+            print("profiles failed:", ex)
+
     data = {
         "updated_at": now.isoformat(timespec="minutes"),
+        "profiles": profiles,
+        "profiles_date": today.isoformat() if profiles else "",
         "news": results["news"],
         "youtube": results["youtube"],
         "schedule": schedule,

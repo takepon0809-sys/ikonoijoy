@@ -1,16 +1,3 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{TITLE}}（非公式）｜=LOVE（イコールラブ）のTV・ラジオ・ライブ予定</title>
-<meta name="description" content="=LOVE（イコールラブ）とメンバーのTV・ラジオ・雑誌・ライブ予定を公式情報から自動でまとめている非公式ファンサイトです。">
-<link rel="canonical" href="{{SITE_URL}}">
-<meta property="og:title" content="{{TITLE}}（非公式）">
-<meta property="og:type" content="website">
-<meta property="og:url" content="{{SITE_URL}}">
-{{ADSENSE_HEAD}}
-<style>
   :root{
     --bg:#fdf8fa; --card:#fff; --ink:#2b2430; --sub:#7a6f7f; --line:#efe3ea;
     --accent:#e4578f; --accent-soft:#fde7f0; --mint:#3aa99f; --mint-soft:#e3f5f3;
@@ -126,69 +113,36 @@
     .chip{font-size:12px;padding:4px 10px}
     .src{width:54px}
   }
-</style>
-</head>
-<body>
-<header><div class="wrap head">
-  <div class="logo">今日の<span>イコラブ</span><small>非公式ファンサイト</small></div>
-  <nav><a href="#schedule">スケジュール</a><a href="#news">新着ニュース</a><a href="#releases">発売情報</a></nav>
-</div></header>
-
-<div class="wrap today-wrap">{{TODAY}}</div>
-
-<section class="hero"><div class="wrap">
-  <h1>=LOVE の今日の予定と、これからの出演情報</h1>
-  <p>公式サイトと公式YouTubeの更新を自動でチェックしてまとめています</p>
-  <span class="updated">最終チェック <b>{{UPDATED}}</b>（30分ごとに自動更新）</span>
-  <div class="chips"><button class="chip on" data-m="">全員</button>{{CHIPS}}</div>
-</div></section>
-
-<main class="wrap">
-  <div>
-    <div class="card" id="schedule">
-      <h2><span class="dot"></span>これからの予定（2週間）</h2>
-      {{SCHEDULE}}
-    </div>
-    <div class="card news" id="news">
-      <h2><span class="dot" style="background:var(--mint)"></span>新着ニュース・動画（自動取得）</h2>
-      <ul>{{NEWS}}</ul>
-    </div>
-  </div>
-  <aside>
-    <div id="releases">{{RELEASES}}</div>
-    {{X}}
-    {{AD}}
-    <div class="card links">
-      <h2><span class="dot" style="background:var(--sub)"></span>公式リンク</h2>
-      <a href="https://equal-love.jp/" target="_blank" rel="noopener">公式サイト</a>
-      <a href="https://equal-love.jp/schedule" target="_blank" rel="noopener">公式スケジュール</a>
-      <a href="https://www.youtube.com/channel/UCv7VutirxDn3RWIJXI68n_A" target="_blank" rel="noopener">公式YouTube</a>
-      <a href="https://x.com/equal_love_12" target="_blank" rel="noopener">公式X</a>
-      <a href="https://store.plusmember.jp/equallove/" target="_blank" rel="noopener">公式ショップ</a>
-    </div>
-  </aside>
-</main>
-<footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
-最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; {{YEAR}} {{TITLE}}（非公式ファンサイト）</footer>
-<script>
-// メンバーで絞り込み
-document.querySelectorAll('.chip').forEach(function (c) {
-  c.addEventListener('click', function () {
-    document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === c); });
-    var m = c.dataset.m;
-    document.querySelectorAll('[data-members]').forEach(function (el) {
-      var list = el.dataset.members.split(' ');
-      el.classList.toggle('hidden', !!m && list.indexOf(m) < 0);
-    });
-    document.querySelectorAll('.day').forEach(function (d) {
-      d.classList.toggle('hidden', !d.querySelector('.ev:not(.hidden)'));
-    });
-    var tn = document.querySelector('.today-none-filter');
-    if (tn) tn.classList.toggle('hidden', !!document.querySelector('.tev:not(.hidden)'));
-    var rel = document.querySelector('#releases .card');
-    if (rel) rel.classList.toggle('hidden', !rel.querySelector('.item:not(.hidden)'));
-  });
-});
-</script>
-</body>
-</html>
+  /* メンバーページ */
+  .logo{color:var(--ink)}
+  .to-members{display:inline-block;margin-top:12px;font-size:13px;color:var(--accent);font-weight:bold}
+  .mhero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:22px 0}
+  .crumb{font-size:12px;color:var(--sub);margin:0 0 8px}
+  .crumb a{color:var(--sub);text-decoration:underline}
+  .mhero h1{margin:0;font-size:28px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .mhero h1 small{font-size:14px;color:var(--sub);font-weight:normal;letter-spacing:.05em}
+  .msub{margin:4px 0 0;color:var(--sub);font-size:14px}
+  .sns{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+  .sns a{font-size:12px;padding:4px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+  .sns a.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .sns a:hover{border-color:var(--accent)}
+  .note{font-size:12px;color:var(--sub);margin:-6px 0 8px}
+  .others a{display:inline-block;font-size:13px;padding:4px 10px;margin:0 4px 6px 0;border:1px solid var(--line);border-radius:999px}
+  .others a:hover{border-color:var(--accent);color:var(--accent)}
+  main.single{grid-template-columns:1fr}
+  .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+  .mcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:block}
+  .mcard:hover{border-color:var(--accent)}
+  .mcard b{font-size:18px}
+  .mcard small{display:block;color:var(--sub);font-size:12px;margin-bottom:8px}
+  .mcard .nx{font-size:13px;border-top:1px solid var(--line);padding-top:8px}
+  .mcard .nx span{color:var(--accent);font-weight:bold;margin-right:6px}
+  .mcard .nx.none{color:var(--sub)}
+  @media (max-width:760px){
+    .mhero h1{font-size:22px}
+    .mhero{padding:16px 0}
+    .mgrid{grid-template-columns:1fr 1fr;gap:10px}
+    .mcard{padding:12px}
+    .mcard b{font-size:16px}
+    .mcard .nx{font-size:12px}
+  }
