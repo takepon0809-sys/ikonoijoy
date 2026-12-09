@@ -31,19 +31,23 @@
 {{BODY}}
 <section class="site-share"><div class="wrap">
   <p class="ss-title">「{{TITLE}}」をシェア</p>
-  <p class="ss-sub">イコラブの今日の予定がひと目でわかるサイトです。推し仲間にも教えてね</p>
+  <p class="ss-sub">=LOVE・≠ME・≒JOY の今日の予定がひと目でわかるサイトです。推し仲間にも教えてね</p>
   {{SITE_SHARE}}
   <p class="ss-tip">📱 スマホのホーム画面に追加すると、アプリのようにすぐ開けます（Safari の共有ボタン →「ホーム画面に追加」）</p>
 </div></section>
-<footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
-最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; {{YEAR}} {{TITLE}}（非公式ファンサイト）</footer>
+<footer><p class="fdis"><b>当サイトは非公式のファンサイトです。</b>=LOVE・≠ME・≒JOY の公式サイト・運営会社・所属事務所とは一切関係ありません。<br>
+各グループ名・メンバー名・作品名などの権利は、それぞれの権利者に帰属します。公式の写真・画像・記事本文は掲載していません。<br>
+情報は自動で取得しているため誤りや遅れがある場合があります。最新・正確な情報は必ずリンク先の公式情報をご確認ください。<br>
+当サイトはアフィリエイト広告を利用しています。{{AFF_NOTE}}</p>
+<p class="flinks"><a href="{{ROOT}}about/">このサイトについて</a><a href="{{ROOT}}about/#privacy">プライバシーポリシー</a><a href="{{ROOT}}about/#contact">お問い合わせ・削除依頼</a></p>
+&copy; {{YEAR}} {{TITLE}}（非公式ファンサイト）</footer>
 <script>
 // 今いるページのタブに色を付ける（トップは完全一致、ほかは配下も含む）
 (function () {
   var here = location.pathname.replace(/index\.html$/, ''), best = null;
-  document.querySelectorAll('nav .nt').forEach(function (a) {
+  document.querySelectorAll('nav .nt').forEach(function (a, i) {
     var p = new URL(a.href, location.href).pathname.replace(/index\.html$/, '');
-    if (here === p || (here.indexOf(p) === 0 && (!best || p.length > best.p.length))) best = { a: a, p: p };
+    if (here === p || (i > 0 && here.indexOf(p) === 0 && (!best || p.length > best.p.length))) best = { a: a, p: p };
   });
   if (best) { best.a.classList.add('on'); }
 })();

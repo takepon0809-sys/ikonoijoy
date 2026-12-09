@@ -377,6 +377,8 @@ def main():
         "CSSV": hashlib.md5(css.encode()).hexdigest()[:8],
         "UPDATED": f"{updated.month}/{updated.day} {updated:%H:%M}",
         "X": x_html(cfg), "AD": ad_html(cfg), "SITE": e(site),
+        "AFF_NOTE": ("Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。<br>"
+                     if cfg.get("amazon_associate_tag") else ""),
         "SITE_SHARE": share_html(
             f"=LOVE・≠ME・≒JOY の今日の予定と出演情報がひと目でわかる非公式ファンサイト「{title}」"
             f"\n{ALL_TAGS}", site),
@@ -539,6 +541,39 @@ def main():
     body = body.replace('<div class="card" id="archive">', '<div id="archive">')
     page("archive/index.html", "../", f"過去の予定（アーカイブ）｜{title}（=LOVE・≠ME・≒JOY 非公式）",
          "=LOVE・≠ME・≒JOY とメンバーの過去の出演・イベントを月ごとにまとめたアーカイブです。", body)
+
+    # このサイトについて・プライバシーポリシー
+    ad_lines, priv = [], [
+        "<li>GitHub Pages（GitHub社）：当サイトの公開に使っているサービスです。表示の際にアクセスの記録が残ります。</li>",
+        "<li>Google Fonts（Google社）：文字の表示に使っています。</li>",
+        "<li>X（旧Twitter）・LINE・Instagram など：シェアボタンを押した場合のみ、各サービスに移動します。</li>"]
+    if cfg.get("amazon_associate_tag"):
+        ad_lines.append("<li>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</li>")
+        priv.append("<li>Amazon（アマゾンジャパン合同会社）：「Amazon」ボタンを押した場合</li>")
+    if cfg.get("rakuten_affiliate_id"):
+        ad_lines.append("<li>当サイトは楽天アフィリエイトに参加しています。</li>")
+        priv.append("<li>楽天グループ株式会社：「楽天」ボタンを押した場合</li>")
+    if cfg.get("adsense_client"):
+        ad_lines.append("<li>当サイトは第三者配信の広告サービス「Google AdSense」を利用しています。</li>")
+        priv.append("<li>Google AdSense（Google社）：広告の表示のため、Cookieを使ってユーザーの興味に合わせた広告を表示することがあります。"
+                    '詳しくは<a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">Googleの広告に関するポリシー</a>をご覧ください。</li>')
+    if not ad_lines:
+        ad_lines.append("<li>現在、「Amazon」「楽天」のボタンは通常の商品検索ページへのリンクで、当サイトに収入は発生していません。"
+                        "アフィリエイトなどに参加した場合は、このページでお知らせします。</li>")
+    if cfg.get("contact_url"):
+        contact = (f'<a class="btn-contact" href="{e(cfg["contact_url"])}" target="_blank" rel="noopener">'
+                   'お問い合わせフォームを開く</a>')
+    elif cfg.get("x_account"):
+        acc = e(cfg["x_account"].lstrip("@"))
+        contact = f'X（<a href="https://x.com/{acc}" target="_blank" rel="noopener">@{acc}</a>）のDMでご連絡ください。'
+    else:
+        contact = "お問い合わせ窓口は現在準備中です。"
+    body = fill(read_tpl("about_body.html"), {
+        "AD_LINES": "".join(ad_lines), "PRIVACY_LINES": "".join(priv),
+        "CONTACT": contact, "DOC_UPDATED": e(cfg.get("policy_updated", ""))})
+    page("about/index.html", "../", f"このサイトについて・プライバシーポリシー｜{title}（非公式）",
+         f"{title}（=LOVE・≠ME・≒JOY 非公式ファンサイト）の運営方針、免責事項、広告とプライバシーポリシー、お問い合わせについて。",
+         body)
 
     # CSS・画像・検索エンジン向けファイル
     write_page("style.css", css)

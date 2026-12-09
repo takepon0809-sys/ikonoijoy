@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;900&display=swap">
-<link rel="stylesheet" href="../style.css?v=263f7562">
+<link rel="stylesheet" href="../style.css?v=e7565275">
 </head>
 <body>
 <header><div class="wrap head">
@@ -42,20 +42,24 @@
 
 <section class="site-share"><div class="wrap">
   <p class="ss-title">「今日のイコノイジョイ」をシェア</p>
-  <p class="ss-sub">イコラブの今日の予定がひと目でわかるサイトです。推し仲間にも教えてね</p>
+  <p class="ss-sub">=LOVE・≠ME・≒JOY の今日の予定がひと目でわかるサイトです。推し仲間にも教えてね</p>
   <div class="share" data-text="=LOVE・≠ME・≒JOY の今日の予定と出演情報がひと目でわかる非公式ファンサイト「今日のイコノイジョイ」
 #イコノイジョイ" data-url="https://takepon0809-sys.github.io/ikonoijoy/"><a class="sh sx" href="https://x.com/intent/post?text=%3DLOVE%E3%83%BB%E2%89%A0ME%E3%83%BB%E2%89%92JOY%20%E3%81%AE%E4%BB%8A%E6%97%A5%E3%81%AE%E4%BA%88%E5%AE%9A%E3%81%A8%E5%87%BA%E6%BC%94%E6%83%85%E5%A0%B1%E3%81%8C%E3%81%B2%E3%81%A8%E7%9B%AE%E3%81%A7%E3%82%8F%E3%81%8B%E3%82%8B%E9%9D%9E%E5%85%AC%E5%BC%8F%E3%83%95%E3%82%A1%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8C%E4%BB%8A%E6%97%A5%E3%81%AE%E3%82%A4%E3%82%B3%E3%83%8E%E3%82%A4%E3%82%B8%E3%83%A7%E3%82%A4%E3%80%8D%0A%23%E3%82%A4%E3%82%B3%E3%83%8E%E3%82%A4%E3%82%B8%E3%83%A7%E3%82%A4&amp;url=https%3A%2F%2Ftakepon0809-sys.github.io%2Fikonoijoy%2F" target="_blank" rel="noopener">𝕏 でシェア</a><button type="button" class="sh sn">インスタ・LINE など</button><button type="button" class="sh sc">リンクをコピー</button></div>
   <p class="ss-tip">📱 スマホのホーム画面に追加すると、アプリのようにすぐ開けます（Safari の共有ボタン →「ホーム画面に追加」）</p>
 </div></section>
-<footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
-最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; 2026 今日のイコノイジョイ（非公式ファンサイト）</footer>
+<footer><p class="fdis"><b>当サイトは非公式のファンサイトです。</b>=LOVE・≠ME・≒JOY の公式サイト・運営会社・所属事務所とは一切関係ありません。<br>
+各グループ名・メンバー名・作品名などの権利は、それぞれの権利者に帰属します。公式の写真・画像・記事本文は掲載していません。<br>
+情報は自動で取得しているため誤りや遅れがある場合があります。最新・正確な情報は必ずリンク先の公式情報をご確認ください。<br>
+当サイトはアフィリエイト広告を利用しています。</p>
+<p class="flinks"><a href="../about/">このサイトについて</a><a href="../about/#privacy">プライバシーポリシー</a><a href="../about/#contact">お問い合わせ・削除依頼</a></p>
+&copy; 2026 今日のイコノイジョイ（非公式ファンサイト）</footer>
 <script>
 // 今いるページのタブに色を付ける（トップは完全一致、ほかは配下も含む）
 (function () {
   var here = location.pathname.replace(/index\.html$/, ''), best = null;
-  document.querySelectorAll('nav .nt').forEach(function (a) {
+  document.querySelectorAll('nav .nt').forEach(function (a, i) {
     var p = new URL(a.href, location.href).pathname.replace(/index\.html$/, '');
-    if (here === p || (here.indexOf(p) === 0 && (!best || p.length > best.p.length))) best = { a: a, p: p };
+    if (here === p || (i > 0 && here.indexOf(p) === 0 && (!best || p.length > best.p.length))) best = { a: a, p: p };
   });
   if (best) { best.a.classList.add('on'); }
 })();

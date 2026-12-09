@@ -281,3 +281,15 @@
     nav a.nt{font-size:15px;padding:8px 2px;text-align:center;order:2}
     nav a.ng-equal-love,nav a.ng-not-equal-me,nav a.ng-nearly-equal-joy{order:1;font-size:17px}
   }
+  /* このサイトについて・フッター */
+  .doc h2{margin-top:26px}
+  .doc h2:first-child{margin-top:0}
+  .doc p,.doc li{font-size:14px;line-height:1.9}
+  .doc ul{padding-left:1.3em;margin:6px 0}
+  .doc .notice{background:#fff4f8;border:1.5px dashed #f7a1c1;border-radius:14px;padding:10px 14px}
+  .doc a{color:var(--accent);text-decoration:underline}
+  .doc .docdate{color:var(--sub);font-size:12px;text-align:right;margin-top:24px}
+  .btn-contact{display:inline-block;background:linear-gradient(90deg,#ff9fc2,#e2588e);color:#fff!important;text-decoration:none!important;font-weight:bold;border-radius:999px;padding:9px 22px}
+  footer .fdis{margin:0 auto 10px;max-width:760px;line-height:1.8;padding:0 12px}
+  footer .flinks{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px}
+  footer .flinks a{color:var(--accent);text-decoration:underline}
