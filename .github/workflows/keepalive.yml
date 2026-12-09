@@ -1,0 +1,38 @@
+name: keepalive
+
+# GitHub の定期実行（update.yml の schedule）が動かないときの代わり。
+# 30分ごとに update を実行し、5時間半たったら自分自身をもう一度起動して続ける。
+# 止めたいときは Actions タブ → keepalive → 「…」→ Disable workflow。
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: 30分ごとに update を実行
+        run: |
+          for i in $(seq 1 11); do
+            # ほかの update がすでに動いていれば、今回はとばす
+            busy=$(gh run list -w update.yml --json status -q '[.[] | select(.status != "completed")] | length')
+            if [ "$busy" = "0" ]; then
+              gh workflow run update.yml && echo "$(TZ=Asia/Tokyo date '+%H:%M') update を実行"
+            else
+              echo "$(TZ=Asia/Tokyo date '+%H:%M') update が実行中のためとばす"
+            fi
+            if [ "$i" -lt 11 ]; then sleep 1800; fi
+          done
+      - name: 次のループを起動
+        if: success() || failure()   # 手動で「キャンセル」したときは止まる
+        run: gh workflow run keepalive.yml
