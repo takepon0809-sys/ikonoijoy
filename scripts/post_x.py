@@ -48,7 +48,16 @@ def fit(head, body, tail, limit=280):
 
 
 # ---------- 文面 ----------
-def news_text(item, site_url):
+# X はリンク付きの投稿が通常の投稿より大幅に高い（2026年時点で約13倍）。
+# config.json の post_links が false のときはリンクを付けず、文中のURLらしき文字列も消す。
+DOMAIN_RE = re.compile(r"https?://\S+|\b[\w.-]+\.(?:com|jp|net|org|io|me|tv|ly)\b\S*")
+
+
+def no_links(text):
+    return DOMAIN_RE.sub("", text).strip()
+
+
+def news_text(item, site_url, links=True):
     if item["source"] == "YouTube":
         head = "🎬 公式YouTubeに新しい動画\n\n"
         # 末尾のハッシュタグ群だけ落とす
@@ -58,11 +67,16 @@ def news_text(item, site_url):
         title = item["title"]
     # 「@」で他人へのメンションにならないよう全角にする
     title = title.replace("@", "＠")
-    tail = f"\n\n▶ {item['url']}\n{HASHTAGS}"
+    if links:
+        tail = f"\n\n▶ {item['url']}\n{HASHTAGS}"
+    else:
+        title = no_links(title)
+        where = "公式YouTube" if item["source"] == "YouTube" else "公式サイト"
+        tail = f"\n\n詳しくは{where}へ（予定一覧はプロフィールのリンクから）\n{HASHTAGS}"
     return fit(head, title, tail)
 
 
-def digest_text(data, today, site_url):
+def digest_text(data, today, site_url, links=True):
     todays = [s for s in data["schedule"] if s["date"] == today.isoformat()]
     if not todays:
         return None
@@ -71,7 +85,11 @@ def digest_text(data, today, site_url):
         t = (s.get("time") or "").split("〜")[0].split("～")[0]
         lines.append(f"・{t + ' ' if t else ''}{s['title']}")
     head = f"🗓 今日 {date_label(today)} の =LOVE\n\n"
-    tail = f"\n\n一覧 ▶ {site_url}\n{HASHTAGS}"
+    if links:
+        tail = f"\n\n一覧 ▶ {site_url}\n{HASHTAGS}"
+    else:
+        lines = [no_links(x) for x in lines]
+        tail = f"\n\n時間・詳細はプロフィールのリンクから\n{HASHTAGS}"
     # 入りきらない行は丸ごと省いて「ほか◯件」にする
     for n in range(len(lines), 0, -1):
         more = f"\n（ほか{len(lines) - n}件）" if n < len(lines) else ""
@@ -115,12 +133,13 @@ def main():
     cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config.json"),
                          encoding="utf-8"))
     site_url = cfg["site_url"]
+    links = bool(cfg.get("post_links", False))
     now = now_jst()
 
     texts = []  # (文面, 投稿後にキューから消すID or None)
     log = load_json("post_log.json", {})
     if now.hour == DIGEST_HOUR and log.get("digest") != now.date().isoformat():
-        d = digest_text(load_json("data.json", {}), now.date(), site_url)
+        d = digest_text(load_json("data.json", {}), now.date(), site_url, links)
         if d:
             texts.append((d, "__digest__"))
     queue = load_json("queue.json", [])
@@ -129,7 +148,7 @@ def main():
     queue = [i for i in queue if date.fromisoformat(i["date"]).toordinal() >= cutoff]
     # 古いものから順に投稿
     for item in sorted(queue, key=lambda x: x["date"]):
-        texts.append((news_text(item, site_url), item["id"]))
+        texts.append((news_text(item, site_url, links), item["id"]))
     texts = texts[:MAX_POSTS_PER_RUN]
 
     posted = set()
