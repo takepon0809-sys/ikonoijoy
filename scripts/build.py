@@ -81,11 +81,69 @@ def release_items(data, today):
 
 
 # ---------- 各ブロック ----------
+def split_time(t):
+    """「19:00～19:50」→ ("19:00", "〜19:50")。時間が無ければ ("", "")。"""
+    t = (t or "").strip()
+    m = re.match(r"(\d{1,2}[:：]\d{2})\s*(.*)", t)
+    if m:
+        rest = m.group(2).replace("～", "〜").strip()
+        return m.group(1).replace("：", ":"), "" if rest in ("〜", "~", "-") else rest
+    return "", t
+
+
+def today_html(data, today):
+    """ページ最上部の「今日の予定」。無い日は次の予定を案内する。"""
+    by_day = {}
+    for s in data["schedule"]:
+        d = date.fromisoformat(s["date"])
+        if d >= today:
+            by_day.setdefault(d, []).append(s)
+    head = (f'<div class="today-head"><span class="today-label">TODAY</span>'
+            f'<b>{today.month}/{today.day}</b>'
+            f'<span class="wd">({"月火水木金土日"[today.weekday()]})</span></div>')
+    events = sorted(by_day.get(today, []), key=lambda x: x.get("time") or "99")
+    if events:
+        rows = []
+        for s in events:
+            start, rest = split_time(s.get("time"))
+            meta = [x for x in (rest, member_text(s["members"])) if x]
+            rows.append(
+                f'<a class="tev" href="{e(s["url"])}" target="_blank" rel="noopener" '
+                f'data-members="{member_attr(s["members"])}">'
+                f'<span class="ttime">{e(start) if start else "終日"}</span>'
+                f'<div><span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
+                f'<div class="t">{e(s["title"])}</div>'
+                f'<div class="m">{e(" ／ ".join(meta))}</div></div></a>')
+        body = (f'<p class="today-count">今日は <b>{len(events)}件</b> の予定があります</p>'
+                + "".join(rows)
+                + '<p class="today-none-filter hidden">このメンバーの今日の予定はありません</p>')
+    else:
+        future = [d for d in sorted(by_day) if d > today]
+        if future:
+            nd = future[0]
+            diff = (nd - today).days
+            when = "明日" if diff == 1 else f"{diff}日後"
+            nxt = sorted(by_day[nd], key=lambda x: x.get("time") or "99")[:3]
+            items = "".join(
+                f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">'
+                f'{e(split_time(s.get("time"))[0] + " " if split_time(s.get("time"))[0] else "")}'
+                f'{e(s["title"])}</a></li>' for s in nxt)
+            more = f'<li class="more">ほか{len(by_day[nd]) - 3}件</li>' if len(by_day[nd]) > 3 else ""
+            body = (f'<p class="today-empty">今日の予定はありません</p>'
+                    f'<div class="next"><p class="next-label">次の予定は <b>{when}</b> '
+                    f'{nd.month}/{nd.day}({"月火水木金土日"[nd.weekday()]})</p>'
+                    f'<ul>{items}{more}</ul></div>')
+        else:
+            body = '<p class="today-empty">今日の予定はありません</p>'
+    return f'<section class="card today" id="today">{head}{body}</section>'
+
+
 def schedule_html(data, today):
     days = {}
     for s in data["schedule"]:
         d = date.fromisoformat(s["date"])
-        if today <= d < today + timedelta(days=SCHEDULE_DAYS):
+        # 今日の分は上の「今日の予定」に出すので、ここは明日から
+        if today < d <= today + timedelta(days=SCHEDULE_DAYS):
             days.setdefault(d, []).append(s)
     if not days:
         return '<p class="empty">この先2週間の予定はまだ発表されていません</p>'
@@ -177,6 +235,7 @@ def main():
             .replace("{{ADSENSE_HEAD}}", adsense_head)
             .replace("{{UPDATED}}", f"{updated.month}/{updated.day} {updated:%H:%M}")
             .replace("{{CHIPS}}", chips)
+            .replace("{{TODAY}}", today_html(data, today))
             .replace("{{SCHEDULE}}", schedule_html(data, today))
             .replace("{{NEWS}}", news_html(data, now))
             .replace("{{RELEASES}}", releases_html(data, today, cfg))

@@ -27,7 +27,7 @@
   .logo small{font-size:11px;color:var(--sub);font-weight:normal;margin-left:8px;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
   nav a{color:var(--sub);font-size:14px;margin-left:20px}
   nav a:hover{color:var(--accent)}
-  .hero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:28px 0}
+  .hero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:24px 0;margin-top:20px}
   .hero h1{margin:0 0 4px;font-size:24px}
   .hero p{margin:0;color:var(--sub);font-size:14px}
   .updated{display:inline-block;margin-top:10px;font-size:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--sub)}
@@ -79,6 +79,32 @@
   .links a:first-of-type{border-top:none}
   .links a:hover{color:var(--accent)}
   .empty{color:var(--sub);font-size:14px}
+  /* 今日の予定 */
+  .today-wrap{padding-top:20px}
+  .today-wrap .today{margin-bottom:0}
+  .today{border:2px solid var(--accent);background:linear-gradient(160deg,#fff 55%,#fdeef4);padding:20px 22px}
+  .today-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+  .today-label{font-size:11px;font-weight:bold;letter-spacing:.1em;color:#fff;background:var(--accent);border-radius:4px;padding:2px 8px;align-self:center}
+  .today-head b{font-size:30px;line-height:1}
+  .today-head .wd{font-size:15px;color:var(--sub)}
+  .today-title{margin-left:auto;font-size:13px;color:var(--accent);font-weight:bold}
+  .today-count{font-size:13px;color:var(--sub);margin:0 0 6px}
+  .today-count b{color:var(--accent)}
+  .tev{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 0;border-top:1px dashed var(--line)}
+  .tev:first-of-type{border-top:none}
+  .tev:hover .t{color:var(--accent)}
+  .ttime{font-size:20px;font-weight:bold;color:var(--accent);line-height:1.3}
+  .tev .t{font-size:16px;font-weight:bold;margin-top:4px}
+  .tev .m{font-size:12px;color:var(--sub)}
+  .today-empty{font-size:16px;font-weight:bold;margin:8px 0 4px}
+  .today-none-filter{font-size:14px;color:var(--sub);margin:8px 0 0}
+  .next{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
+  .next-label{margin:0 0 6px;font-size:13px;color:var(--sub)}
+  .next-label b{color:var(--accent);font-size:15px}
+  .next ul{margin:0;padding-left:18px;font-size:14px}
+  .next li{margin:3px 0}
+  .next li a:hover{color:var(--accent)}
+  .next li.more{list-style:none;margin-left:-18px;color:var(--sub);font-size:12px}
   footer{border-top:1px solid var(--line);background:#fff;font-size:12px;color:var(--sub);padding:18px 0;text-align:center}
   @media (max-width:760px){
     main.wrap{grid-template-columns:1fr}
@@ -89,6 +115,15 @@
     .day{grid-template-columns:52px 1fr;gap:8px}
     .date span{font-size:11px}
     .tag{min-width:38px;padding:2px 4px}
+    .tev{grid-template-columns:54px 1fr;gap:8px}
+    .ttime{font-size:17px}
+    .today{padding:16px}
+    .today-wrap{padding-top:12px}
+    .hero{padding:16px 0}
+    .hero h1{font-size:16px}
+    .hero p{display:none}
+    .chips{margin-top:12px;gap:6px}
+    .chip{font-size:12px;padding:4px 10px}
     .src{width:54px}
   }
 </style>
@@ -99,8 +134,10 @@
   <nav><a href="#schedule">スケジュール</a><a href="#news">新着ニュース</a><a href="#releases">発売情報</a></nav>
 </div></header>
 
+<div class="wrap today-wrap">{{TODAY}}</div>
+
 <section class="hero"><div class="wrap">
-  <h1>今後2週間の出演・イベント予定</h1>
+  <h1>=LOVE の今日の予定と、これからの出演情報</h1>
   <p>公式サイトと公式YouTubeの更新を自動でチェックしてまとめています</p>
   <span class="updated">最終チェック <b>{{UPDATED}}</b>（30分ごとに自動更新）</span>
   <div class="chips"><button class="chip on" data-m="">全員</button>{{CHIPS}}</div>
@@ -109,7 +146,7 @@
 <main class="wrap">
   <div>
     <div class="card" id="schedule">
-      <h2><span class="dot"></span>スケジュール</h2>
+      <h2><span class="dot"></span>これからの予定（2週間）</h2>
       {{SCHEDULE}}
     </div>
     <div class="card news" id="news">
@@ -146,6 +183,8 @@ document.querySelectorAll('.chip').forEach(function (c) {
     document.querySelectorAll('.day').forEach(function (d) {
       d.classList.toggle('hidden', !d.querySelector('.ev:not(.hidden)'));
     });
+    var tn = document.querySelector('.today-none-filter');
+    if (tn) tn.classList.toggle('hidden', !!document.querySelector('.tev:not(.hidden)'));
     var rel = document.querySelector('#releases .card');
     if (rel) rel.classList.toggle('hidden', !rel.querySelector('.item:not(.hidden)'));
   });

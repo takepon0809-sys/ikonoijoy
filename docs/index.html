@@ -27,7 +27,7 @@
   .logo small{font-size:11px;color:var(--sub);font-weight:normal;margin-left:8px;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
   nav a{color:var(--sub);font-size:14px;margin-left:20px}
   nav a:hover{color:var(--accent)}
-  .hero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:28px 0}
+  .hero{background:linear-gradient(120deg,#fde7f0,#fff 60%,#e3f5f3);padding:24px 0;margin-top:20px}
   .hero h1{margin:0 0 4px;font-size:24px}
   .hero p{margin:0;color:var(--sub);font-size:14px}
   .updated{display:inline-block;margin-top:10px;font-size:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--sub)}
@@ -79,6 +79,32 @@
   .links a:first-of-type{border-top:none}
   .links a:hover{color:var(--accent)}
   .empty{color:var(--sub);font-size:14px}
+  /* 今日の予定 */
+  .today-wrap{padding-top:20px}
+  .today-wrap .today{margin-bottom:0}
+  .today{border:2px solid var(--accent);background:linear-gradient(160deg,#fff 55%,#fdeef4);padding:20px 22px}
+  .today-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+  .today-label{font-size:11px;font-weight:bold;letter-spacing:.1em;color:#fff;background:var(--accent);border-radius:4px;padding:2px 8px;align-self:center}
+  .today-head b{font-size:30px;line-height:1}
+  .today-head .wd{font-size:15px;color:var(--sub)}
+  .today-title{margin-left:auto;font-size:13px;color:var(--accent);font-weight:bold}
+  .today-count{font-size:13px;color:var(--sub);margin:0 0 6px}
+  .today-count b{color:var(--accent)}
+  .tev{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 0;border-top:1px dashed var(--line)}
+  .tev:first-of-type{border-top:none}
+  .tev:hover .t{color:var(--accent)}
+  .ttime{font-size:20px;font-weight:bold;color:var(--accent);line-height:1.3}
+  .tev .t{font-size:16px;font-weight:bold;margin-top:4px}
+  .tev .m{font-size:12px;color:var(--sub)}
+  .today-empty{font-size:16px;font-weight:bold;margin:8px 0 4px}
+  .today-none-filter{font-size:14px;color:var(--sub);margin:8px 0 0}
+  .next{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
+  .next-label{margin:0 0 6px;font-size:13px;color:var(--sub)}
+  .next-label b{color:var(--accent);font-size:15px}
+  .next ul{margin:0;padding-left:18px;font-size:14px}
+  .next li{margin:3px 0}
+  .next li a:hover{color:var(--accent)}
+  .next li.more{list-style:none;margin-left:-18px;color:var(--sub);font-size:12px}
   footer{border-top:1px solid var(--line);background:#fff;font-size:12px;color:var(--sub);padding:18px 0;text-align:center}
   @media (max-width:760px){
     main.wrap{grid-template-columns:1fr}
@@ -89,6 +115,15 @@
     .day{grid-template-columns:52px 1fr;gap:8px}
     .date span{font-size:11px}
     .tag{min-width:38px;padding:2px 4px}
+    .tev{grid-template-columns:54px 1fr;gap:8px}
+    .ttime{font-size:17px}
+    .today{padding:16px}
+    .today-wrap{padding-top:12px}
+    .hero{padding:16px 0}
+    .hero h1{font-size:16px}
+    .hero p{display:none}
+    .chips{margin-top:12px;gap:6px}
+    .chip{font-size:12px;padding:4px 10px}
     .src{width:54px}
   }
 </style>
@@ -99,8 +134,10 @@
   <nav><a href="#schedule">スケジュール</a><a href="#news">新着ニュース</a><a href="#releases">発売情報</a></nav>
 </div></header>
 
+<div class="wrap today-wrap"><section class="card today" id="today"><div class="today-head"><span class="today-label">TODAY</span><b>12/9</b><span class="wd">(水)</span></div><p class="today-empty">今日の予定はありません</p><div class="next"><p class="next-label">次の予定は <b>明日</b> 12/10(木)</p><ul><li><a href="https://equal-love.jp/schedule/detail/10506" target="_blank" rel="noopener">19:00 SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』</a></li></ul></div></section></div>
+
 <section class="hero"><div class="wrap">
-  <h1>今後2週間の出演・イベント予定</h1>
+  <h1>=LOVE の今日の予定と、これからの出演情報</h1>
   <p>公式サイトと公式YouTubeの更新を自動でチェックしてまとめています</p>
   <span class="updated">最終チェック <b>12/9 19:02</b>（30分ごとに自動更新）</span>
   <div class="chips"><button class="chip on" data-m="">全員</button><button class="chip" data-m="グループ">グループ</button><button class="chip" data-m="大谷映美里">大谷映美里</button><button class="chip" data-m="大場花菜">大場花菜</button><button class="chip" data-m="音嶋莉沙">音嶋莉沙</button><button class="chip" data-m="齋藤樹愛羅">齋藤樹愛羅</button><button class="chip" data-m="佐々木舞香">佐々木舞香</button><button class="chip" data-m="髙松瞳">髙松瞳</button><button class="chip" data-m="瀧脇笙古">瀧脇笙古</button><button class="chip" data-m="野口衣織">野口衣織</button><button class="chip" data-m="諸橋沙夏">諸橋沙夏</button><button class="chip" data-m="山本杏奈">山本杏奈</button></div>
@@ -109,8 +146,8 @@
 <main class="wrap">
   <div>
     <div class="card" id="schedule">
-      <h2><span class="dot"></span>スケジュール</h2>
-      <div class="day"><div class="date"><b>10</b><span>12月(木)<br>明日</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10506" target="_blank" rel="noopener" data-members="山本杏奈"><span class="tag stream">配信</span><div><div class="t">SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』</div><div class="m">19:00～19:50 ／ 山本杏奈</div></div></a></div></div><div class="day"><div class="date"><b>11</b><span>12月(金)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10750" target="_blank" rel="noopener" data-members="大場花菜"><span class="tag stream">配信</span><div><div class="t">Artistspoken「イマフレランチ」※大場花菜</div><div class="m">12:00〜 ／ 大場花菜</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12501" target="_blank" rel="noopener" data-members="野口衣織"><span class="tag stream">配信</span><div><div class="t">YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織</div><div class="m">野口衣織</div></div></a></div></div><div class="day"><div class="date"><b>12</b><span>12月(土)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12469" target="_blank" rel="noopener" data-members=""><span class="tag stream">配信</span><div><div class="t">TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」</div><div class="m">12:00〜</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12521" target="_blank" rel="noopener" data-members="齋藤樹愛羅"><span class="tag tv">TV</span><div><div class="t">日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅</div><div class="m">19:56～20:54 ／ 齋藤樹愛羅</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12505" target="_blank" rel="noopener" data-members="瀧脇笙古"><span class="tag tv">TV</span><div><div class="t">テレビ東京「出没！アド街ック天国」※瀧脇笙古</div><div class="m">21:00〜21:54 ／ 瀧脇笙古</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12523" target="_blank" rel="noopener" data-members="グループ"><span class="tag tv">TV</span><div><div class="t">NHK総合「Venue101」※＝LOVE</div><div class="m">23:00～23:30 ／ グループ</div></div></a></div></div><div class="day"><div class="date"><b>14</b><span>12月(月)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12507" target="_blank" rel="noopener" data-members="グループ"><span class="tag tv">TV</span><div><div class="t">TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE</div><div class="m">18:30～21:30 ／ グループ</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/10455" target="_blank" rel="noopener" data-members="グループ"><span class="tag radio">ラジオ</span><div><div class="t">ニッポン放送「＝LOVEのイコラフ」</div><div class="m">19:40〜20:00 ／ グループ</div></div></a></div></div><div class="day"><div class="date"><b>18</b><span>12月(金)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10751" target="_blank" rel="noopener" data-members="大場花菜"><span class="tag stream">配信</span><div><div class="t">Artistspoken「イマフレランチ」※大場花菜</div><div class="m">12:00〜 ／ 大場花菜</div></div></a></div></div><div class="day"><div class="date"><b>19</b><span>12月(土)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12398" target="_blank" rel="noopener" data-members="野口衣織"><span class="tag tv">TV</span><div><div class="t">AT-X「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織</div><div class="m">20:00～ ／ 野口衣織</div></div></a></div></div><div class="day"><div class="date"><b>21</b><span>12月(月)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10456" target="_blank" rel="noopener" data-members="グループ"><span class="tag radio">ラジオ</span><div><div class="t">ニッポン放送「＝LOVEのイコラフ」</div><div class="m">19:40〜20:00 ／ グループ</div></div></a></div></div><div class="day"><div class="date"><b>22</b><span>12月(火)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12393" target="_blank" rel="noopener" data-members="グループ"><span class="tag magazine">雑誌</span><div><div class="t">小学館「美的 2027年2月号」※＝LOVE</div><div class="m">グループ</div></div></a></div></div>
+      <h2><span class="dot"></span>これからの予定（2週間）</h2>
+      <div class="day"><div class="date"><b>10</b><span>12月(木)<br>明日</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10506" target="_blank" rel="noopener" data-members="山本杏奈"><span class="tag stream">配信</span><div><div class="t">SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』</div><div class="m">19:00～19:50 ／ 山本杏奈</div></div></a></div></div><div class="day"><div class="date"><b>11</b><span>12月(金)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10750" target="_blank" rel="noopener" data-members="大場花菜"><span class="tag stream">配信</span><div><div class="t">Artistspoken「イマフレランチ」※大場花菜</div><div class="m">12:00〜 ／ 大場花菜</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12501" target="_blank" rel="noopener" data-members="野口衣織"><span class="tag stream">配信</span><div><div class="t">YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織</div><div class="m">野口衣織</div></div></a></div></div><div class="day"><div class="date"><b>12</b><span>12月(土)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12469" target="_blank" rel="noopener" data-members=""><span class="tag stream">配信</span><div><div class="t">TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」</div><div class="m">12:00〜</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12521" target="_blank" rel="noopener" data-members="齋藤樹愛羅"><span class="tag tv">TV</span><div><div class="t">日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅</div><div class="m">19:56～20:54 ／ 齋藤樹愛羅</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12505" target="_blank" rel="noopener" data-members="瀧脇笙古"><span class="tag tv">TV</span><div><div class="t">テレビ東京「出没！アド街ック天国」※瀧脇笙古</div><div class="m">21:00〜21:54 ／ 瀧脇笙古</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/12523" target="_blank" rel="noopener" data-members="グループ"><span class="tag tv">TV</span><div><div class="t">NHK総合「Venue101」※＝LOVE</div><div class="m">23:00～23:30 ／ グループ</div></div></a></div></div><div class="day"><div class="date"><b>14</b><span>12月(月)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12507" target="_blank" rel="noopener" data-members="グループ"><span class="tag tv">TV</span><div><div class="t">TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE</div><div class="m">18:30～21:30 ／ グループ</div></div></a><a class="ev" href="https://equal-love.jp/schedule/detail/10455" target="_blank" rel="noopener" data-members="グループ"><span class="tag radio">ラジオ</span><div><div class="t">ニッポン放送「＝LOVEのイコラフ」</div><div class="m">19:40〜20:00 ／ グループ</div></div></a></div></div><div class="day"><div class="date"><b>18</b><span>12月(金)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10751" target="_blank" rel="noopener" data-members="大場花菜"><span class="tag stream">配信</span><div><div class="t">Artistspoken「イマフレランチ」※大場花菜</div><div class="m">12:00〜 ／ 大場花菜</div></div></a></div></div><div class="day"><div class="date"><b>19</b><span>12月(土)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12398" target="_blank" rel="noopener" data-members="野口衣織"><span class="tag tv">TV</span><div><div class="t">AT-X「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織</div><div class="m">20:00～ ／ 野口衣織</div></div></a></div></div><div class="day"><div class="date"><b>21</b><span>12月(月)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/10456" target="_blank" rel="noopener" data-members="グループ"><span class="tag radio">ラジオ</span><div><div class="t">ニッポン放送「＝LOVEのイコラフ」</div><div class="m">19:40〜20:00 ／ グループ</div></div></a></div></div><div class="day"><div class="date"><b>22</b><span>12月(火)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12393" target="_blank" rel="noopener" data-members="グループ"><span class="tag magazine">雑誌</span><div><div class="t">小学館「美的 2027年2月号」※＝LOVE</div><div class="m">グループ</div></div></a></div></div><div class="day"><div class="date"><b>23</b><span>12月(水)</span></div><div><a class="ev" href="https://equal-love.jp/schedule/detail/12282" target="_blank" rel="noopener" data-members="グループ"><span class="tag release">発売</span><div><div class="t">【発売日】＝LOVE STADIUM LIVE「Beyond &quot;KYUN&quot;♡」 映像商品</div><div class="m">グループ</div></div></a></div></div>
     </div>
     <div class="card news" id="news">
       <h2><span class="dot" style="background:var(--mint)"></span>新着ニュース・動画（自動取得）</h2>
@@ -146,6 +183,8 @@ document.querySelectorAll('.chip').forEach(function (c) {
     document.querySelectorAll('.day').forEach(function (d) {
       d.classList.toggle('hidden', !d.querySelector('.ev:not(.hidden)'));
     });
+    var tn = document.querySelector('.today-none-filter');
+    if (tn) tn.classList.toggle('hidden', !!document.querySelector('.tev:not(.hidden)'));
     var rel = document.querySelector('#releases .card');
     if (rel) rel.classList.toggle('hidden', !rel.querySelector('.item:not(.hidden)'));
   });
