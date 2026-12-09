@@ -371,6 +371,14 @@ def main():
     if cfg.get("adsense_client"):
         adsense_head = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/'
                         f'adsbygoogle.js?client={e(cfg["adsense_client"])}" crossorigin="anonymous"></script>')
+    # アクセス解析（Google アナリティクス）と Search Console の所有確認
+    if cfg.get("ga_id"):
+        gid = e(cfg["ga_id"])
+        adsense_head += (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>'
+                         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+                         f"gtag('js',new Date());gtag('config','{gid}');</script>")
+    if cfg.get("search_console"):
+        adsense_head += f'<meta name="google-site-verification" content="{e(cfg["search_console"])}">'
     layout = read_tpl("layout.html")
     common_vals = {
         "TITLE": e(title), "ADSENSE_HEAD": adsense_head, "YEAR": str(today.year),
@@ -553,6 +561,12 @@ def main():
     if cfg.get("rakuten_affiliate_id"):
         ad_lines.append("<li>当サイトは楽天アフィリエイトに参加しています。</li>")
         priv.append("<li>楽天グループ株式会社：「楽天」ボタンを押した場合</li>")
+    if cfg.get("ga_id"):
+        priv.append("<li>Google アナリティクス（Google社）：サイトの利用状況（見られたページ、閲覧時間など）を把握するために使っています。"
+                    "Cookieを使って匿名のデータを集めており、個人を特定するものではありません。"
+                    '詳しくは<a href="https://marketingplatform.google.com/about/analytics/terms/jp/" target="_blank" rel="noopener">Google アナリティクス利用規約</a>と'
+                    '<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシー</a>をご覧ください。'
+                    '無効にしたい場合は<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">オプトアウトアドオン</a>をご利用ください。</li>')
     if cfg.get("adsense_client"):
         ad_lines.append("<li>当サイトは第三者配信の広告サービス「Google AdSense」を利用しています。</li>")
         priv.append("<li>Google AdSense（Google社）：広告の表示のため、Cookieを使ってユーザーの興味に合わせた広告を表示することがあります。"
@@ -571,6 +585,8 @@ def main():
     body = fill(read_tpl("about_body.html"), {
         "AD_LINES": "".join(ad_lines), "PRIVACY_LINES": "".join(priv),
         "CONTACT": contact,
+        "ANALYTICS_NOTE": ("" if cfg.get("ga_id") else
+                           "<p>当サイトは、アクセス解析ツールは使っていません（導入する場合は、このページでお知らせします）。</p>"),
         "PRIVACY_FORM": ("<p>当サイトには会員登録はありません。お問い合わせフォーム（Googleフォーム）で入力いただいたお名前・メールアドレスなどは、"
                          "お問い合わせへの返信と対応のためだけに使い、法令に基づく場合を除いて第三者に渡すことはありません。"
                          "対応が終わったものは、必要な期間を過ぎたら削除します。</p>" if cfg.get("contact_url") else
