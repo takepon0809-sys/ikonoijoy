@@ -178,3 +178,50 @@
   .past .pd{flex:none;width:86px;color:var(--sub);font-size:12px}
   .past a:hover{color:var(--accent)}
   .more-link{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);font-weight:bold}
+
+  /* ===== テーマ：パステル（リボン・ハート・キラキラ） ===== */
+  :root{
+    --bg:#fff7fb; --ink:#4a3a4f; --sub:#8f7f95; --line:#f6dbe7;
+    --accent:#e2588e; --accent-soft:#ffe3ee; --mint:#4fb8a8; --mint-soft:#dcf6f1;
+    --amber:#c9952b; --amber-soft:#fff3d9; --pink:#f9b8cf; --mint-pastel:#bdeee5;
+  }
+  body{
+    font-family:"Hiragino Maru Gothic ProN","M PLUS Rounded 1c","Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","IPAPGothic",Meiryo,sans-serif;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(249,184,207,.35) 0 2px, transparent 3px) 0 0/90px 90px,
+      radial-gradient(circle at 70% 60%, rgba(189,238,229,.45) 0 2px, transparent 3px) 0 0/120px 120px,
+      linear-gradient(180deg,#fff4f9,#fffafc 40%,#f3fcfa);
+    background-attachment:fixed;
+  }
+  header{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);border-bottom:2px solid var(--line)}
+  .logo{font-size:23px;font-weight:900;letter-spacing:.02em;color:var(--ink)}
+  .logo span{color:#ff9fc2;-webkit-text-stroke:1px #e2588e;text-shadow:2px 2px 0 #fff,3px 3px 0 #ffd6e6}
+  .logo span::after{content:"🎀";font-size:17px;margin-left:2px;vertical-align:4px;-webkit-text-stroke:0;text-shadow:none}
+  .logo small{border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--sub)}
+  .hero,.mhero{background:linear-gradient(120deg,#ffe3ee,#fff6fa 50%,#dcf6f1)}
+  .card{border:2px solid var(--line);border-radius:22px;box-shadow:0 4px 14px rgba(226,88,142,.08)}
+  .card h2 .dot{width:auto;height:auto;background:none!important;border-radius:0}
+  .card h2 .dot::before{content:"♡";color:var(--accent);font-size:15px}
+  .today{position:relative;border:2.5px solid #f7a1c1;background:linear-gradient(160deg,#fff 50%,#ffeaf2 85%,#e5f8f4);box-shadow:0 6px 20px rgba(226,88,142,.15)}
+  .today::after{content:"🎀";position:absolute;top:-16px;right:18px;font-size:30px;transform:rotate(12deg)}
+  .today-label{background:linear-gradient(90deg,#ff8fb8,#e2588e);border-radius:999px;padding:3px 12px}
+  .today-head b{color:var(--ink)}
+  .today-head b::after{content:" ✦";font-size:18px;color:#f3c55c;vertical-align:8px}
+  .chip{border:1.5px solid var(--line)}
+  .chip.on{background:linear-gradient(90deg,#ff9fc2,#e2588e);border-color:transparent}
+  .chip:hover{border-color:var(--pink)}
+  .updated{border:1.5px solid var(--line)}
+  .tag{border-radius:999px}
+  .tv{background:#ffe3ee;color:#d64582}
+  .radio{background:#dcf6f1;color:#2f9a8a}
+  .stream{background:#e3eefc;color:#4677b8}
+  .live{background:#efe8ff;color:#7a5fd0}
+  .next{border-radius:16px;border:1.5px dashed #f7b9d0}
+  .mcard,.months a,.monthnav a,.sns a,.others a{border-width:1.5px;border-radius:18px}
+  .mcard{box-shadow:0 3px 10px rgba(226,88,142,.07)}
+  .mcard b::after{content:" ♡";color:var(--pink);font-size:14px}
+  .site-share{background:linear-gradient(120deg,#ffe3ee,#fff6fa 50%,#dcf6f1)}
+  .ss-title::before{content:"🎀 "}
+  .ss-title::after{content:" ✦";color:#f3c55c}
+  .x-cta{border-radius:22px}
+  footer{background:#fff;border-top:2px solid var(--line)}
