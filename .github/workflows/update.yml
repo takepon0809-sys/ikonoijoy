@@ -2,7 +2,7 @@ name: update
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # 30分ごと（GitHub 側の都合で数分〜十数分遅れることがあります）
+    - cron: "7,37 * * * *"   # 30分ごと（混み合う0分・30分を避けて7分・37分。GitHub 側の都合で遅れることがあります）
   workflow_dispatch:         # 手動実行ボタン
 
 permissions:
