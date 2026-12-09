@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T21:18+09:00",
+ "updated_at": "2026-12-09T22:09+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,22 @@
  "profiles_date": "2026-12-09",
  "news": [
   {
+   "id": "equal-love-news-12530",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-09",
+   "title": "【出演情報】テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
+   "members": [
+    "音嶋莉沙",
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12530"
+  },
+  {
    "id": "equal-love-news-12524",
    "src": "equal-love",
    "source": "公式サイト",
@@ -978,17 +994,30 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
-   "id": "equal-love-news-12506",
-   "src": "equal-love",
+   "id": "not-equal-me-news-8398",
+   "src": "not-equal-me",
    "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-11-30",
-   "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
+   "category": "お知らせ",
+   "date": "2026-12-09",
+   "title": "≠ME 13thシングル表題曲『君の青に成る』先行配信決定！",
    "members": [],
    "groups": [
-    "equal-love"
+    "not-equal-me"
    ],
-   "url": "https://equal-love.jp/news/detail/12506"
+   "url": "https://not-equal-me.jp/news/detail/8398"
+  },
+  {
+   "id": "not-equal-me-news-8394",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "リリース",
+   "date": "2026-12-09",
+   "title": "≠ME　13thシングルのタイトル・収録内容一部決定のお知らせ",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8394"
   },
   {
    "id": "not-equal-me-news-8392",
@@ -1102,34 +1131,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8269"
-  },
-  {
-   "id": "not-equal-me-news-8279",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "握手会",
-   "date": "2026-11-30",
-   "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤 第5販売のお知らせ",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8279"
-  },
-  {
-   "id": "not-equal-me-news-8281",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-11-30",
-   "title": "【出演情報】TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
-   "members": [
-    "櫻井もも"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8281"
   },
   {
    "id": "nearly-equal-joy-news-4216",
@@ -2305,6 +2306,24 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12393",
    "time": ""
+  },
+  {
+   "id": "equal-love-sch-12531-2026-12-23",
+   "detail_id": "12531",
+   "src": "equal-love",
+   "date": "2026-12-23",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
+   "members": [
+    "音嶋莉沙",
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12531",
+   "time": "19:00〜21:54"
   },
   {
    "id": "equal-love-sch-12282-2026-12-23",
