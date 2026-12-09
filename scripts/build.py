@@ -570,7 +570,11 @@ def main():
         contact = "お問い合わせ窓口は現在準備中です。"
     body = fill(read_tpl("about_body.html"), {
         "AD_LINES": "".join(ad_lines), "PRIVACY_LINES": "".join(priv),
-        "CONTACT": contact, "DOC_UPDATED": e(cfg.get("policy_updated", ""))})
+        "CONTACT": contact,
+        "PRIVACY_FORM": ("<p>当サイトには会員登録はありません。お問い合わせフォーム（Googleフォーム）で入力いただいたお名前・メールアドレスなどは、"
+                         "お問い合わせへの返信と対応のためだけに使い、法令に基づく場合を除いて第三者に渡すことはありません。"
+                         "対応が終わったものは、必要な期間を過ぎたら削除します。</p>" if cfg.get("contact_url") else
+                         "<p>当サイトには会員登録や入力フォームはなく、お名前やメールアドレスなどの個人情報を当サイトが直接集めることはありません。</p>"), "DOC_UPDATED": e(cfg.get("policy_updated", ""))})
     page("about/index.html", "../", f"このサイトについて・プライバシーポリシー｜{title}（非公式）",
          f"{title}（=LOVE・≠ME・≒JOY 非公式ファンサイト）の運営方針、免責事項、広告とプライバシーポリシー、お問い合わせについて。",
          body)
