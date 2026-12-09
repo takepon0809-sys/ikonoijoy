@@ -1,6 +1,6 @@
-# 今日のイコラブ（=LOVE 非公式ファンサイト）
+# 今日のイコノイジョイ（=LOVE・≠ME・≒JOY 非公式ファンサイト）
 
-公式サイトと公式YouTubeを30分ごとにチェックして、
+=LOVE・≠ME・≒JOY の3グループの公式サイトと公式YouTubeを30分ごとにチェックして、
 
 1. スケジュール・新着ニュースのページ（`docs/index.html`）を自動更新し、
 2. 新着があれば X に自動投稿し、毎朝7時台に「今日の予定」を投稿する
@@ -11,9 +11,11 @@
 
 | ファイル | 役割 |
 |---|---|
-| `scripts/collect.py` | 公式サイトのニュース・スケジュール（今月と来月）、メンバーの公式SNSリンク（1日1回）、公式YouTubeのRSSを取得 |
-| `scripts/build.py` | 取得したデータから公開ページ（トップ・メンバー一覧・メンバー別10ページ・sitemap.xml）を作成 |
-| `scripts/layout.html` / `index_body.html` / `member_body.html` / `members_index_body.html` / `style.css` | ページの見た目（共通部分・各ページの中身・デザイン） |
+| `scripts/common.py` | 3グループの設定（公式サイト・YouTube・X・ハッシュタグなど）と共通の道具 |
+| `scripts/collect.py` | 各グループの公式サイトのニュース・スケジュール（今月と来月）、メンバーのプロフィールと公式SNSリンク（1日1回）、公式YouTubeのRSSを取得 |
+| `scripts/backfill_archive.py` | 過去の予定をまとめて取り込む（最初に1回だけ手で実行。例: `python scripts/backfill_archive.py not-equal-me`） |
+| `scripts/build.py` | 取得したデータから公開ページ（3グループまとめのトップ・グループ別・メンバー一覧・メンバー別・過去の予定・sitemap.xml）を作成。グループをまたいだ同じ予定は1件にまとめます |
+| `scripts/layout.html` / `index_body.html` / `member_body.html` / `members_index_body.html` / `archive_body.html` / `style.css` | ページの見た目（共通部分・各ページの中身・デザイン） |
 | `scripts/post_x.py` | 新着を X に投稿（1回の実行で最大3件） |
 | `config.json` | サイトのURL、Xアカウント、アフィリエイトID、AdSense ID |
 | `state/` | 取得データと「既読」の記録（自動で更新・保存されます） |
@@ -61,6 +63,11 @@ X API は従量課金で、**リンク付きの投稿は通常の投稿より大
 
 IDを入れると、「発売・掲載情報」のボタンがアフィリエイトリンクになり、広告枠が表示されます。
 空欄のままなら普通の検索リンクになり、広告も出ません。
+
+## グループを増やす・変える
+
+`scripts/common.py` の `GROUPS` に、名前・公式サイトのURL・YouTubeのチャンネルID・X・ハッシュタグを足します。
+公式サイトが同じ作り（plusmember）なら、そのまま取得できます。過去の予定は `backfill_archive.py` で取り込みます。
 
 ## 運用上の注意
 

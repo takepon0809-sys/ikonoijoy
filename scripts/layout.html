@@ -24,8 +24,8 @@
 </head>
 <body>
 <header><div class="wrap head">
-  <a class="logo" href="{{ROOT}}">今日の<span>イコラブ</span><small>非公式ファンサイト</small></a>
-  <nav><a href="{{ROOT}}">今日・これから</a><a href="{{ROOT}}members/">メンバー別</a><a href="{{ROOT}}archive/">過去の予定</a><a href="{{ROOT}}#news">新着ニュース</a></nav>
+  <a class="logo" href="{{ROOT}}">今日の<span>イコノイジョイ</span><small>非公式ファンサイト</small></a>
+  <nav><a href="{{ROOT}}">今日・これから</a><a href="{{ROOT}}equal-love/">=LOVE</a><a href="{{ROOT}}not-equal-me/">≠ME</a><a href="{{ROOT}}nearly-equal-joy/">≒JOY</a><a href="{{ROOT}}members/">メンバー別</a><a href="{{ROOT}}archive/">過去の予定</a></nav>
 </div></header>
 
 {{BODY}}
@@ -57,14 +57,14 @@ document.querySelectorAll('.share').forEach(function (box) {
   });
   box.querySelector('.sc').addEventListener('click', function () { copy(this, 'コピーしました'); });
 });
-// メンバーで絞り込み
+// グループ・メンバーで絞り込み（data-f="g:グループ" または "m:メンバー名"）
 document.querySelectorAll('.chip').forEach(function (c) {
   c.addEventListener('click', function () {
     document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === c); });
-    var m = c.dataset.m;
+    var f = c.dataset.f || '', kind = f.slice(0, 1), val = f.slice(2);
     document.querySelectorAll('[data-members]').forEach(function (el) {
-      var list = el.dataset.members.split(' ');
-      el.classList.toggle('hidden', !!m && list.indexOf(m) < 0);
+      var list = (kind === 'g' ? el.dataset.groups : el.dataset.members).split(' ');
+      el.classList.toggle('hidden', !!val && list.indexOf(val) < 0);
     });
     document.querySelectorAll('.day').forEach(function (d) {
       d.classList.toggle('hidden', !d.querySelector('.ev:not(.hidden)'));

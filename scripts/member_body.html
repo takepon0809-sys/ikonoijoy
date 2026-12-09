@@ -1,7 +1,8 @@
-<section class="mhero"><div class="wrap">
-  <p class="crumb"><a href="{{ROOT}}">トップ</a> › <a href="{{ROOT}}members/">メンバー</a> › {{NAME}}</p>
+<section class="mhero hero-{{GKEY}}"><div class="wrap">
+  <p class="crumb"><a href="{{ROOT}}">トップ</a> › <a href="{{ROOT}}{{GKEY}}/">{{GNAME}}</a> › <a href="{{ROOT}}members/#{{GKEY}}">メンバー</a> › {{NAME}}</p>
+  <a class="gb gb-{{GKEY}}" href="{{ROOT}}{{GKEY}}/">{{GNAME}}</a>
   <h1>{{NAME}}<small>{{YOMI}}</small></h1>
-  <p class="msub">=LOVE（イコールラブ）{{NAME}}の出演予定・最新情報</p>
+  <p class="msub">{{GNAME}}（{{GKANA}}）{{NAME}}の出演予定・最新情報</p>
   <div class="sns">{{SNS}}</div>
   <span class="updated">最終チェック <b>{{UPDATED}}</b>（30分ごとに自動更新）</span>
 </div></section>
@@ -30,7 +31,7 @@
     {{X}}
     {{AD}}
     <div class="card others">
-      <h2><span class="dot" style="background:var(--sub)"></span>ほかのメンバー</h2>
+      <h2><span class="dot" style="background:var(--sub)"></span>{{GNAME}}のほかのメンバー</h2>
       {{OTHERS}}
     </div>
   </aside>

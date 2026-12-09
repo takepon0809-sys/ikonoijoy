@@ -1,10 +1,11 @@
 {
- "updated_at": "2026-12-09T19:41+09:00",
+ "updated_at": "2026-12-09T19:59+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
    "yomi": "Otani Emiri",
    "slug": "otani_emiri",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/otani_emiri",
    "links": [
     {
@@ -29,6 +30,7 @@
    "name": "大場花菜",
    "yomi": "Oba Hana",
    "slug": "oba_hana",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/oba_hana",
    "links": [
     {
@@ -57,6 +59,7 @@
    "name": "音嶋莉沙",
    "yomi": "Otoshima Risa",
    "slug": "otoshima_risa",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/otoshima_risa",
    "links": [
     {
@@ -81,6 +84,7 @@
    "name": "齋藤樹愛羅",
    "yomi": "Saito Kiara",
    "slug": "saito_kiara",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/saito_kiara",
    "links": [
     {
@@ -105,6 +109,7 @@
    "name": "佐々木舞香",
    "yomi": "Sasaki Maika",
    "slug": "sasaki_maika",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/sasaki_maika",
    "links": [
     {
@@ -125,6 +130,7 @@
    "name": "髙松瞳",
    "yomi": "Takamatsu Hitomi",
    "slug": "takamatsu_hitomi",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/takamatsu_hitomi",
    "links": [
     {
@@ -145,6 +151,7 @@
    "name": "瀧脇笙古",
    "yomi": "Takiwaki Shoko",
    "slug": "takiwaki_shoko",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/takiwaki_shoko",
    "links": [
     {
@@ -165,6 +172,7 @@
    "name": "野口衣織",
    "yomi": "Noguchi Iori",
    "slug": "noguchi_iori",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/noguchi_iori",
    "links": [
     {
@@ -185,6 +193,7 @@
    "name": "諸橋沙夏",
    "yomi": "Morohashi Sana",
    "slug": "morohashi_sana",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/morohashi_sana",
    "links": [
     {
@@ -205,6 +214,7 @@
    "name": "山本杏奈",
    "yomi": "Yamamoto Anna",
    "slug": "yamamoto_anna",
+   "group": "equal-love",
    "profile": "https://equal-love.jp/feature/yamamoto_anna",
    "links": [
     {
@@ -224,12 +234,623 @@
      "url": "https://www.tiktok.com/@equal_love_anna"
     }
    ]
+  },
+  {
+   "name": "尾木波菜",
+   "yomi": "Ogi Hana",
+   "slug": "ogi_hana",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_ogi_hana",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_HANA_OGI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/ogi_hana_"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/ogi_hana__"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_hana"
+    }
+   ]
+  },
+  {
+   "name": "落合希来里",
+   "yomi": "Ochiai Kirari",
+   "slug": "ochiai_kirari",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_ochiai_kirari",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_KIRARI_OCHIAI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/ochiai_kirari"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/_ochiaikirari_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_kirari"
+    }
+   ]
+  },
+  {
+   "name": "蟹沢萌子",
+   "yomi": "Kanisawa Moeko",
+   "slug": "kanisawa_moeko",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_kanisawa_moeko",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_MOEKO_KANISAWA"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/kanisawa_moeko"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/kanisawa_moeko_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_moeko"
+    }
+   ]
+  },
+  {
+   "name": "河口夏音",
+   "yomi": "Kawaguchi Natsune",
+   "slug": "kawaguchi_natsune",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_kawaguchi_natsune",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_NATSUNE_KAWAGUCHI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/kawaguchi_natsu"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/kawaguchi__natsune/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_natsune"
+    }
+   ]
+  },
+  {
+   "name": "川中子奈月心",
+   "yomi": "Kawanago Natsumi",
+   "slug": "kawanago_natsumi",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_kawanago_natsumi",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_NATSUMI_KAWANAGO"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/kawanagonatsumi"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/kawanago__natsumi/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_natsumi"
+    }
+   ]
+  },
+  {
+   "name": "櫻井もも",
+   "yomi": "Sakurai Momo",
+   "slug": "sakurai_momo",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_sakurai_momo",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_MOMO_SAKURAI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/_sakurai_momo_"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/sakurai_momo_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_momo?_t=8sVd37Fo5oO&_r=1"
+    }
+   ]
+  },
+  {
+   "name": "鈴木瞳美",
+   "yomi": "Suzuki Hitomi",
+   "slug": "suzuki_hitomi",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_suzuki_hitomi",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_HITOMI_SUZUKI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/suzuki_hitomi_"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/suzuki_hitomi__"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_hitomi"
+    }
+   ]
+  },
+  {
+   "name": "谷崎早耶",
+   "yomi": "Tanizaki Saya",
+   "slug": "tanizaki_saya",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_tanizaki_saya",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_SAYA_TANIZAKI"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/tanizaki_saya"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/tanizaki_saya__"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_saya"
+    }
+   ]
+  },
+  {
+   "name": "冨田菜々風",
+   "yomi": "Tomita Nanaka",
+   "slug": "tomita_nanaka",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_tomita_nanaka",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_NANAKA_TOMITA"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/tomita_nanaka"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/tomita_nanaka/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_nanaka7"
+    }
+   ]
+  },
+  {
+   "name": "永田詩央里",
+   "yomi": "Nagata Shiori",
+   "slug": "nagata_shiori",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_nagata_shiori",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_SHIORI_NAGATA"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/nagata_shiori_"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/nagata__shiori/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_shiori"
+    }
+   ]
+  },
+  {
+   "name": "本田珠由記",
+   "yomi": "Honda Miyuki",
+   "slug": "honda_miyuki",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_honda_miyuki",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/ME_MIYUKI_HONDA"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com/honda_miyuki_"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/honda_miyuki__"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@notequal_me_miyuki"
+    }
+   ]
+  },
+  {
+   "name": "林澪花",
+   "yomi": "Hayashi Reika",
+   "slug": "hayashi_reika",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_hayashi_reika",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://x.com/hayashi_reika_"
+    }
+   ]
+  },
+  {
+   "name": "宮野陽菜",
+   "yomi": "Miyano Hina",
+   "slug": "miyano_hina",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_miyano_hina",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://x.com/_miyano_hina_"
+    }
+   ]
+  },
+  {
+   "name": "吉野心春",
+   "yomi": "Yoshino Koharu",
+   "slug": "yoshino_koharu",
+   "group": "not-equal-me",
+   "profile": "https://not-equal-me.jp/feature/profile_yoshino_koharu",
+   "links": [
+    {
+     "label": "SHOWROOM",
+     "url": "https://x.com/yoshino_koharu_"
+    }
+   ]
+  },
+  {
+   "name": "逢田珠里依",
+   "yomi": "Aida Jurii",
+   "slug": "aida_jurii",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_aida_jurii",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/aida_jurii"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_JURII_AIDA"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/aida_jurii__/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_jurii"
+    }
+   ]
+  },
+  {
+   "name": "天野香乃愛",
+   "yomi": "Amano Konoa",
+   "slug": "amano_konoa",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_amano_konoa",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/amano_konoa"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_KONOA_AMANO"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/amano_konoa__/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_konoa"
+    }
+   ]
+  },
+  {
+   "name": "市原愛弓",
+   "yomi": "Ichihara Ayumi",
+   "slug": "ichihara_ayumi",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_ichihara_ayumi",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/ichihara_ayumi_"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_AYUMI_ICHIHARA"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/ichihara_ayumi_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_ayumi"
+    }
+   ]
+  },
+  {
+   "name": "江角怜音",
+   "yomi": "Esumi Renon",
+   "slug": "esumi_renon",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_esumi_renon",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/esumi_renon"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_RENON_ESUMI"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/esumi_renon/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_renon"
+    }
+   ]
+  },
+  {
+   "name": "大信田美月",
+   "yomi": "Oshida Mitsuki",
+   "slug": "oshida_mitsuki",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_oshida_mitsuki",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/oshida_mitsuki"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_MITSUKI_OSHIDA"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/oshida_mitsuki/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_mitsuki"
+    }
+   ]
+  },
+  {
+   "name": "大西葵",
+   "yomi": "Onishi Aoi",
+   "slug": "onishi_aoi",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_onishi_aoi",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/onishi_aoi"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_AOI_ONISHI"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/onishi_aoi_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_aoi"
+    }
+   ]
+  },
+  {
+   "name": "小澤愛実",
+   "yomi": "Ozawa Aimi",
+   "slug": "ozawa_aimi",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_ozawa_aimi",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/ozawa_aimi__"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_OZAWA_AIMI"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/ozawa_aimi_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_aimi"
+    }
+   ]
+  },
+  {
+   "name": "髙橋舞",
+   "yomi": "Takahashi Mai",
+   "slug": "takahashi_mai",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_takahashi_mai",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/takahashi_mai__"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_MAI_TAKAHASHI"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/takahashi_mai__/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_mai_"
+    }
+   ]
+  },
+  {
+   "name": "藤沢莉子",
+   "yomi": "Fujisawa Riko",
+   "slug": "fujisawa_riko",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_fujisawa_riko",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/fujisawa_riko"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_RIKO_FUJISAWA"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/fujisawa_riko/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_riko"
+    }
+   ]
+  },
+  {
+   "name": "村山結香",
+   "yomi": "Murayama Yuuka",
+   "slug": "murayama_yuuka",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_murayama_yuuka",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/murayama_yuuka"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_YUUKA_MURAYAMA"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/murayama_yuuka_/"
+    }
+   ]
+  },
+  {
+   "name": "山田杏佳",
+   "yomi": "Yamada Momoka",
+   "slug": "yamada_momoka",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_yamada_momoka",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/yamada_momoka__"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_MOMOKA_YAMADA"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/yamada_momoka_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_momoka"
+    }
+   ]
+  },
+  {
+   "name": "山野愛月",
+   "yomi": "Yamano Arisu",
+   "slug": "yamano_arisu",
+   "group": "nearly-equal-joy",
+   "profile": "https://nearly-equal-joy.jp/feature/profile_yamano_arisu",
+   "links": [
+    {
+     "label": "X",
+     "url": "https://twitter.com/yamano_arisu"
+    },
+    {
+     "label": "SHOWROOM",
+     "url": "https://www.showroom-live.com/r/JOY_ARISU_YAMANO"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/yamano_arisu_/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nearlyequal_joy_arisu"
+    }
+   ]
   }
  ],
  "profiles_date": "2026-12-09",
  "news": [
   {
-   "id": "news-12524",
+   "id": "equal-love-news-12524",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "メディア",
    "date": "2026-12-08",
@@ -237,32 +858,40 @@
    "members": [
     "野口衣織"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/news/detail/12524"
   },
   {
-   "id": "news-12517",
+   "id": "equal-love-news-12517",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "ライブ/イベント",
    "date": "2026-12-07",
    "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」特殊席＆注釈付き一般席＆ステージ見切れ席＆ステージバック席販売決定・FC販売受付開始のお知らせ",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12517"
   },
   {
-   "id": "news-12522",
+   "id": "equal-love-news-12522",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "メディア",
    "date": "2026-12-05",
    "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12522"
   },
   {
-   "id": "news-12520",
+   "id": "equal-love-news-12520",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "メディア",
    "date": "2026-12-05",
@@ -270,39 +899,53 @@
    "members": [
     "齋藤樹愛羅"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/news/detail/12520"
   },
   {
-   "id": "news-12515",
+   "id": "equal-love-news-12515",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "ライブ/イベント",
    "date": "2026-12-05",
    "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC先行チケット受付開始のお知らせ",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12515"
   },
   {
-   "id": "news-12514",
+   "id": "equal-love-news-12514",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "ライブ/イベント",
    "date": "2026-12-03",
    "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット受付開始のお知らせ",
    "members": [],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/news/detail/12514"
   },
   {
-   "id": "news-12509",
+   "id": "equal-love-news-12509",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "グッズ",
    "date": "2026-12-02",
    "title": "生写真セット(21stcw「夏名残サマーチューン」)発売！",
    "members": [],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/news/detail/12509"
   },
   {
-   "id": "news-12510",
+   "id": "equal-love-news-12510",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "メディア",
    "date": "2026-12-01",
@@ -310,10 +953,14 @@
    "members": [
     "瀧脇笙古"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/news/detail/12510"
   },
   {
-   "id": "news-12508",
+   "id": "equal-love-news-12508",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "お知らせ",
    "date": "2026-12-01",
@@ -325,23 +972,316 @@
     "髙松瞳",
     "野口衣織"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
-   "id": "news-12506",
+   "id": "equal-love-news-12506",
+   "src": "equal-love",
    "source": "公式サイト",
    "category": "メディア",
    "date": "2026-11-30",
    "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12506"
+  },
+  {
+   "id": "not-equal-me-news-8392",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-08",
+   "title": "【出演情報】フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春",
+   "members": [
+    "林澪花",
+    "宮野陽菜",
+    "吉野心春"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8392"
+  },
+  {
+   "id": "not-equal-me-news-8116",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-08",
+   "title": "【掲載情報】双葉社「EX大衆1・2月合併号」※落合希来里",
+   "members": [
+    "落合希来里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8116"
+  },
+  {
+   "id": "not-equal-me-news-8382",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "グッズ",
+   "date": "2026-12-03",
+   "title": "生写真セット(フランス②)発売！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8382"
+  },
+  {
+   "id": "not-equal-me-news-8375",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "握手会",
+   "date": "2026-12-03",
+   "title": "【振替・返品対応のお知らせ】≠ME 11thシングル「排他的ファイター」ノイミー盤発売記念 個別お話し会・ツーショット撮影会（中止分）",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8375"
+  },
+  {
+   "id": "not-equal-me-news-8376",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "握手会",
+   "date": "2026-12-03",
+   "title": "≠ME 13thシングル ノイミー盤発売記念 個別お話し会・ツーショット撮影会開催決定！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8376"
+  },
+  {
+   "id": "not-equal-me-news-8372",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-02",
+   "title": "【出演情報】KNBテレビ「ワンエフ」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8372"
+  },
+  {
+   "id": "not-equal-me-news-8280",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-01",
+   "title": "【≠ME Official Fan Club】谷崎早耶・蟹沢萌子バースデーコンテンツ更新！",
+   "members": [
+    "蟹沢萌子",
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8280"
+  },
+  {
+   "id": "not-equal-me-news-8269",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-11-30",
+   "title": "ブログページリニューアルのお知らせ",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8269"
+  },
+  {
+   "id": "not-equal-me-news-8279",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "握手会",
+   "date": "2026-11-30",
+   "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤 第5販売のお知らせ",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8279"
+  },
+  {
+   "id": "not-equal-me-news-8281",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-11-30",
+   "title": "【出演情報】TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8281"
+  },
+  {
+   "id": "nearly-equal-joy-news-4216",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-09",
+   "title": "【出演情報】テレビ埼玉「マチコミ」※藤沢莉子",
+   "members": [
+    "藤沢莉子"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4216"
+  },
+  {
+   "id": "nearly-equal-joy-news-4209",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-08",
+   "title": "【出演情報】FM AICHI「沢井里奈のさわやか#さわーたいむ」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4209"
+  },
+  {
+   "id": "nearly-equal-joy-news-4207",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-08",
+   "title": "【出演情報】FM AICHI「中電シーティーアイWelcome Generation」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4207"
+  },
+  {
+   "id": "nearly-equal-joy-news-4199",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-08",
+   "title": "『IKONOIJOY Puzzle No.1決定戦 本戦』FC限定チケット受付開始のお知らせ",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4199"
+  },
+  {
+   "id": "nearly-equal-joy-news-4202",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-08",
+   "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」マリアンネ役で小澤愛実の出演決定！",
+   "members": [
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4202"
+  },
+  {
+   "id": "nearly-equal-joy-news-4203",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-07",
+   "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4203"
+  },
+  {
+   "id": "nearly-equal-joy-news-4200",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-07",
+   "title": "【出演情報】Fm yokohama「Tresen」※小澤愛実、山田杏佳",
+   "members": [
+    "小澤愛実",
+    "山田杏佳"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4200"
+  },
+  {
+   "id": "nearly-equal-joy-news-4205",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-07",
+   "title": "【掲載情報】「BOMB 1月号」※逢田珠里依、藤沢莉子",
+   "members": [
+    "逢田珠里依",
+    "藤沢莉子"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4205"
+  },
+  {
+   "id": "nearly-equal-joy-news-4196",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-07",
+   "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 映像商品発売決定！",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4196"
+  },
+  {
+   "id": "nearly-equal-joy-news-4190",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-07",
+   "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」  発売記念オンライン個別サイン会開催決定!!",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4190"
   }
  ],
  "youtube": [
   {
-   "id": "yt-jr_IEdOX6lc",
+   "id": "equal-love-yt-jr_IEdOX6lc",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-14",
@@ -349,10 +1289,14 @@
    "members": [
     "山本杏奈"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/jr_IEdOX6lc"
   },
   {
-   "id": "yt-BhBl5Lp67dk",
+   "id": "equal-love-yt-BhBl5Lp67dk",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-14",
@@ -360,10 +1304,14 @@
    "members": [
     "諸橋沙夏"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/BhBl5Lp67dk"
   },
   {
-   "id": "yt-97BXESXjdOs",
+   "id": "equal-love-yt-97BXESXjdOs",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-13",
@@ -371,10 +1319,14 @@
    "members": [
     "野口衣織"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/97BXESXjdOs"
   },
   {
-   "id": "yt-czy844ZUvzI",
+   "id": "equal-love-yt-czy844ZUvzI",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-13",
@@ -382,10 +1334,14 @@
    "members": [
     "瀧脇笙古"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/czy844ZUvzI"
   },
   {
-   "id": "yt-eOJHqbN_TAs",
+   "id": "equal-love-yt-eOJHqbN_TAs",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-12",
@@ -393,10 +1349,14 @@
    "members": [
     "髙松瞳"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/eOJHqbN_TAs"
   },
   {
-   "id": "yt-0SQgtf8DzrM",
+   "id": "equal-love-yt-0SQgtf8DzrM",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-12",
@@ -404,10 +1364,14 @@
    "members": [
     "佐々木舞香"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/0SQgtf8DzrM"
   },
   {
-   "id": "yt-kSUj9lUyLpk",
+   "id": "equal-love-yt-kSUj9lUyLpk",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-11",
@@ -415,10 +1379,14 @@
    "members": [
     "齋藤樹愛羅"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/kSUj9lUyLpk"
   },
   {
-   "id": "yt-S2eHj8VmEi0",
+   "id": "equal-love-yt-S2eHj8VmEi0",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-11",
@@ -426,10 +1394,14 @@
    "members": [
     "音嶋莉沙"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/S2eHj8VmEi0"
   },
   {
-   "id": "yt-VjAZTmkBJYQ",
+   "id": "equal-love-yt-VjAZTmkBJYQ",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-10",
@@ -437,10 +1409,14 @@
    "members": [
     "大場花菜"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/VjAZTmkBJYQ"
   },
   {
-   "id": "yt-c0dlRRjd-dc",
+   "id": "equal-love-yt-c0dlRRjd-dc",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-10-10",
@@ -448,52 +1424,66 @@
    "members": [
     "大谷映美里"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/c0dlRRjd-dc"
   },
   {
-   "id": "yt-CRHXjLot5r4",
+   "id": "equal-love-yt-CRHXjLot5r4",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-09-23",
    "title": "“사랑、시작했습니다(Korean ver.)” 음원 공개가 시작되었습니다! 💘「恋、はじめました。」(Korean ver.)ぜひお聴きください！#인기가요 #人気歌謡#이코러브",
    "members": [],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/CRHXjLot5r4"
   },
   {
-   "id": "yt-Y5eFvtwVdYU",
+   "id": "equal-love-yt-Y5eFvtwVdYU",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "動画",
    "date": "2026-09-11",
    "title": "【特別公開】＝LOVE（イコールラブ）/『「部活中に目が合うなって思ってたんだ」』（TOKYO IDOL FESTIVAL 2026）",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://www.youtube.com/watch?v=Y5eFvtwVdYU"
   },
   {
-   "id": "yt--acS8BRlNuE",
+   "id": "equal-love-yt--acS8BRlNuE",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "動画",
    "date": "2026-09-06",
    "title": "＝LOVE（イコールラブ）/ 21st Single『恋、はじめました。』Dance version",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://www.youtube.com/watch?v=-acS8BRlNuE"
   },
   {
-   "id": "yt-T4cqqbKfGcA",
+   "id": "equal-love-yt-T4cqqbKfGcA",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "動画",
    "date": "2026-09-06",
    "title": "＝LOVE（イコールラブ）/ 21st Single『Making of 恋、はじめました。』",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://www.youtube.com/watch?v=T4cqqbKfGcA"
   },
   {
-   "id": "yt-iol33RJffaA",
+   "id": "equal-love-yt-iol33RJffaA",
+   "src": "equal-love",
    "source": "YouTube",
    "category": "ショート",
    "date": "2026-09-01",
@@ -501,13 +1491,447 @@
    "members": [
     "大谷映美里"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://www.youtube.com/shorts/iol33RJffaA"
+  },
+  {
+   "id": "not-equal-me-yt-Jd_jYE0V_jI",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "「≠ME 名無しのシンデレラ FINAL」完全版 / ≠ME (ノットイコールミー)",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/watch?v=Jd_jYE0V_jI"
+  },
+  {
+   "id": "not-equal-me-yt-Ww8VSizauO8",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-08",
+   "title": "12月2日発売「≠ME 7th PREMIUM ANNIVERSARY CONCERT」より#きゅんかわ人生 をお届けします。#ノイミー7周年 #ノイミー #shorts",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/Ww8VSizauO8"
+  },
+  {
+   "id": "not-equal-me-yt-8-1pwbjseuU",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-07",
+   "title": "『名無しのシンデレラ』Member Focus #本田珠由記 いよいよ本日深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "本田珠由記"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/8-1pwbjseuU"
+  },
+  {
+   "id": "not-equal-me-yt-hm30APSaZAc",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-07",
+   "title": "『名無しのシンデレラ』Member Focus #永田詩央里 いよいよ本日深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/hm30APSaZAc"
+  },
+  {
+   "id": "not-equal-me-yt-njahUW1OudU",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-07",
+   "title": "12月2日発売「≠ME 7th PREMIUM ANNIVERSARY CONCERT」より#モブノデレラ をお届けします。#ノイミー7周年 #ノイミー #shorts",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/njahUW1OudU"
+  },
+  {
+   "id": "not-equal-me-yt-CYg3P2wLHig",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-07",
+   "title": "12月2日発売「≠ME 7th PREMIUM ANNIVERSARY CONCERT」より#はんぶんこクリスマス をお届けします。#ノイミー7周年 #ノイミー #shorts",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/CYg3P2wLHig"
+  },
+  {
+   "id": "not-equal-me-yt-AVYNKERhioI",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-06",
+   "title": "『名無しのシンデレラ』Member Focus #冨田菜々風 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/AVYNKERhioI"
+  },
+  {
+   "id": "not-equal-me-yt-OQAKYYDf8tY",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-06",
+   "title": "『名無しのシンデレラ』Member Focus #谷崎早耶 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/OQAKYYDf8tY"
+  },
+  {
+   "id": "not-equal-me-yt-uAuvk-oIWT0",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-06",
+   "title": "『名無しのシンデレラ』Member Focus #鈴木瞳美 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/uAuvk-oIWT0"
+  },
+  {
+   "id": "not-equal-me-yt-M9z3XLd6Gbs",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-05",
+   "title": "『名無しのシンデレラ』Member Focus #櫻井もも  いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/M9z3XLd6Gbs"
+  },
+  {
+   "id": "not-equal-me-yt-IzWJHU2XFww",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-05",
+   "title": "『名無しのシンデレラ』Member Focus #川中子奈月心 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "川中子奈月心"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/IzWJHU2XFww"
+  },
+  {
+   "id": "not-equal-me-yt-0aRmfRCFCQI",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-05",
+   "title": "『名無しのシンデレラ』Member Focus #河口夏音 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "河口夏音"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/0aRmfRCFCQI"
+  },
+  {
+   "id": "not-equal-me-yt-Snez1g-c5c8",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-05",
+   "title": "12月2日発売「≠ME 7th PREMIUM ANNIVERSARY CONCERT」より#誰もいない森の奥で一本の木が倒れたら音はするか ？をお届け。#ノイミー7周年 #ノイミー #shorts",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/Snez1g-c5c8"
+  },
+  {
+   "id": "not-equal-me-yt-ZB9Um5NeXPM",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-04",
+   "title": "『名無しのシンデレラ』Member Focus #蟹沢萌子 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "蟹沢萌子"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/ZB9Um5NeXPM"
+  },
+  {
+   "id": "not-equal-me-yt-q2qYwVu1d98",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-04",
+   "title": "『名無しのシンデレラ』Member Focus #落合希来里 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
+   "members": [
+    "落合希来里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/q2qYwVu1d98"
+  },
+  {
+   "id": "nearly-equal-joy-yt-yn-kPCm7yp4",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-08",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 山田杏佳（YAMADA MOMOKA）  #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "山田杏佳"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/yn-kPCm7yp4"
+  },
+  {
+   "id": "nearly-equal-joy-yt-WTw1mudmbWA",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-07",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 山野愛月（YAMANO ARISU）  #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "山野愛月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/WTw1mudmbWA"
+  },
+  {
+   "id": "nearly-equal-joy-yt-vOJNXYmzoF0",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "動画",
+   "date": "2026-12-06",
+   "title": "≒JOY（ニアリーイコールジョイ）/ Documentary of ≒JOY -Episode9- 『夢を歌った日』",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/watch?v=vOJNXYmzoF0"
+  },
+  {
+   "id": "nearly-equal-joy-yt-Rb9GGt6T6cI",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-06",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 逢田珠里依（AIDA JURII）  #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "逢田珠里依"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/Rb9GGt6T6cI"
+  },
+  {
+   "id": "nearly-equal-joy-yt-bgf7ndQ5uzw",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "動画",
+   "date": "2026-12-05",
+   "title": "≒JOY（ニアリーイコールジョイ）/ 6th Single 表題曲 『ロックスター様』 Position Shuffle version",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/watch?v=bgf7ndQ5uzw"
+  },
+  {
+   "id": "nearly-equal-joy-yt-drSDHkyWa7I",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-05",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 天野香乃愛（AMANO KONOA）  #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "天野香乃愛"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/drSDHkyWa7I"
+  },
+  {
+   "id": "nearly-equal-joy-yt-lnOXAwDGvp4",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-04",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 市原愛弓（ICHIHARA AYUMI）  #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "市原愛弓"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/lnOXAwDGvp4"
+  },
+  {
+   "id": "nearly-equal-joy-yt-AdJQFi1D80c",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "動画",
+   "date": "2026-12-04",
+   "title": "≒JOY（ニアリーイコールジョイ）/ 6th Single 表題曲 『ロックスター様』Dance Practice version",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/watch?v=AdJQFi1D80c"
+  },
+  {
+   "id": "nearly-equal-joy-yt-2xykkuFtgao",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-03",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 江角怜音（ESUMI RENON） #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/2xykkuFtgao"
+  },
+  {
+   "id": "nearly-equal-joy-yt-jrJOw3cRAQ4",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-02",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Break ver.  / 大信田美月（OSHIDA MITSUKI）#ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "大信田美月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/jrJOw3cRAQ4"
+  },
+  {
+   "id": "nearly-equal-joy-yt-Pgaf9ctzf1w",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-01",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Break ver.  / 大西 葵（ONISHI AOI）#ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "大西葵"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/Pgaf9ctzf1w"
+  },
+  {
+   "id": "nearly-equal-joy-yt-lj1UqnGfeqo",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-11-30",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Break ver.  / 小澤愛実（OZAWA AIMI）#ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/lj1UqnGfeqo"
+  },
+  {
+   "id": "nearly-equal-joy-yt-RvEvAgxQrAA",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-11-29",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Break ver.  / 髙橋 舞（TAKAHASHI MAI）#ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "髙橋舞"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/RvEvAgxQrAA"
+  },
+  {
+   "id": "nearly-equal-joy-yt-Xb9Ji2e9MRM",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-11-28",
+   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」香川公演『どんな君も どんな夜も』披露  #必殺ウインクガール  #shorts",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/Xb9Ji2e9MRM"
+  },
+  {
+   "id": "nearly-equal-joy-yt-T1QDSVovg9g",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-11-28",
+   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」香川公演『どんな君も どんな夜も』披露  #どんな君もどんな夜も  #shorts",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/T1QDSVovg9g"
   }
  ],
  "schedule": [
   {
-   "id": "sch-12495-2026-12-01",
+   "id": "equal-love-sch-12495-2026-12-01",
    "detail_id": "12495",
+   "src": "equal-love",
    "date": "2026-12-01",
    "category": "メディア",
    "kind": "tv",
@@ -515,12 +1939,16 @@
    "members": [
     "齋藤樹愛羅"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12495",
    "time": ""
   },
   {
-   "id": "sch-12511-2026-12-01",
+   "id": "equal-love-sch-12511-2026-12-01",
    "detail_id": "12511",
+   "src": "equal-love",
    "date": "2026-12-01",
    "category": "メディア",
    "kind": "magazine",
@@ -528,25 +1956,31 @@
    "members": [
     "瀧脇笙古"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12511",
    "time": ""
   },
   {
-   "id": "sch-12386-2026-12-02",
+   "id": "equal-love-sch-12386-2026-12-02",
    "detail_id": "12386",
+   "src": "equal-love",
    "date": "2026-12-02",
    "category": "メディア",
    "kind": "tv",
    "title": "フジテレビ系列「2026 FNS歌謡祭 第1夜」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12386",
    "time": ""
   },
   {
-   "id": "sch-12472-2026-12-04",
+   "id": "equal-love-sch-12472-2026-12-04",
    "detail_id": "12472",
+   "src": "equal-love",
    "date": "2026-12-04",
    "category": "メディア",
    "kind": "tv",
@@ -555,12 +1989,16 @@
     "大場花菜",
     "山本杏奈"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12472",
    "time": ""
   },
   {
-   "id": "sch-10749-2026-12-04",
+   "id": "equal-love-sch-10749-2026-12-04",
    "detail_id": "10749",
+   "src": "equal-love",
    "date": "2026-12-04",
    "category": "メディア",
    "kind": "stream",
@@ -568,12 +2006,16 @@
    "members": [
     "大場花菜"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/10749",
    "time": ""
   },
   {
-   "id": "sch-12496-2026-12-05",
+   "id": "equal-love-sch-12496-2026-12-05",
    "detail_id": "12496",
+   "src": "equal-love",
    "date": "2026-12-05",
    "category": "メディア",
    "kind": "tv",
@@ -581,25 +2023,35 @@
    "members": [
     "齋藤樹愛羅"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12496",
    "time": ""
   },
   {
-   "id": "sch-11192-2026-12-06",
+   "id": "equal-love-sch-11192-2026-12-06",
    "detail_id": "11192",
+   "src": "equal-love",
    "date": "2026-12-06",
    "category": "メディア",
    "kind": "radio",
    "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
    "members": [
-    "齋藤樹愛羅"
+    "齋藤樹愛羅",
+    "櫻井もも"
+   ],
+   "groups": [
+    "equal-love",
+    "not-equal-me"
    ],
    "url": "https://equal-love.jp/schedule/detail/11192",
    "time": ""
   },
   {
-   "id": "sch-12310-2026-12-06",
+   "id": "equal-love-sch-12310-2026-12-06",
    "detail_id": "12310",
+   "src": "equal-love",
    "date": "2026-12-06",
    "category": "メディア",
    "kind": "radio",
@@ -607,38 +2059,46 @@
    "members": [
     "大場花菜"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12310",
    "time": ""
   },
   {
-   "id": "sch-10454-2026-12-07",
+   "id": "equal-love-sch-10454-2026-12-07",
    "detail_id": "10454",
+   "src": "equal-love",
    "date": "2026-12-07",
    "category": "メディア",
    "kind": "radio",
    "title": "ニッポン放送「＝LOVEのイコラフ」",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/10454",
    "time": ""
   },
   {
-   "id": "sch-11689-2026-12-08",
+   "id": "equal-love-sch-11689-2026-12-08",
    "detail_id": "11689",
+   "src": "equal-love",
    "date": "2026-12-08",
    "category": "メディア",
    "kind": "stream",
    "title": "フジテレビ・FODプレミアム「キミはもっと＝LOVEを愛せるか!!!」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/11689",
    "time": ""
   },
   {
-   "id": "sch-10506-2026-12-10",
+   "id": "equal-love-sch-10506-2026-12-10",
    "detail_id": "10506",
+   "src": "equal-love",
    "date": "2026-12-10",
    "category": "メディア",
    "kind": "stream",
@@ -646,12 +2106,16 @@
    "members": [
     "山本杏奈"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/10506",
    "time": "19:00～19:50"
   },
   {
-   "id": "sch-12501-2026-12-11",
+   "id": "equal-love-sch-12501-2026-12-11",
    "detail_id": "12501",
+   "src": "equal-love",
    "date": "2026-12-11",
    "category": "メディア",
    "kind": "stream",
@@ -659,12 +2123,16 @@
    "members": [
     "野口衣織"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12501",
    "time": ""
   },
   {
-   "id": "sch-10750-2026-12-11",
+   "id": "equal-love-sch-10750-2026-12-11",
    "detail_id": "10750",
+   "src": "equal-love",
    "date": "2026-12-11",
    "category": "メディア",
    "kind": "stream",
@@ -672,12 +2140,16 @@
    "members": [
     "大場花菜"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/10750",
    "time": "12:00〜"
   },
   {
-   "id": "sch-12505-2026-12-12",
+   "id": "equal-love-sch-12505-2026-12-12",
    "detail_id": "12505",
+   "src": "equal-love",
    "date": "2026-12-12",
    "category": "メディア",
    "kind": "tv",
@@ -685,23 +2157,31 @@
    "members": [
     "瀧脇笙古"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12505",
    "time": "21:00〜21:54"
   },
   {
-   "id": "sch-12469-2026-12-12",
+   "id": "equal-love-sch-12469-2026-12-12",
    "detail_id": "12469",
+   "src": "equal-love",
    "date": "2026-12-12",
    "category": "メディア",
    "kind": "stream",
    "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
    "members": [],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12469",
    "time": "12:00〜"
   },
   {
-   "id": "sch-12521-2026-12-12",
+   "id": "equal-love-sch-12521-2026-12-12",
    "detail_id": "12521",
+   "src": "equal-love",
    "date": "2026-12-12",
    "category": "メディア",
    "kind": "tv",
@@ -709,51 +2189,61 @@
    "members": [
     "齋藤樹愛羅"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12521",
    "time": "19:56～20:54"
   },
   {
-   "id": "sch-12523-2026-12-12",
+   "id": "equal-love-sch-12523-2026-12-12",
    "detail_id": "12523",
+   "src": "equal-love",
    "date": "2026-12-12",
    "category": "メディア",
    "kind": "tv",
    "title": "NHK総合「Venue101」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12523",
    "time": "23:00～23:30"
   },
   {
-   "id": "sch-12507-2026-12-14",
+   "id": "equal-love-sch-12507-2026-12-14",
    "detail_id": "12507",
+   "src": "equal-love",
    "date": "2026-12-14",
    "category": "メディア",
    "kind": "tv",
    "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12507",
    "time": "18:30～21:30"
   },
   {
-   "id": "sch-10455-2026-12-14",
+   "id": "equal-love-sch-10455-2026-12-14",
    "detail_id": "10455",
+   "src": "equal-love",
    "date": "2026-12-14",
    "category": "メディア",
    "kind": "radio",
    "title": "ニッポン放送「＝LOVEのイコラフ」",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/10455",
    "time": "19:40〜20:00"
   },
   {
-   "id": "sch-10751-2026-12-18",
+   "id": "equal-love-sch-10751-2026-12-18",
    "detail_id": "10751",
+   "src": "equal-love",
    "date": "2026-12-18",
    "category": "メディア",
    "kind": "stream",
@@ -761,12 +2251,16 @@
    "members": [
     "大場花菜"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/10751",
    "time": "12:00〜"
   },
   {
-   "id": "sch-12398-2026-12-19",
+   "id": "equal-love-sch-12398-2026-12-19",
    "detail_id": "12398",
+   "src": "equal-love",
    "date": "2026-12-19",
    "category": "メディア",
    "kind": "tv",
@@ -774,64 +2268,76 @@
    "members": [
     "野口衣織"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12398",
    "time": "20:00～"
   },
   {
-   "id": "sch-10456-2026-12-21",
+   "id": "equal-love-sch-10456-2026-12-21",
    "detail_id": "10456",
+   "src": "equal-love",
    "date": "2026-12-21",
    "category": "メディア",
    "kind": "radio",
    "title": "ニッポン放送「＝LOVEのイコラフ」",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/10456",
    "time": "19:40〜20:00"
   },
   {
-   "id": "sch-12393-2026-12-22",
+   "id": "equal-love-sch-12393-2026-12-22",
    "detail_id": "12393",
+   "src": "equal-love",
    "date": "2026-12-22",
    "category": "メディア",
    "kind": "magazine",
    "title": "小学館「美的 2027年2月号」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12393",
    "time": ""
   },
   {
-   "id": "sch-12282-2026-12-23",
+   "id": "equal-love-sch-12282-2026-12-23",
    "detail_id": "12282",
+   "src": "equal-love",
    "date": "2026-12-23",
    "category": "リリース",
    "kind": "release",
    "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12282",
    "time": ""
   },
   {
-   "id": "sch-12503-2026-12-25",
+   "id": "equal-love-sch-12503-2026-12-25",
    "detail_id": "12503",
+   "src": "equal-love",
    "date": "2026-12-25",
    "category": "メディア",
    "kind": "tv",
    "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12503",
    "time": ""
   },
   {
-   "id": "sch-10752-2026-12-25",
+   "id": "equal-love-sch-10752-2026-12-25",
    "detail_id": "10752",
+   "src": "equal-love",
    "date": "2026-12-25",
    "category": "メディア",
    "kind": "stream",
@@ -839,38 +2345,46 @@
    "members": [
     "大場花菜"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/10752",
    "time": ""
   },
   {
-   "id": "sch-10457-2026-12-28",
+   "id": "equal-love-sch-10457-2026-12-28",
    "detail_id": "10457",
+   "src": "equal-love",
    "date": "2026-12-28",
    "category": "メディア",
    "kind": "radio",
    "title": "ニッポン放送「＝LOVEのイコラフ」",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/10457",
    "time": ""
   },
   {
-   "id": "sch-12409-2026-12-31",
+   "id": "equal-love-sch-12409-2026-12-31",
    "detail_id": "12409",
+   "src": "equal-love",
    "date": "2026-12-31",
    "category": "メディア",
    "kind": "tv",
    "title": "NHK「第77回NHK紅白歌合戦」※＝LOVE",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12409",
    "time": ""
   },
   {
-   "id": "sch-12390-2027-01-10",
+   "id": "equal-love-sch-12390-2027-01-10",
    "detail_id": "12390",
+   "src": "equal-love",
    "date": "2027-01-10",
    "category": "ライブ/イベント",
    "kind": "live",
@@ -878,33 +2392,1178 @@
    "members": [
     "野口衣織"
    ],
+   "groups": [
+    "equal-love"
+   ],
    "url": "https://equal-love.jp/schedule/detail/12390",
    "time": ""
   },
   {
-   "id": "sch-11617-2027-01-19",
+   "id": "equal-love-sch-11617-2027-01-19",
    "detail_id": "11617",
+   "src": "equal-love",
    "date": "2027-01-19",
    "category": "ライブ/イベント",
    "kind": "live",
    "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」東京都・東京ドーム",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/11617",
    "time": ""
   },
   {
-   "id": "sch-11618-2027-01-20",
+   "id": "equal-love-sch-11618-2027-01-20",
    "detail_id": "11618",
+   "src": "equal-love",
    "date": "2027-01-20",
    "category": "ライブ/イベント",
    "kind": "live",
    "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」 東京都・東京ドーム",
-   "members": [
-    "グループ"
+   "members": [],
+   "groups": [
+    "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/11618",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6287-2026-12-02",
+   "detail_id": "6287",
+   "src": "not-equal-me",
+   "date": "2026-12-02",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6287",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8096-2026-12-02",
+   "detail_id": "8096",
+   "src": "not-equal-me",
+   "date": "2026-12-02",
+   "category": "リリース",
+   "kind": "release",
+   "title": "【発売日】「≠ME 7th ANNIVERSARY PREMIUM CONCERT」映像作品",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8096",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7390-2026-12-02",
+   "detail_id": "7390",
+   "src": "not-equal-me",
+   "date": "2026-12-02",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7390",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8120-2026-12-03",
+   "detail_id": "8120",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8120",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8271-2026-12-03",
+   "detail_id": "8271",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "release",
+   "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8271",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8282-2026-12-03",
+   "detail_id": "8282",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8282",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8275-2026-12-03",
+   "detail_id": "8275",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
+   "members": [
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8275",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7774-2026-12-03",
+   "detail_id": "7774",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+   "members": [
+    "蟹沢萌子"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7774",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8373-2026-12-04",
+   "detail_id": "8373",
+   "src": "not-equal-me",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "KNBテレビ「ワンエフ」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8373",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6565-2026-12-04",
+   "detail_id": "6565",
+   "src": "not-equal-me",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+   "members": [
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6565",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7581-2026-12-04",
+   "detail_id": "7581",
+   "src": "not-equal-me",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7581",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6496-2026-12-05",
+   "detail_id": "6496",
+   "src": "not-equal-me",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6496",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7872-2026-12-05",
+   "detail_id": "7872",
+   "src": "not-equal-me",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+   "members": [
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7872",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6370-2026-12-06",
+   "detail_id": "6370",
+   "src": "not-equal-me",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6370",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7542-2026-12-06",
+   "detail_id": "7542",
+   "src": "not-equal-me",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
+   "members": [
+    "蟹沢萌子"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7542",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7152-2026-12-06",
+   "detail_id": "7152",
+   "src": "not-equal-me",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+   "members": [
+    "齋藤樹愛羅",
+    "櫻井もも"
+   ],
+   "groups": [
+    "equal-love",
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7152",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7745-2026-12-07",
+   "detail_id": "7745",
+   "src": "not-equal-me",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ(関東ローカル)『≠ME 名無しのシンデレラ』",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7745",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7391-2026-12-09",
+   "detail_id": "7391",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7391",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6288-2026-12-09",
+   "detail_id": "6288",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6288",
+   "time": "毎週水曜日25:00〜26:00"
+  },
+  {
+   "id": "not-equal-me-sch-8113-2026-12-09",
+   "detail_id": "8113",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8113",
+   "time": "18:30〜21:54"
+  },
+  {
+   "id": "not-equal-me-sch-8393-2026-12-09",
+   "detail_id": "8393",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春",
+   "members": [
+    "林澪花",
+    "宮野陽菜",
+    "吉野心春"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8393",
+   "time": "05:25〜"
+  },
+  {
+   "id": "not-equal-me-sch-6497-2026-12-12",
+   "detail_id": "6497",
+   "src": "not-equal-me",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6497",
+   "time": "24:00～24:30"
+  },
+  {
+   "id": "not-equal-me-sch-6371-2026-12-13",
+   "detail_id": "6371",
+   "src": "not-equal-me",
+   "date": "2026-12-13",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6371",
+   "time": "23:30～24:00"
+  },
+  {
+   "id": "not-equal-me-sch-8117-2026-12-15",
+   "detail_id": "8117",
+   "src": "not-equal-me",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "双葉社「EX大衆1・2月合併号」※落合希来里",
+   "members": [
+    "落合希来里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8117",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6498-2026-12-19",
+   "detail_id": "6498",
+   "src": "not-equal-me",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6498",
+   "time": "24:00～24:30"
+  },
+  {
+   "id": "not-equal-me-sch-6372-2026-12-20",
+   "detail_id": "6372",
+   "src": "not-equal-me",
+   "date": "2026-12-20",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6372",
+   "time": "23:30～24:00"
+  },
+  {
+   "id": "not-equal-me-sch-8030-2026-12-24",
+   "detail_id": "8030",
+   "src": "not-equal-me",
+   "date": "2026-12-24",
+   "category": "ライブ/イベント",
+   "kind": "live",
+   "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8030",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6499-2026-12-26",
+   "detail_id": "6499",
+   "src": "not-equal-me",
+   "date": "2026-12-26",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6499",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6373-2026-12-27",
+   "detail_id": "6373",
+   "src": "not-equal-me",
+   "date": "2026-12-27",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6373",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8026-2027-01-11",
+   "detail_id": "8026",
+   "src": "not-equal-me",
+   "date": "2027-01-11",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤発売記念「スペシャルツーショット撮影会」＆「≠MEオリジナルポストカードサイン会」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8026",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7752-2027-01-29",
+   "detail_id": "7752",
+   "src": "not-equal-me",
+   "date": "2027-01-29",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "「シャインポスト　ひまわりシンフォニー　ドラマＣＤ　Vol.１」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7752",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4169-2026-12-01",
+   "detail_id": "4169",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-01",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "「音楽ナタリー」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4169",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-2763-2026-12-01",
+   "detail_id": "2763",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-01",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「火曜はじょ〜いドン！」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2763",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4185-2026-12-04",
+   "detail_id": "4185",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "「ENCOUNT」※天野香乃愛、江角怜音、大信田美月、髙橋舞、藤沢莉子、村山結香",
+   "members": [
+    "天野香乃愛",
+    "江角怜音",
+    "大信田美月",
+    "髙橋舞",
+    "藤沢莉子",
+    "村山結香"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4185",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-2825-2026-12-04",
+   "detail_id": "2825",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2825",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4158-2026-12-05",
+   "detail_id": "4158",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "市原愛弓",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4158",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4058-2026-12-05",
+   "detail_id": "4058",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+   "members": [
+    "市原愛弓"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4058",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4119-2026-12-06",
+   "detail_id": "4119",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "BS-TBS「SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP」※大信田美月、小澤愛実",
+   "members": [
+    "大信田美月",
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4119",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4019-2026-12-06",
+   "detail_id": "4019",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
+   "members": [
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4019",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4174-2026-12-07",
+   "detail_id": "4174",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4174",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4172-2026-12-07",
+   "detail_id": "4172",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4172",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4002-2026-12-07",
+   "detail_id": "4002",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+   "members": [
+    "山野愛月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4176-2026-12-07",
+   "detail_id": "4176",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4176",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-2764-2026-12-08",
+   "detail_id": "2764",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-08",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「火曜はじょ〜いドン！」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2764",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4206-2026-12-09",
+   "detail_id": "4206",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "「BOMB 1月号」※逢田珠里依、藤沢莉子",
+   "members": [
+    "逢田珠里依",
+    "藤沢莉子"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4206",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4140-2026-12-09",
+   "detail_id": "4140",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4180-2026-12-09",
+   "detail_id": "4180",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4180",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4182-2026-12-09",
+   "detail_id": "4182",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+   "members": [
+    "市原愛弓",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4182",
+   "time": "14:00〜16:50"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4178-2026-12-10",
+   "detail_id": "4178",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-10",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM　＝LOVE 山本杏奈の「教えて、花便り」※大信田美月",
+   "members": [
+    "山本杏奈",
+    "大信田美月"
+   ],
+   "groups": [
+    "equal-love",
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4178",
+   "time": "19:00～19:50"
+  },
+  {
+   "id": "nearly-equal-joy-sch-2826-2026-12-11",
+   "detail_id": "2826",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2826",
+   "time": "23:30〜24:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4048-2026-12-12",
+   "detail_id": "4048",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-12",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 6thシングル発売記念 ツーショット撮影会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4048",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-3978-2026-12-13",
+   "detail_id": "3978",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-13",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3978",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4204-2026-12-14",
+   "detail_id": "4204",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-14",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4204",
+   "time": "18:30～21:30"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4201-2026-12-15",
+   "detail_id": "4201",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "Fm yokohama「Tresen」※小澤愛実、山田杏佳",
+   "members": [
+    "小澤愛実",
+    "山田杏佳"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4201",
+   "time": "15:00～19:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-2765-2026-12-15",
+   "detail_id": "2765",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「火曜はじょ〜いドン！」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
+   "time": "19:00～19:50"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4217-2026-12-16",
+   "detail_id": "4217",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-16",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ埼玉「マチコミ」※藤沢莉子",
+   "members": [
+    "藤沢莉子"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4217",
+   "time": "16:30〜17:30"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4208-2026-12-17",
+   "detail_id": "4208",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM AICHI「中電シーティーアイWelcome Generation」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4208",
+   "time": "20:30～21:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-2827-2026-12-18",
+   "detail_id": "2827",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-18",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2827",
+   "time": "23:30〜24:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4210-2026-12-19",
+   "detail_id": "4210",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM AICHI「沢井里奈のさわやか#さわーたいむ」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4210",
+   "time": "09:30～09:55"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4121-2026-12-20",
+   "detail_id": "4121",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-20",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBSチャンネル1「SASUKEアイドル予選会2026完全版」※大信田美月、小澤愛実",
+   "members": [
+    "大信田美月",
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4121",
+   "time": "21:00〜"
+  },
+  {
+   "id": "nearly-equal-joy-sch-3979-2026-12-20",
+   "detail_id": "3979",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-20",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3979",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-2828-2026-12-25",
+   "detail_id": "2828",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-25",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2828",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-3823-2026-12-25",
+   "detail_id": "3823",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-25",
+   "category": "ライブ/イベント",
+   "kind": "live",
+   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京都・TOYOTA ARENA TOKYO",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4080-2026-12-30",
+   "detail_id": "4080",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-30",
+   "category": "ライブ/イベント",
+   "kind": "live",
+   "title": "「COUNTDOWN JAPAN 26/27」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4080",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4195-2026-12-31",
+   "detail_id": "4195",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-31",
+   "category": "ライブ/イベント",
+   "kind": "live",
+   "title": "「第10回 ももいろ歌合戦」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4195",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4045-2027-01-11",
+   "detail_id": "4045",
+   "src": "nearly-equal-joy",
+   "date": "2027-01-11",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 6thシングル発売記念 個別お話し会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4045",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4191-2027-01-14",
+   "detail_id": "4191",
+   "src": "nearly-equal-joy",
+   "date": "2027-01-14",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 発売記念オンライン個別サイン会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4191",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-3980-2027-01-24",
+   "detail_id": "3980",
+   "src": "nearly-equal-joy",
+   "date": "2027-01-24",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3980",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4192-2027-01-25",
+   "detail_id": "4192",
+   "src": "nearly-equal-joy",
+   "date": "2027-01-25",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 発売記念オンライン個別サイン会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4192",
    "time": ""
   }
  ]

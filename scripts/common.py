@@ -1,6 +1,8 @@
 """共通の設定と小さな道具。"""
 import json
 import os
+import re
+import unicodedata
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -9,16 +11,32 @@ JST = timezone(timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_DIR = os.path.join(ROOT, "state")
 DOCS_DIR = os.path.join(ROOT, "docs")
+USER_AGENT = "Mozilla/5.0 (compatible; ikonoijoy-fan-schedule/1.0)"
 
-BASE = "https://equal-love.jp"
-YOUTUBE_CHANNEL_ID = "UCv7VutirxDn3RWIJXI68n_A"
-USER_AGENT = "Mozilla/5.0 (compatible; equal-love-fan-schedule/1.0)"
-
-# 公式プロフィールページの並び順
-MEMBERS = [
-    "大谷映美里", "大場花菜", "音嶋莉沙", "齋藤樹愛羅", "佐々木舞香",
-    "髙松瞳", "瀧脇笙古", "野口衣織", "諸橋沙夏", "山本杏奈",
+# 3グループの設定（並び順＝表示順）
+GROUPS = [
+    {"key": "equal-love", "name": "=LOVE", "nick": "イコラブ", "kana": "イコールラブ",
+     "base": "https://equal-love.jp", "news_path": "/news/",
+     "youtube": "UCv7VutirxDn3RWIJXI68n_A", "x": "equal_love_12",
+     "shop": "https://store.plusmember.jp/equallove/",
+     "tags": "#イコラブ #イコールラブ", "aliases": ["＝LOVE", "=LOVE", "イコラブ"],
+     "start": "2017-09"},
+    {"key": "not-equal-me", "name": "≠ME", "nick": "ノイミー", "kana": "ノットイコールミー",
+     "base": "https://not-equal-me.jp", "news_path": "/news/1",
+     "youtube": "UCBmvHfXdGCvi_b6lFeU-E1Q", "x": "not_equal_me",
+     "shop": "https://store.plusmember.jp/notequalme/",
+     "tags": "#ノイミー #ノットイコールミー", "aliases": ["≠ME", "≠ ME", "ノイミー"],
+     "start": "2019-04"},
+    {"key": "nearly-equal-joy", "name": "≒JOY", "nick": "ニアジョイ", "kana": "ニアリーイコールジョイ",
+     "base": "https://nearly-equal-joy.jp", "news_path": "/news/1",
+     "youtube": "UC_qmQbqvW6UES3NT780l2Pg", "x": "Nearlyequal_joy",
+     "shop": "https://store.plusmember.jp/nearlyequaljoy/",
+     "tags": "#ニアジョイ #ニアリーイコールジョイ", "aliases": ["≒JOY", "≒ JOY", "ニアジョイ"],
+     "start": "2022-03"},
 ]
+GROUP = {g["key"]: g for g in GROUPS}
+GROUP_KEYS = [g["key"] for g in GROUPS]
+ALL_TAGS = "#イコノイジョイ"
 
 WEEKDAYS = "月火水木金土日"
 
@@ -53,14 +71,30 @@ def save_json(name, data):
         json.dump(data, f, ensure_ascii=False, indent=1)
 
 
-def members_in(text):
-    """タイトルの「※」以降などに出てくるメンバー名を拾う。名字と名前の間の空白も許す。"""
+def roster(profiles):
+    """{メンバー名: グループkey}。プロフィールから作る。"""
+    return {p["name"]: p["group"] for p in profiles}
+
+
+def tag_item(text, source_group, members_roster):
+    """タイトルなどから、出てくるメンバーと関係するグループを判定する。"""
     t = text.replace(" ", "").replace("　", "")
-    found = [m for m in MEMBERS if m in t]
-    if not found and ("＝LOVE" in text or "=LOVE" in text):
-        return ["グループ"]
-    return found
+    members = [m for m in members_roster if m in t]
+    groups = {source_group}
+    for g in GROUPS:
+        if any(a.replace(" ", "") in t for a in g["aliases"]):
+            groups.add(g["key"])
+    for m in members:
+        groups.add(members_roster[m])
+    return members, [k for k in GROUP_KEYS if k in groups]
 
 
 def date_label(d):
     return f"{d.month}/{d.day}({WEEKDAYS[d.weekday()]})"
+
+
+def norm_title(t):
+    """グループをまたいだ同じ予定を見分けるための正規化（※以降の出演者名は見ない）。"""
+    t = unicodedata.normalize("NFKC", t)
+    t = re.sub(r"※.*$", "", t)
+    return re.sub(r"[\s「」『』【】\[\]()・、。!?~〜～]", "", t)

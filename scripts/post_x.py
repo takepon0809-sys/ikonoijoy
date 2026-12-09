@@ -17,12 +17,12 @@ import urllib.parse
 import urllib.request
 from datetime import date
 
-from common import date_label, load_json, now_jst, save_json
+from build import merge_dupes
+from common import ALL_TAGS, GROUP, GROUP_KEYS, date_label, load_json, now_jst, save_json
 
 POST_URL = "https://api.x.com/2/tweets"
 MAX_POSTS_PER_RUN = 3        # 一度に大量投稿してスパム扱いされないように
 DIGEST_HOUR = 7              # 毎朝7時台の実行で「今日の予定」を投稿
-HASHTAGS = "#イコラブ #イコールラブ"
 
 
 # ---------- 文字数（X は日本語1文字=2、URL=23 で数える） ----------
@@ -57,39 +57,49 @@ def no_links(text):
     return DOMAIN_RE.sub("", text).strip()
 
 
+def hashtags(groups):
+    """グループごとの代表タグ（#イコラブ など）＋ #イコノイジョイ"""
+    return " ".join([GROUP[k]["tags"].split()[0] for k in groups] + [ALL_TAGS])
+
+
 def news_text(item, site_url, links=True):
+    src = GROUP[item.get("src", "equal-love")]["name"]
+    tags = hashtags(item.get("groups") or [item.get("src", "equal-love")])
     if item["source"] == "YouTube":
-        head = "🎬 公式YouTubeに新しい動画\n\n"
+        head = f"🎬 {src} 公式YouTubeに新しい動画\n\n"
         # 末尾のハッシュタグ群だけ落とす
         title = re.sub(r"(\s*#\S+)+\s*$", "", item["title"]).strip() or item["title"]
     else:
-        head = f"📢 公式サイト更新（{item['category']}）\n\n"
+        head = f"📢 {src} 公式サイト更新（{item['category']}）\n\n"
         title = item["title"]
     # 「@」で他人へのメンションにならないよう全角にする
     title = title.replace("@", "＠")
     if links:
-        tail = f"\n\n▶ {item['url']}\n{HASHTAGS}"
+        tail = f"\n\n▶ {item['url']}\n{tags}"
     else:
         title = no_links(title)
         where = "公式YouTube" if item["source"] == "YouTube" else "公式サイト"
-        tail = f"\n\n詳しくは{where}へ（予定一覧はプロフィールのリンクから）\n{HASHTAGS}"
+        tail = f"\n\n詳しくは{where}へ（予定一覧はプロフィールのリンクから）\n{tags}"
     return fit(head, title, tail)
 
 
 def digest_text(data, today, site_url, links=True):
-    todays = [s for s in data["schedule"] if s["date"] == today.isoformat()]
+    todays = merge_dupes([s for s in data.get("schedule", []) if s["date"] == today.isoformat()])
     if not todays:
         return None
     lines = []
     for s in sorted(todays, key=lambda x: x.get("time") or "99"):
         t = (s.get("time") or "").split("〜")[0].split("～")[0]
-        lines.append(f"・{t + ' ' if t else ''}{s['title']}")
-    head = f"🗓 今日 {date_label(today)} の =LOVE\n\n"
+        g = "".join(GROUP[k]["name"] for k in s["groups"])
+        lines.append(f"・{t + ' ' if t else ''}[{g}] {s['title']}")
+    groups = [k for k in GROUP_KEYS if any(k in s["groups"] for s in todays)]
+    head = f"🗓 今日 {date_label(today)} のイコノイジョイ\n\n"
+    tags = hashtags(groups)
     if links:
-        tail = f"\n\n一覧 ▶ {site_url}\n{HASHTAGS}"
+        tail = f"\n\n一覧 ▶ {site_url}\n{tags}"
     else:
         lines = [no_links(x) for x in lines]
-        tail = f"\n\n時間・詳細はプロフィールのリンクから\n{HASHTAGS}"
+        tail = f"\n\n時間・詳細はプロフィールのリンクから\n{tags}"
     # 入りきらない行は丸ごと省いて「ほか◯件」にする
     for n in range(len(lines), 0, -1):
         more = f"\n（ほか{len(lines) - n}件）" if n < len(lines) else ""

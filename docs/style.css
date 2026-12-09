@@ -225,3 +225,42 @@
   .ss-title::after{content:" ✦";color:#f3c55c}
   .x-cta{border-radius:22px}
   footer{background:#fff;border-top:2px solid var(--line)}
+  /* 3グループ（=LOVE ピンク／≠ME ミント／≒JOY イエロー） */
+  .gb{display:inline-block;font-size:11px;font-weight:bold;line-height:1.5;padding:0 8px;border-radius:999px;margin:0 4px 3px 0;vertical-align:1px;white-space:nowrap}
+  .gb-equal-love{background:#ffe3ee;color:#d64582}
+  .gb-not-equal-me{background:#dcf6f1;color:#2f9a8a}
+  .gb-nearly-equal-joy{background:#fff1c9;color:#b07d00}
+  .chip.gc-equal-love.on{background:linear-gradient(90deg,#ff9fc2,#d64582)}
+  .chip.gc-not-equal-me.on{background:linear-gradient(90deg,#8fdccf,#2f9a8a)}
+  .chip.gc-nearly-equal-joy.on{background:linear-gradient(90deg,#ffd76a,#d39a00)}
+  .glinks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 0}
+  .gl{display:block;text-align:center;font-weight:900;font-size:20px;padding:10px 6px;border-radius:18px;background:#fff;border:2px solid;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+  .gl small{display:block;font-size:11px;font-weight:bold;opacity:.85}
+  .gl-equal-love{color:#d64582;border-color:#ffc2d8}
+  .gl-not-equal-me{color:#2f9a8a;border-color:#a9e6dc}
+  .gl-nearly-equal-joy{color:#b07d00;border-color:#ffe08a}
+  .hero-not-equal-me,.mhero.hero-not-equal-me{background:linear-gradient(120deg,#d6f5ef,#f6fffd 50%,#ffe3ee)}
+  .hero-nearly-equal-joy,.mhero.hero-nearly-equal-joy{background:linear-gradient(120deg,#fff0c2,#fffcf2 50%,#ffe3ee)}
+  .hero .crumb{margin:0 0 6px;font-size:12px;color:var(--sub)}
+  .mhero > .wrap > .gb{font-size:13px;padding:2px 12px;margin-bottom:4px}
+  .olinks{padding:4px 0 8px}
+  .olinks + .olinks{border-top:1.5px dashed var(--line);padding-top:10px}
+  .olinks .gb{font-size:12px;margin-bottom:2px}
+  .msec{margin-bottom:28px}
+  .msec-h{font-size:18px;display:flex;align-items:center;gap:6px;margin:0 0 12px}
+  .msec-h .gb{font-size:15px;padding:2px 12px;margin:0}
+  .msec-h small{font-size:12px;color:var(--sub);font-weight:normal}
+  .jump{display:flex;gap:8px;margin:0 0 18px}
+  .jump .gb{font-size:14px;padding:4px 14px}
+  .mc-not-equal-me b::after{color:#5cc4b3}
+  .mc-nearly-equal-joy b::after{color:#e6b422}
+  @media (max-width:760px){
+    .logo{font-size:19px}
+    .logo span::after{font-size:14px}
+    .gl{font-size:16px;padding:8px 4px;border-radius:14px}
+    .gl small{font-size:10px}
+    .glinks{gap:6px;margin-top:12px}
+  }
+  .olinks.multi{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+  .olinks.multi a{display:inline;border:none;padding:2px 0;font-size:13px}
+  .olinks.multi .gb{width:100%;max-width:max-content}

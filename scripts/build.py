@@ -1,4 +1,13 @@
-"""state/data.json から docs/index.html（公開するページ）を作る。"""
+"""state/ のデータから docs/（公開するページ）を作る。
+
+作るページ:
+  /                     3グループまとめ（今日・これから・ニュース）
+  /<グループ>/           グループ別（equal-love / not-equal-me / nearly-equal-joy）
+  /members/             メンバー一覧（グループごと）
+  /members/<slug>/      メンバー別
+  /archive/             過去の予定（月一覧）
+  /archive/YYYY-MM/     月ごとの過去の予定
+"""
 import hashlib
 import html
 import json
@@ -7,11 +16,13 @@ import re
 import urllib.parse
 from datetime import date, datetime, timedelta
 
-from common import DOCS_DIR, MEMBERS, ROOT, date_label, load_json, now_jst
+from common import (ALL_TAGS, DOCS_DIR, GROUP, GROUP_KEYS, GROUPS, ROOT, WEEKDAYS,
+                    date_label, load_json, norm_title, now_jst)
 
 SCHEDULE_DAYS = 14
 KIND_LABEL = {"tv": "TV", "radio": "ラジオ", "magazine": "雑誌", "live": "ライブ",
               "stream": "配信", "release": "発売"}
+MEMBERS_OF = {}   # {グループkey: [名前]}（main で設定）
 
 e = html.escape
 
@@ -21,32 +32,81 @@ def load_config():
         return json.load(f)
 
 
-def member_attr(members):
-    return e(" ".join(members))
+# ---------- データの下ごしらえ ----------
+def merge_dupes(items):
+    """グループをまたいで同じ予定が載っているものを1件にまとめる。"""
+    out, index = [], {}
+    for x in items:
+        key = (x["date"], split_time(x.get("time"))[0], norm_title(x["title"]))
+        if key in index:
+            y = index[key]
+            y["groups"] = [k for k in GROUP_KEYS if k in set(y["groups"]) | set(x["groups"])]
+            y["members"] = y["members"] + [m for m in x["members"] if m not in y["members"]]
+            continue
+        x = dict(x)
+        index[key] = x
+        out.append(x)
+    return out
 
 
-def member_text(members):
-    return "・".join(members)
+def in_group(x, gk):
+    return gk in x["groups"]
+
+
+def for_member(x, name, gk):
+    """メンバー個人の出演か、そのグループ全体（そのグループの個人名が無い）出演か。"""
+    if name in x["members"]:
+        return True
+    return gk in x["groups"] and not any(m in x["members"] for m in MEMBERS_OF.get(gk, []))
+
+
+def attrs(x):
+    return (f'data-groups="{e(" ".join(x["groups"]))}" '
+            f'data-members="{e(" ".join(x["members"]))}"')
+
+
+def who_text(x):
+    if x["members"]:
+        return "・".join(x["members"])
+    return "・".join(GROUP[k]["name"] for k in x["groups"])
+
+
+def badges(x, show):
+    if not show:
+        return ""
+    return "".join(f'<span class="gb gb-{k}">{e(GROUP[k]["name"])}</span>' for k in x["groups"])
+
+
+def split_time(t):
+    """「19:00～19:50」→ ("19:00", "〜19:50")。時間が無ければ ("", "")。"""
+    t = (t or "").strip()
+    m = re.match(r"(\d{1,2}[:：]\d{2})\s*(.*)", t)
+    if m:
+        rest = m.group(2).replace("～", "〜").strip()
+        return m.group(1).replace("：", ":"), "" if rest in ("〜", "~", "-") else rest
+    return "", t
+
+
+def by_time(x):
+    return x.get("time") or "99"
 
 
 # ---------- アフィリエイト ----------
-def product_query(title):
+def product_query(x):
     """商品を検索するための語句。「」の中身があればそれを使う。"""
+    title = x["title"]
     m = re.search(r"[「『](.+?)[」』]", title)
     core = m.group(1) if m else re.sub(r"【[^】]*】", "", title)
     core = re.sub(r"※.*$", "", core).strip()
-    names = [x for x in MEMBERS if x in title.replace(" ", "")]
-    q = core
-    if "LOVE" not in q:
-        q = "=LOVE " + q
-    if names and "掲載" in title:
-        magazine = re.search(r"[「『](.+?)[」』]", title)
-        q = f"{magazine.group(1) if magazine else core} {names[0]}"
-    return q[:60]
+    if x["members"] and "掲載" in title:
+        return f"{core} {x['members'][0]}"[:60]
+    if not any(GROUP[k]["name"][1:] in core for k in x["groups"]):
+        core = f'{GROUP[x["groups"][0]]["name"]} {core}'
+    return core[:60]
 
 
-def shop_links(title, cfg):
-    q = product_query(title)
+def shop_links(x, cfg):
+    q = product_query(x)
     amazon = "https://www.amazon.co.jp/s?k=" + urllib.parse.quote(q)
     if cfg.get("amazon_associate_tag"):
         amazon += "&tag=" + urllib.parse.quote(cfg["amazon_associate_tag"])
@@ -59,39 +119,27 @@ def shop_links(title, cfg):
             f'<a class="btn rkt" href="{e(rakuten)}" {rel}>楽天</a>')
 
 
-def release_items(data, today):
+def release_items(schedule, news, today):
     """発売・掲載情報。スケジュールの今後の分と、最近のニュースから拾う。"""
-    out, seen = [], set()
-    for s in data["schedule"]:
-        d = date.fromisoformat(s["date"])
-        if d >= today and s["kind"] in ("release", "magazine"):
-            out.append((d, s["title"], s["members"], s["url"]))
-    for n in data["news"]:
-        if n["category"] == "リリース" or "【掲載情報】" in n["title"] or "発売" in n["title"]:
-            d = date.fromisoformat(n["date"])
-            if d >= today - timedelta(days=14):
-                out.append((d, n["title"], n["members"], n["url"]))
-    result = []
-    for d, t, m, u in sorted(out, key=lambda x: x[0]):
-        key = product_query(t)
-        if key in seen or re.search(r"(生写真|FC限定|会場限定|オフィシャルショップ)", t):
+    out = []
+    for s in schedule:
+        if s["date"] >= today.isoformat() and s["kind"] in ("release", "magazine"):
+            out.append(s)
+    for n in news:
+        if n.get("category") == "リリース" or "【掲載情報】" in n["title"] or "発売" in n["title"]:
+            if n["date"] >= (today - timedelta(days=14)).isoformat():
+                out.append(n)
+    result, seen = [], set()
+    for x in sorted(out, key=lambda x: x["date"]):
+        key = product_query(x)
+        if key in seen or re.search(r"(生写真|FC限定|会場限定|オフィシャルショップ|振替|返品)", x["title"]):
             continue
         seen.add(key)
-        result.append((d, t, m, u))
-    return result[:6]
+        result.append(x)
+    return result[:8]
 
 
 # ---------- 各ブロック ----------
-def split_time(t):
-    """「19:00～19:50」→ ("19:00", "〜19:50")。時間が無ければ ("", "")。"""
-    t = (t or "").strip()
-    m = re.match(r"(\d{1,2}[:：]\d{2})\s*(.*)", t)
-    if m:
-        rest = m.group(2).replace("～", "〜").strip()
-        return m.group(1).replace("：", ":"), "" if rest in ("〜", "~", "-") else rest
-    return "", t
-
-
 def share_html(text, url):
     """X・共有メニュー（インスタ/LINEなど）・リンクコピーのボタン。"""
     intent = ("https://x.com/intent/post?text=" + urllib.parse.quote(text)
@@ -102,9 +150,8 @@ def share_html(text, url):
             f'<button type="button" class="sh sc">リンクをコピー</button></div>')
 
 
-def today_share_text(data, today, who="イコラブ", tags="#イコラブ #イコールラブ"):
-    events = sorted((x for x in data["schedule"] if x["date"] == today.isoformat()),
-                    key=lambda x: x.get("time") or "99")
+def today_share_text(schedule, today, who, tags):
+    events = sorted((x for x in schedule if x["date"] == today.isoformat()), key=by_time)
     head = f"今日 {date_label(today)} の{who}"
     if events:
         lines = []
@@ -113,10 +160,9 @@ def today_share_text(data, today, who="イコラブ", tags="#イコラブ #イ�
             title = re.sub(r"\s*※.*$", "", x["title"])
             lines.append(f"{t + ' ' if t else ''}{title}")
         more = f" ほか{len(events) - 2}件" if len(events) > 2 else ""
-        body = "\n".join("・" + l for l in lines) + more
-        return f"{head}は{len(events)}件📺\n{body}\n{tags}"
-    future = sorted((x for x in data["schedule"] if x["date"] > today.isoformat()),
-                    key=lambda x: (x["date"], x.get("time") or "99"))
+        return f"{head}は{len(events)}件📺\n" + "\n".join("・" + l for l in lines) + f"{more}\n{tags}"
+    future = sorted((x for x in schedule if x["date"] > today.isoformat()),
+                    key=lambda x: (x["date"], by_time(x)))
     if future:
         nx = future[0]
         title = re.sub(r"\s*※.*$", "", nx["title"])
@@ -125,145 +171,137 @@ def today_share_text(data, today, who="イコラブ", tags="#イコラブ #イ�
     return f"{head}は予定なし\n{tags}"
 
 
-def today_html(data, today, share=""):
+def today_html(schedule, today, show_groups, share=""):
     """ページ最上部の「今日の予定」。無い日は次の予定を案内する。"""
     by_day = {}
-    for s in data["schedule"]:
+    for s in schedule:
         d = date.fromisoformat(s["date"])
         if d >= today:
             by_day.setdefault(d, []).append(s)
     head = (f'<div class="today-head"><span class="today-label">TODAY</span>'
             f'<b>{today.month}/{today.day}</b>'
-            f'<span class="wd">({"月火水木金土日"[today.weekday()]})</span></div>')
-    events = sorted(by_day.get(today, []), key=lambda x: x.get("time") or "99")
+            f'<span class="wd">({WEEKDAYS[today.weekday()]})</span></div>')
+    events = sorted(by_day.get(today, []), key=by_time)
     if events:
         rows = []
         for s in events:
             start, rest = split_time(s.get("time"))
-            meta = [x for x in (rest, member_text(s["members"])) if x]
+            meta = [x for x in (rest, who_text(s)) if x]
             rows.append(
-                f'<a class="tev" href="{e(s["url"])}" target="_blank" rel="noopener" '
-                f'data-members="{member_attr(s["members"])}">'
+                f'<a class="tev" href="{e(s["url"])}" target="_blank" rel="noopener" {attrs(s)}>'
                 f'<span class="ttime">{e(start) if start else "終日"}</span>'
-                f'<div><span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
+                f'<div>{badges(s, show_groups)}<span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
                 f'<div class="t">{e(s["title"])}</div>'
                 f'<div class="m">{e(" ／ ".join(meta))}</div></div></a>')
         body = (f'<p class="today-count">今日は <b>{len(events)}件</b> の予定があります</p>'
                 + "".join(rows)
-                + '<p class="today-none-filter hidden">このメンバーの今日の予定はありません</p>')
+                + '<p class="today-none-filter hidden">選んだ条件の今日の予定はありません</p>')
     else:
         future = [d for d in sorted(by_day) if d > today]
         if future:
             nd = future[0]
             diff = (nd - today).days
             when = "明日" if diff == 1 else f"{diff}日後"
-            nxt = sorted(by_day[nd], key=lambda x: x.get("time") or "99")[:3]
-            items = "".join(
-                f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">'
-                f'{e(split_time(s.get("time"))[0] + " " if split_time(s.get("time"))[0] else "")}'
-                f'{e(s["title"])}</a></li>' for s in nxt)
-            more = f'<li class="more">ほか{len(by_day[nd]) - 3}件</li>' if len(by_day[nd]) > 3 else ""
+            nxt = sorted(by_day[nd], key=by_time)
+            items = []
+            for s in nxt[:3]:
+                t = split_time(s.get("time"))[0]
+                items.append(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">'
+                             f'{badges(s, show_groups)}{e(t + " " if t else "")}{e(s["title"])}</a></li>')
+            more = f'<li class="more">ほか{len(nxt) - 3}件</li>' if len(nxt) > 3 else ""
             body = (f'<p class="today-empty">今日の予定はありません</p>'
                     f'<div class="next"><p class="next-label">次の予定は <b>{when}</b> '
-                    f'{nd.month}/{nd.day}({"月火水木金土日"[nd.weekday()]})</p>'
-                    f'<ul>{items}{more}</ul></div>')
+                    f'{nd.month}/{nd.day}({WEEKDAYS[nd.weekday()]})</p>'
+                    f'<ul>{"".join(items)}{more}</ul></div>')
         else:
             body = '<p class="today-empty">今日の予定はありません</p>'
     return f'<section class="card today" id="today">{head}{body}{share}</section>'
 
 
-def schedule_html(data, today, span=SCHEDULE_DAYS):
-    days = {}
-    for s in data["schedule"]:
-        d = date.fromisoformat(s["date"])
-        # 今日の分は上の「今日の予定」に出すので、ここは明日から
-        if today < d <= today + timedelta(days=span):
-            days.setdefault(d, []).append(s)
-    if not days:
-        return '<p class="empty">この先の予定はまだ発表されていません</p>'
-    rows = []
-    for d in sorted(days):
-        evs = []
-        for s in sorted(days[d], key=lambda x: x.get("time") or "99"):
-            meta = [x for x in (s.get("time", ""), member_text(s["members"])) if x]
-            evs.append(
-                f'<a class="ev" href="{e(s["url"])}" target="_blank" rel="noopener" '
-                f'data-members="{member_attr(s["members"])}">'
-                f'<span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
-                f'<div><div class="t">{e(s["title"])}</div>'
-                f'<div class="m">{e(" ／ ".join(meta))}</div></div></a>')
-        is_today = d == today
-        label = "今日" if is_today else ("明日" if d == today + timedelta(days=1) else "")
-        rows.append(
-            f'<div class="day"><div class="date{" today" if is_today else ""}">'
-            f'<b>{d.day}</b><span>{d.month}月({"月火水木金土日"[d.weekday()]})'
-            f'{"<br>" + label if label else ""}</span></div><div>{"".join(evs)}</div></div>')
-    return "".join(rows)
+def ev_html(s, show_groups):
+    meta = [x for x in (s.get("time", ""), who_text(s)) if x]
+    return (f'<a class="ev" href="{e(s["url"])}" target="_blank" rel="noopener" {attrs(s)}>'
+            f'<span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
+            f'<div>{badges(s, show_groups)}<div class="t">{e(s["title"])}</div>'
+            f'<div class="m">{e(" ／ ".join(meta))}</div></div></a>')
 
 
-def days_html(entries, today):
-    """予定のリストを日付ごとに並べた HTML（アーカイブ用）。"""
+def days_html(entries, today, show_groups, future=True):
     days = {}
     for x in entries:
         days.setdefault(date.fromisoformat(x["date"]), []).append(x)
     rows = []
     for d in sorted(days):
-        evs = []
-        for s in sorted(days[d], key=lambda x: x.get("time") or "99"):
-            meta = [x for x in (s.get("time", ""), member_text(s["members"])) if x]
-            evs.append(
-                f'<a class="ev" href="{e(s["url"])}" target="_blank" rel="noopener" '
-                f'data-members="{member_attr(s["members"])}">'
-                f'<span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
-                f'<div><div class="t">{e(s["title"])}</div>'
-                f'<div class="m">{e(" ／ ".join(meta))}</div></div></a>')
+        evs = "".join(ev_html(s, show_groups) for s in sorted(days[d], key=by_time))
+        label = "明日" if future and d == today + timedelta(days=1) else ""
         rows.append(
             f'<div class="day"><div class="date"><b>{d.day}</b>'
-            f'<span>{d.month}月({"月火水木金土日"[d.weekday()]})</span></div>'
-            f'<div>{"".join(evs)}</div></div>')
-    return "".join(rows) or '<p class="empty">この月の記録はありません</p>'
+            f'<span>{d.month}月({WEEKDAYS[d.weekday()]})'
+            f'{"<br>" + label if label else ""}</span></div><div>{evs}</div></div>')
+    return "".join(rows)
 
 
-def past_html(entries, root, limit=10):
-    """メンバーページ用の「最近の出演」。新しい順。"""
-    items = sorted(entries, key=lambda x: x["date"], reverse=True)[:limit]
-    if not items:
-        return '<p class="empty">まだ記録がありません</p>'
-    lis = "".join(
-        f'<li><span class="pd">{date_label(date.fromisoformat(x["date"]))}<br>{date.fromisoformat(x["date"]).year}</span>'
-        f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["title"])}</a></li>' for x in items)
-    return f'<ul>{lis}</ul>'
+def schedule_html(schedule, today, show_groups, span=SCHEDULE_DAYS):
+    items = [s for s in schedule
+             if today < date.fromisoformat(s["date"]) <= today + timedelta(days=span)]
+    return days_html(items, today, show_groups) or '<p class="empty">この先の予定はまだ発表されていません</p>'
 
 
-def news_html(data, now, limit=14):
-    items = sorted(data["news"] + data["youtube"], key=lambda x: x["date"], reverse=True)[:limit]
+def news_html(items, now, show_groups, limit=20):
+    items = sorted(items, key=lambda x: x["date"], reverse=True)[:limit]
     if not items:
         return '<li class="empty">最近のニュース・動画はありません</li>'
-    out = []
     recent = (now.date() - timedelta(days=2)).isoformat()
+    out = []
     for n in items:
         d = date.fromisoformat(n["date"])
         new = '<span class="new">NEW</span>' if n["date"] >= recent else ""
         out.append(
-            f'<li data-members="{member_attr(n["members"])}"><span class="src">{e(n["source"])}'
+            f'<li {attrs(n)}><span class="src">{e(n["source"])}'
             f'<br><small>{d.month}/{d.day}</small></span>'
-            f'<a href="{e(n["url"])}" target="_blank" rel="noopener">{e(n["title"])}</a>{new}</li>')
+            f'<div>{badges(n, show_groups)}<a href="{e(n["url"])}" target="_blank" rel="noopener">'
+            f'{e(n["title"])}</a></div>{new}</li>')
     return "".join(out)
 
 
-def releases_html(data, today, cfg):
-    items = release_items(data, today)
+def releases_html(schedule, news, today, cfg, show_groups):
+    items = release_items(schedule, news, today)
     if not items:
         return ""
     rows = []
-    for d, t, m, u in items:
+    for x in items:
         rows.append(
-            f'<div class="item" data-members="{member_attr(m)}"><div>'
-            f'<a class="t" href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>'
-            f'<div class="m">{date_label(d)}</div>'
-            f'<div class="btns">{shop_links(t, cfg)}</div></div></div>')
-    return ('<div class="card"><h2><span class="dot" style="background:var(--amber)"></span>'
+            f'<div class="item" {attrs(x)}><div>{badges(x, show_groups)}'
+            f'<a class="t" href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["title"])}</a>'
+            f'<div class="m">{date_label(date.fromisoformat(x["date"]))}</div>'
+            f'<div class="btns">{shop_links(x, cfg)}</div></div></div>')
+    return ('<div class="card"><h2><span class="dot"></span>'
             '発売・掲載情報 <span class="pr">PR</span></h2>' + "".join(rows) + "</div>")
+
+
+def official_html(keys):
+    out = []
+    for k in keys:
+        g = GROUP[k]
+        prefix = f'<b class="gb gb-{k}">{e(g["name"])}</b>' if len(keys) > 1 else ""
+        out.append(
+            f'<div class="olinks{" multi" if prefix else ""}">{prefix}'
+            f'<a href="{g["base"]}/" target="_blank" rel="noopener">公式サイト</a>'
+            f'<a href="{g["base"]}/schedule" target="_blank" rel="noopener">公式スケジュール</a>'
+            f'<a href="https://www.youtube.com/channel/{g["youtube"]}" target="_blank" rel="noopener">YouTube</a>'
+            f'<a href="https://x.com/{g["x"]}" target="_blank" rel="noopener">X</a>'
+            f'<a href="{g["shop"]}" target="_blank" rel="noopener">公式ショップ</a></div>')
+    return "".join(out)
+
+
+def past_html(entries, limit=10):
+    items = sorted(entries, key=lambda x: x["date"], reverse=True)[:limit]
+    if not items:
+        return '<p class="empty">まだ記録がありません</p>'
+    lis = "".join(
+        f'<li><span class="pd">{date_label(date.fromisoformat(x["date"]))}<br>{x["date"][:4]}</span>'
+        f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["title"])}</a></li>' for x in items)
+    return f'<ul>{lis}</ul>'
 
 
 def x_html(cfg):
@@ -285,35 +323,12 @@ def ad_html(cfg):
             '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>')
 
 
-def for_member(data, name):
-    """そのメンバーの分だけに絞ったデータ。予定はグループでの出演も含める。"""
-    d = dict(data)
-    d["schedule"] = [x for x in data["schedule"]
-                     if name in x["members"] or "グループ" in x["members"]]
-    d["news"] = [x for x in data["news"] if name in x["members"]]
-    d["youtube"] = [x for x in data["youtube"] if name in x["members"]]
-    return d
+def chip(label, f, on=False, cls=""):
+    return (f'<button class="chip{" on" if on else ""}{" " + cls if cls else ""}" '
+            f'data-f="{e(f)}">{e(label)}</button>')
 
 
-def next_solo(data, name, today):
-    """そのメンバー個人の、今日以降で一番近い予定。"""
-    items = sorted((x for x in data["schedule"]
-                    if name in x["members"] and x["date"] >= today.isoformat()),
-                   key=lambda x: (x["date"], x.get("time") or "99"))
-    return items[0] if items else None
-
-
-def profiles_by_name(data):
-    ps = {p["name"]: p for p in data.get("profiles", [])}
-    # プロフィールが取れていなくてもページは作れるようにする
-    return {m: ps.get(m, {"name": m, "yomi": "", "slug": "", "profile": "", "links": []})
-            for m in MEMBERS}
-
-
-def slug_of(p):
-    return p["slug"] or f"m{MEMBERS.index(p['name']) + 1}"
-
-
+# ---------- 出力 ----------
 def read_tpl(name):
     with open(os.path.join(ROOT, "scripts", name), encoding="utf-8") as f:
         return f.read()
@@ -325,11 +340,11 @@ def fill(tpl, values):
     return tpl
 
 
-def write_page(rel_path, html_text):
+def write_page(rel_path, text):
     path = os.path.join(DOCS_DIR, rel_path)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        f.write(html_text)
+        f.write(text)
 
 
 def main():
@@ -341,6 +356,17 @@ def main():
     site = cfg["site_url"].rstrip("/") + "/"
     title = cfg["site_title"]
     css = read_tpl("style.css")
+    profiles = data.get("profiles", [])
+    MEMBERS_OF.clear()
+    for p in profiles:
+        MEMBERS_OF.setdefault(p["group"], []).append(p["name"])
+
+    schedule = merge_dupes(sorted(data["schedule"], key=lambda x: (x["date"], x["id"])))
+    news = data["news"] + data["youtube"]
+    archive = load_json("archive.json", [])
+    archive_past = merge_dupes(sorted((x for x in archive if x["date"] < today.isoformat()),
+                                      key=lambda x: (x["date"], x["id"])))
+
     adsense_head = ""
     if cfg.get("adsense_client"):
         adsense_head = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/'
@@ -352,80 +378,124 @@ def main():
         "UPDATED": f"{updated.month}/{updated.day} {updated:%H:%M}",
         "X": x_html(cfg), "AD": ad_html(cfg), "SITE": e(site),
         "SITE_SHARE": share_html(
-            f"=LOVE（イコールラブ）の今日の予定・出演情報がひと目でわかる非公式ファンサイト「{title}」"
-            "\n#イコラブ #イコールラブ", site),
+            f"=LOVE・≠ME・≒JOY の今日の予定と出演情報がひと目でわかる非公式ファンサイト「{title}」"
+            f"\n{ALL_TAGS}", site),
     }
+    urls = []
 
     def page(rel_path, root, page_title, desc, body):
         canonical = site + rel_path.replace("index.html", "")
-        # 本文を先に差し込んでから、本文内の {{ROOT}} なども含めて一度に置き換える
-        html_text = fill(layout.replace("{{BODY}}", body),
-                         {**common_vals, "ROOT": root, "PAGE_TITLE": e(page_title),
-                          "DESCRIPTION": e(desc), "CANONICAL": e(canonical)})
-        write_page(rel_path, html_text)
-        return canonical
+        text = fill(layout.replace("{{BODY}}", body),
+                    {**common_vals, "ROOT": root, "PAGE_TITLE": e(page_title),
+                     "DESCRIPTION": e(desc), "CANONICAL": e(canonical)})
+        write_page(rel_path, text)
+        urls.append(canonical)
 
-    urls = []
-    profiles = profiles_by_name(data)
+    index_tpl = read_tpl("index_body.html")
+    group_links = ('<div class="glinks">' + "".join(
+        f'<a class="gl gl-{g["key"]}" href="{{{{ROOT}}}}{g["key"]}/">{e(g["name"])}'
+        f'<small>{e(g["nick"])}のページ ›</small></a>' for g in GROUPS) + "</div>")
 
-    # トップページ
-    chips = "".join(f'<button class="chip" data-m="{e(m)}">{e(m)}</button>'
-                    for m in ["グループ"] + MEMBERS)
-    body = fill(read_tpl("index_body.html"), {
-        "CHIPS": chips,
-        "TODAY": today_html(data, today, share_html(today_share_text(data, today), site)),
-        "SCHEDULE": schedule_html(data, today), "NEWS": news_html(data, now),
-        "RELEASES": releases_html(data, today, cfg)})
-    urls.append(page("index.html", "", f"{title}（非公式）｜=LOVE（イコールラブ）のTV・ラジオ・ライブ予定",
-                     "=LOVE（イコールラブ）とメンバーの今日の予定、TV・ラジオ・雑誌・ライブの出演情報を"
-                     "公式情報から自動でまとめている非公式ファンサイトです。", body))
+    # トップ（3グループまとめ）
+    chips = chip("すべて", "", on=True) + "".join(
+        chip(g["name"], "g:" + g["key"], cls="gc-" + g["key"]) for g in GROUPS)
+    body = fill(index_tpl, {
+        "TODAY": today_html(schedule, today, True, share_html(
+            today_share_text(schedule, today, "イコノイジョイ", ALL_TAGS), site)),
+        "HERO_CLASS": "", "CRUMB": "",
+        "H1": "=LOVE・≠ME・≒JOY の今日の予定と、これからの出演情報",
+        "SUB": "3グループの公式サイトと公式YouTubeの更新を自動でチェックしてまとめています",
+        "GROUP_LINKS": group_links, "CHIPS": chips, "MEMBERS_ANCHOR": "",
+        "SCHEDULE": schedule_html(schedule, today, True),
+        "NEWS": news_html(news, now, True, limit=24),
+        "RELEASES": releases_html(schedule, news, today, cfg, True),
+        "OFFICIAL": official_html(GROUP_KEYS)})
+    page("index.html", "", f"{title}（非公式）｜=LOVE・≠ME・≒JOY の今日の予定・出演情報",
+         "=LOVE（イコールラブ）・≠ME（ノットイコールミー）・≒JOY（ニアリーイコールジョイ）の"
+         "今日の予定、TV・ラジオ・雑誌・ライブの出演情報を公式情報から自動でまとめている非公式ファンサイトです。",
+         body)
+
+    # グループ別
+    for g in GROUPS:
+        k = g["key"]
+        gs = [x for x in schedule if in_group(x, k)]
+        gn = [x for x in news if in_group(x, k)]
+        chips = chip("全員", "", on=True) + "".join(chip(m, "m:" + m) for m in MEMBERS_OF.get(k, []))
+        body = fill(index_tpl, {
+            "TODAY": today_html(gs, today, False, share_html(
+                today_share_text(gs, today, g["nick"], g["tags"]), f"{site}{k}/")),
+            "HERO_CLASS": "hero-" + k,
+            "CRUMB": f'<p class="crumb"><a href="{{{{ROOT}}}}">トップ</a> › {e(g["name"])}</p>',
+            "H1": f'{e(g["name"])}（{e(g["kana"])}）の今日の予定と出演情報',
+            "SUB": f'{e(g["name"])}の公式サイトと公式YouTubeの更新を自動でチェックしてまとめています',
+            "GROUP_LINKS": "", "CHIPS": chips, "MEMBERS_ANCHOR": "#" + k,
+            "SCHEDULE": schedule_html(gs, today, False),
+            "NEWS": news_html(gn, now, False),
+            "RELEASES": releases_html(gs, gn, today, cfg, False),
+            "OFFICIAL": official_html([k])})
+        page(f"{k}/index.html", "../",
+             f"{g['name']}（{g['nick']}）の今日の予定・出演情報｜{title}（非公式）",
+             f"{g['name']}（{g['kana']}）とメンバーの今日の予定、TV・ラジオ・雑誌・ライブの出演情報を"
+             "公式情報から自動でまとめています（非公式ファンサイト）。", body)
 
     # メンバー一覧
-    cards = []
-    for m in MEMBERS:
-        p = profiles[m]
-        nx = next_solo(data, m, today)
-        if nx:
-            d = date.fromisoformat(nx["date"])
-            when = "今日" if d == today else date_label(d)
-            nx_html = f'<div class="nx"><span>{when}</span>{e(nx["title"])}</div>'
-        else:
-            nx_html = '<div class="nx none">個人の予定はまだ発表されていません</div>'
-        cards.append(f'<a class="mcard" href="{slug_of(p)}/"><b>{e(m)}</b>'
-                     f'<small>{e(p["yomi"])}</small>{nx_html}</a>')
-    urls.append(page("members/index.html", "../", f"メンバー別の出演予定｜{title}（=LOVE 非公式）",
-                     "=LOVE（イコールラブ）メンバー10人それぞれの出演予定・最新ニュースのページ一覧です。",
-                     fill(read_tpl("members_index_body.html"), {"CARDS": "".join(cards)})))
+    slugs, used = {}, set()
+    for p in profiles:
+        s = p["slug"] or p["name"]
+        if s in used:
+            s = f"{p['group']}-{s}"
+        used.add(s)
+        slugs[p["name"]] = s
+    sections = []
+    for g in GROUPS:
+        cards = []
+        for p in [p for p in profiles if p["group"] == g["key"]]:
+            mine = sorted((x for x in schedule if p["name"] in x["members"]
+                           and x["date"] >= today.isoformat()),
+                          key=lambda x: (x["date"], by_time(x)))
+            if mine:
+                d = date.fromisoformat(mine[0]["date"])
+                when = "今日" if d == today else date_label(d)
+                nx = f'<div class="nx"><span>{when}</span>{e(mine[0]["title"])}</div>'
+            else:
+                nx = '<div class="nx none">個人の予定はまだ発表されていません</div>'
+            cards.append(f'<a class="mcard mc-{g["key"]}" href="{slugs[p["name"]]}/"><b>{e(p["name"])}</b>'
+                         f'<small>{e(p["yomi"])}</small>{nx}</a>')
+        sections.append(f'<section class="msec" id="{g["key"]}"><h2 class="msec-h">'
+                        f'<span class="gb gb-{g["key"]}">{e(g["name"])}</span>{e(g["nick"])}'
+                        f'<small>{len(cards)}人</small></h2>'
+                        f'<div class="mgrid">{"".join(cards)}</div></section>')
+    page("members/index.html", "../", f"メンバー別の出演予定｜{title}（=LOVE・≠ME・≒JOY 非公式）",
+         "=LOVE・≠ME・≒JOY のメンバーそれぞれの出演予定・最新ニュースのページ一覧です。",
+         fill(read_tpl("members_index_body.html"), {"CARDS": "".join(sections)}))
 
-    archive = load_json("archive.json", [])
-    archive_past = [x for x in archive if x["date"] < today.isoformat()]
-
-    # メンバーごとのページ
+    # メンバー別
     member_tpl = read_tpl("member_body.html")
-    for m in MEMBERS:
-        p = profiles[m]
-        md = for_member(data, m)
+    for p in profiles:
+        m, k = p["name"], p["group"]
+        g = GROUP[k]
+        ms = [x for x in schedule if for_member(x, m, k)]
+        mn = [x for x in news if m in x["members"]]
+        mp = [x for x in archive_past if m in x["members"]]
         sns = []
-        if p["profile"]:
+        if p.get("profile"):
             sns.append(f'<a class="main" href="{e(p["profile"])}" target="_blank" rel="noopener">公式プロフィール</a>')
         sns += [f'<a href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["label"])}</a>'
-                for l in p["links"]]
-        others = "".join(f'<a href="../{slug_of(profiles[o])}/">{e(o)}</a>'
-                         for o in MEMBERS if o != m)
+                for l in p.get("links", [])]
+        others = "".join(f'<a href="../{slugs[o]}/">{e(o)}</a>' for o in MEMBERS_OF[k] if o != m)
         body = fill(member_tpl, {
-            "NAME": e(m), "YOMI": e(p["yomi"]), "SNS": "".join(sns),
-            "TODAY": today_html(md, today, share_html(
-                today_share_text(md, today, who=m, tags=f"#イコラブ #{m}"),
-                f"{site}members/{slug_of(p)}/")),
-            "SCHEDULE": schedule_html(md, today, span=45),
-            "NEWS": news_html(md, now, limit=20), "RELEASES": releases_html(md, today, cfg),
-            "OTHERS": others,
-            "PAST": past_html([x for x in archive_past if m in x["members"]], "../../"),
-            "PAST_COUNT": str(sum(1 for x in archive_past if m in x["members"]))})
-        urls.append(page(f"members/{slug_of(p)}/index.html", "../../",
-                         f"{m}の出演予定・スケジュール｜{title}（=LOVE 非公式）",
-                         f"=LOVE（イコールラブ）{m}のTV・ラジオ・雑誌・配信の出演予定と最新ニュースを"
-                         "公式情報から自動でまとめています（非公式ファンサイト）。", body))
+            "NAME": e(m), "YOMI": e(p["yomi"]), "SNS": "".join(sns), "GKEY": k,
+            "GNAME": e(g["name"]), "GKANA": e(g["kana"]),
+            "TODAY": today_html(ms, today, False, share_html(
+                today_share_text(ms, today, m, f"{g['tags'].split()[0]} #{m}"),
+                f"{site}members/{slugs[m]}/")),
+            "SCHEDULE": schedule_html(ms, today, False, span=45),
+            "NEWS": news_html(mn, now, False), "RELEASES": releases_html(ms, mn, today, cfg, False),
+            "OTHERS": others, "PAST": past_html(mp), "PAST_COUNT": str(len(mp))})
+        page(f"members/{slugs[m]}/index.html", "../../",
+             f"{m}（{g['name']}）の出演予定・スケジュール｜{title}（非公式）",
+             f"{g['name']}（{g['kana']}）{m}のTV・ラジオ・雑誌・配信の出演予定と最新ニュースを"
+             "公式情報から自動でまとめています（非公式ファンサイト）。", body)
 
     # 過去の予定（アーカイブ）
     by_month = {}
@@ -433,24 +503,26 @@ def main():
         by_month.setdefault(x["date"][:7], []).append(x)
     months = sorted(by_month)
     arc_tpl = read_tpl("archive_body.html")
-    chips_html = ('<div class="chips"><button class="chip on" data-m="">全員</button>'
-                  + chips + '</div>')
+    group_chips = chip("すべて", "", on=True) + "".join(
+        chip(g["name"], "g:" + g["key"], cls="gc-" + g["key"]) for g in GROUPS)
     for i, ym in enumerate(months):
         y, mo = map(int, ym.split("-"))
-        prev_l = (f'<a href="../{months[i-1]}/">‹ {int(months[i-1][5:])}月</a>' if i > 0 else "")
-        next_l = (f'<a href="../{months[i+1]}/">{int(months[i+1][5:])}月 ›</a>' if i + 1 < len(months) else "")
+        items = by_month[ym]
+        cnt = "・".join(f'{GROUP[k]["name"]} {n}件' for k in GROUP_KEYS
+                       if (n := sum(1 for x in items if k in x["groups"])))
+        prev_l = f'<a href="../{months[i-1]}/">‹ {int(months[i-1][5:])}月</a>' if i > 0 else ""
+        next_l = f'<a href="../{months[i+1]}/">{int(months[i+1][5:])}月 ›</a>' if i + 1 < len(months) else ""
         nav = f'<div class="monthnav">{prev_l}<span></span>{next_l}</div>'
         body = fill(arc_tpl, {
             "CRUMB": f" › {y}年{mo}月", "HEADING": f"{y}年{mo}月の出演・イベント記録",
-            "SUB": f"=LOVE（イコールラブ）とメンバーの{y}年{mo}月の予定 {len(by_month[ym])}件",
-            "CHIPS": chips_html + share_html(
-                f"{y}年{mo}月の=LOVE 出演・イベント記録（{len(by_month[ym])}件）\n#イコラブ",
-                f"{site}archive/{ym}/"),
-            "MONTHNAV": nav, "LIST": days_html(by_month[ym], today)})
-        urls.append(page(f"archive/{ym}/index.html", "../../",
-                         f"{y}年{mo}月の=LOVE 出演・イベント記録｜{title}（非公式）",
-                         f"=LOVE（イコールラブ）とメンバーの{y}年{mo}月のTV・ラジオ・雑誌・ライブなどの"
-                         f"出演記録 {len(by_month[ym])}件をまとめています。", body))
+            "SUB": f"{y}年{mo}月の予定（{cnt}）",
+            "CHIPS": f'<div class="chips">{group_chips}</div>' + share_html(
+                f"{y}年{mo}月のイコノイジョイ 出演・イベント記録\n{ALL_TAGS}", f"{site}archive/{ym}/"),
+            "MONTHNAV": nav, "LIST": days_html(items, today, True, future=False)})
+        page(f"archive/{ym}/index.html", "../../",
+             f"{y}年{mo}月の=LOVE・≠ME・≒JOY 出演・イベント記録｜{title}（非公式）",
+             f"=LOVE・≠ME・≒JOY とメンバーの{y}年{mo}月のTV・ラジオ・雑誌・ライブなどの出演記録をまとめています。",
+             body)
     years = {}
     for ym in months:
         years.setdefault(ym[:4], []).append(ym)
@@ -461,26 +533,24 @@ def main():
         blocks.append(f'<div class="year"><h2>{y}年</h2><div class="months">{links}</div></div>')
     body = fill(arc_tpl, {
         "CRUMB": "", "HEADING": "過去の予定（アーカイブ）",
-        "SUB": f"公式スケジュールに載った予定を月ごとに残しています（{months[0][:4]}年〜・全{len(archive_past)}件）"
-               if months else "まだ記録がありません",
+        "SUB": (f"3グループの公式スケジュールに載った予定を月ごとに残しています"
+                f"（{months[0][:4]}年〜・全{len(archive_past)}件）") if months else "まだ記録がありません",
         "CHIPS": "", "MONTHNAV": "", "LIST": "".join(blocks)})
     body = body.replace('<div class="card" id="archive">', '<div id="archive">')
-    urls.append(page("archive/index.html", "../", f"過去の予定（アーカイブ）｜{title}（=LOVE 非公式）",
-                     "=LOVE（イコールラブ）とメンバーの過去の出演・イベントを月ごとにまとめたアーカイブです。",
-                     body))
+    page("archive/index.html", "../", f"過去の予定（アーカイブ）｜{title}（=LOVE・≠ME・≒JOY 非公式）",
+         "=LOVE・≠ME・≒JOY とメンバーの過去の出演・イベントを月ごとにまとめたアーカイブです。", body)
 
-    # CSS・検索エンジン向けファイル
+    # CSS・画像・検索エンジン向けファイル
     write_page("style.css", css)
+    for name in ("ogp.png", "apple-touch-icon.png"):
+        with open(os.path.join(ROOT, "scripts", "assets", name), "rb") as fi, \
+                open(os.path.join(DOCS_DIR, name), "wb") as fo:
+            fo.write(fi.read())
     write_page("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "".join(f"<url><loc>{e(u)}</loc><lastmod>{today.isoformat()}</lastmod></url>\n"
                          for u in urls) + "</urlset>\n")
     write_page("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n")
-    # 画像（シェア用カード・アイコン）
-    for name in ("ogp.png", "apple-touch-icon.png"):
-        src = os.path.join(ROOT, "scripts", "assets", name)
-        with open(src, "rb") as fi, open(os.path.join(DOCS_DIR, name), "wb") as fo:
-            fo.write(fi.read())
     # GitHub Pages で Jekyll 処理をさせない
     open(os.path.join(DOCS_DIR, ".nojekyll"), "w").close()
     print(f"built {len(urls)} pages")

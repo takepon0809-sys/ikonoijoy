@@ -1,11 +1,13 @@
 <div class="wrap today-wrap">{{TODAY}}</div>
 
-<section class="hero"><div class="wrap">
-  <h1>=LOVE の今日の予定と、これからの出演情報</h1>
-  <p>公式サイトと公式YouTubeの更新を自動でチェックしてまとめています</p>
+<section class="hero {{HERO_CLASS}}"><div class="wrap">
+  {{CRUMB}}
+  <h1>{{H1}}</h1>
+  <p>{{SUB}}</p>
   <span class="updated">最終チェック <b>{{UPDATED}}</b>（30分ごとに自動更新）</span>
-  <div class="chips"><button class="chip on" data-m="">全員</button>{{CHIPS}}</div>
-  <a class="to-members" href="members/">メンバーごとの専用ページはこちら ›</a>
+  {{GROUP_LINKS}}
+  <div class="chips">{{CHIPS}}</div>
+  <a class="to-members" href="{{ROOT}}members/{{MEMBERS_ANCHOR}}">メンバーごとの専用ページはこちら ›</a>
 </div></section>
 
 <main class="wrap">
@@ -15,7 +17,7 @@
       {{SCHEDULE}}
     </div>
     <div class="card news" id="news">
-      <h2><span class="dot" style="background:var(--mint)"></span>新着ニュース・動画（自動取得）</h2>
+      <h2><span class="dot"></span>新着ニュース・動画（自動取得）</h2>
       <ul>{{NEWS}}</ul>
     </div>
   </div>
@@ -24,12 +26,8 @@
     {{X}}
     {{AD}}
     <div class="card links">
-      <h2><span class="dot" style="background:var(--sub)"></span>公式リンク</h2>
-      <a href="https://equal-love.jp/" target="_blank" rel="noopener">公式サイト</a>
-      <a href="https://equal-love.jp/schedule" target="_blank" rel="noopener">公式スケジュール</a>
-      <a href="https://www.youtube.com/channel/UCv7VutirxDn3RWIJXI68n_A" target="_blank" rel="noopener">公式YouTube</a>
-      <a href="https://x.com/equal_love_12" target="_blank" rel="noopener">公式X</a>
-      <a href="https://store.plusmember.jp/equallove/" target="_blank" rel="noopener">公式ショップ</a>
+      <h2><span class="dot"></span>公式リンク</h2>
+      {{OFFICIAL}}
     </div>
   </aside>
 </main>
