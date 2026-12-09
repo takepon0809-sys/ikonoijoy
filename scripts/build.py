@@ -92,7 +92,40 @@ def split_time(t):
     return "", t
 
 
-def today_html(data, today):
+def share_html(text, url):
+    """X・共有メニュー（インスタ/LINEなど）・リンクコピーのボタン。"""
+    intent = ("https://x.com/intent/post?text=" + urllib.parse.quote(text)
+              + "&url=" + urllib.parse.quote(url, safe=""))
+    return (f'<div class="share" data-text="{e(text)}" data-url="{e(url)}">'
+            f'<a class="sh sx" href="{e(intent)}" target="_blank" rel="noopener">𝕏 でシェア</a>'
+            f'<button type="button" class="sh sn">インスタ・LINE など</button>'
+            f'<button type="button" class="sh sc">リンクをコピー</button></div>')
+
+
+def today_share_text(data, today, who="イコラブ", tags="#イコラブ #イコールラブ"):
+    events = sorted((x for x in data["schedule"] if x["date"] == today.isoformat()),
+                    key=lambda x: x.get("time") or "99")
+    head = f"今日 {date_label(today)} の{who}"
+    if events:
+        lines = []
+        for x in events[:2]:
+            t = split_time(x.get("time"))[0]
+            title = re.sub(r"\s*※.*$", "", x["title"])
+            lines.append(f"{t + ' ' if t else ''}{title}")
+        more = f" ほか{len(events) - 2}件" if len(events) > 2 else ""
+        body = "\n".join("・" + l for l in lines) + more
+        return f"{head}は{len(events)}件📺\n{body}\n{tags}"
+    future = sorted((x for x in data["schedule"] if x["date"] > today.isoformat()),
+                    key=lambda x: (x["date"], x.get("time") or "99"))
+    if future:
+        nx = future[0]
+        title = re.sub(r"\s*※.*$", "", nx["title"])
+        return (f"{head}は予定なし。次は {date_label(date.fromisoformat(nx['date']))} "
+                f"{title}\n{tags}")
+    return f"{head}は予定なし\n{tags}"
+
+
+def today_html(data, today, share=""):
     """ページ最上部の「今日の予定」。無い日は次の予定を案内する。"""
     by_day = {}
     for s in data["schedule"]:
@@ -136,7 +169,7 @@ def today_html(data, today):
                     f'<ul>{items}{more}</ul></div>')
         else:
             body = '<p class="today-empty">今日の予定はありません</p>'
-    return f'<section class="card today" id="today">{head}{body}</section>'
+    return f'<section class="card today" id="today">{head}{body}{share}</section>'
 
 
 def schedule_html(data, today, span=SCHEDULE_DAYS):
@@ -336,7 +369,8 @@ def main():
     chips = "".join(f'<button class="chip" data-m="{e(m)}">{e(m)}</button>'
                     for m in ["グループ"] + MEMBERS)
     body = fill(read_tpl("index_body.html"), {
-        "CHIPS": chips, "TODAY": today_html(data, today),
+        "CHIPS": chips,
+        "TODAY": today_html(data, today, share_html(today_share_text(data, today), site)),
         "SCHEDULE": schedule_html(data, today), "NEWS": news_html(data, now),
         "RELEASES": releases_html(data, today, cfg)})
     urls.append(page("index.html", "", f"{title}（非公式）｜=LOVE（イコールラブ）のTV・ラジオ・ライブ予定",
@@ -377,7 +411,10 @@ def main():
                          for o in MEMBERS if o != m)
         body = fill(member_tpl, {
             "NAME": e(m), "YOMI": e(p["yomi"]), "SNS": "".join(sns),
-            "TODAY": today_html(md, today), "SCHEDULE": schedule_html(md, today, span=45),
+            "TODAY": today_html(md, today, share_html(
+                today_share_text(md, today, who=m, tags=f"#イコラブ #{m}"),
+                f"{site}members/{slug_of(p)}/")),
+            "SCHEDULE": schedule_html(md, today, span=45),
             "NEWS": news_html(md, now, limit=20), "RELEASES": releases_html(md, today, cfg),
             "OTHERS": others,
             "PAST": past_html([x for x in archive_past if m in x["members"]], "../../"),
@@ -403,7 +440,10 @@ def main():
         body = fill(arc_tpl, {
             "CRUMB": f" › {y}年{mo}月", "HEADING": f"{y}年{mo}月の出演・イベント記録",
             "SUB": f"=LOVE（イコールラブ）とメンバーの{y}年{mo}月の予定 {len(by_month[ym])}件",
-            "CHIPS": chips_html, "MONTHNAV": nav, "LIST": days_html(by_month[ym], today)})
+            "CHIPS": chips_html + share_html(
+                f"{y}年{mo}月の=LOVE 出演・イベント記録（{len(by_month[ym])}件）\n#イコラブ",
+                f"{site}archive/{ym}/"),
+            "MONTHNAV": nav, "LIST": days_html(by_month[ym], today)})
         urls.append(page(f"archive/{ym}/index.html", "../../",
                          f"{y}年{mo}月の=LOVE 出演・イベント記録｜{title}（非公式）",
                          f"=LOVE（イコールラブ）とメンバーの{y}年{mo}月のTV・ラジオ・雑誌・ライブなどの"

@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://takepon0809-sys.github.io/equal-love-site/">
 
-<link rel="stylesheet" href="style.css?v=23b1a53a">
+<link rel="stylesheet" href="style.css?v=18799608">
 </head>
 <body>
 <header><div class="wrap head">
@@ -18,7 +18,8 @@
   <nav><a href="">今日・これから</a><a href="members/">メンバー別</a><a href="archive/">過去の予定</a><a href="#news">新着ニュース</a></nav>
 </div></header>
 
-<div class="wrap today-wrap"><section class="card today" id="today"><div class="today-head"><span class="today-label">TODAY</span><b>12/9</b><span class="wd">(水)</span></div><p class="today-empty">今日の予定はありません</p><div class="next"><p class="next-label">次の予定は <b>明日</b> 12/10(木)</p><ul><li><a href="https://equal-love.jp/schedule/detail/10506" target="_blank" rel="noopener">19:00 SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』</a></li></ul></div></section></div>
+<div class="wrap today-wrap"><section class="card today" id="today"><div class="today-head"><span class="today-label">TODAY</span><b>12/9</b><span class="wd">(水)</span></div><p class="today-empty">今日の予定はありません</p><div class="next"><p class="next-label">次の予定は <b>明日</b> 12/10(木)</p><ul><li><a href="https://equal-love.jp/schedule/detail/10506" target="_blank" rel="noopener">19:00 SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』</a></li></ul></div><div class="share" data-text="今日 12/9(水) のイコラブは予定なし。次は 12/10(木) SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』
+#イコラブ #イコールラブ" data-url="https://takepon0809-sys.github.io/equal-love-site/"><a class="sh sx" href="https://x.com/intent/post?text=%E4%BB%8A%E6%97%A5%2012/9%28%E6%B0%B4%29%20%E3%81%AE%E3%82%A4%E3%82%B3%E3%83%A9%E3%83%96%E3%81%AF%E4%BA%88%E5%AE%9A%E3%81%AA%E3%81%97%E3%80%82%E6%AC%A1%E3%81%AF%2012/10%28%E6%9C%A8%29%20SHOWROOM%E3%80%8E%EF%BC%9DLOVE%20%E5%B1%B1%E6%9C%AC%E6%9D%8F%E5%A5%88%E3%81%AE%E3%80%8C%E6%95%99%E3%81%88%E3%81%A6%E3%80%81%E8%8A%B1%E4%BE%BF%E3%82%8A%E3%80%8D%E3%80%8F%0A%23%E3%82%A4%E3%82%B3%E3%83%A9%E3%83%96%20%23%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%A9%E3%83%96&amp;url=https%3A%2F%2Ftakepon0809-sys.github.io%2Fequal-love-site%2F" target="_blank" rel="noopener">𝕏 でシェア</a><button type="button" class="sh sn">インスタ・LINE など</button><button type="button" class="sh sc">リンクをコピー</button></div></section></div>
 
 <section class="hero"><div class="wrap">
   <h1>=LOVE の今日の予定と、これからの出演情報</h1>
@@ -57,6 +58,25 @@
 <footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
 最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; 2026 今日のイコラブ（非公式ファンサイト）</footer>
 <script>
+// シェアボタン
+document.querySelectorAll('.share').forEach(function (box) {
+  var text = box.dataset.text, url = box.dataset.url;
+  function copy(btn, done) {
+    var s = text + '\n' + url;
+    (navigator.clipboard ? navigator.clipboard.writeText(s) : Promise.reject()).then(function () {
+      var old = btn.textContent; btn.textContent = done;
+      setTimeout(function () { btn.textContent = old; }, 2500);
+    }).catch(function () { window.prompt('コピーしてお使いください', s); });
+  }
+  box.querySelector('.sn').addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, text: text, url: url }).catch(function () {});
+    } else {
+      copy(this, 'コピーしました。インスタ等に貼り付けてください');
+    }
+  });
+  box.querySelector('.sc').addEventListener('click', function () { copy(this, 'コピーしました'); });
+});
 // メンバーで絞り込み
 document.querySelectorAll('.chip').forEach(function (c) {
   c.addEventListener('click', function () {

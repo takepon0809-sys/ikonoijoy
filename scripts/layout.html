@@ -22,6 +22,25 @@
 <footer>当サイトは非公式のファンサイトで、公式・所属事務所とは関係ありません。各情報の権利は公式に帰属します。<br>
 最新・正確な情報は必ずリンク先の公式情報をご確認ください。当サイトはアフィリエイト広告を利用しています。<br>&copy; {{YEAR}} {{TITLE}}（非公式ファンサイト）</footer>
 <script>
+// シェアボタン
+document.querySelectorAll('.share').forEach(function (box) {
+  var text = box.dataset.text, url = box.dataset.url;
+  function copy(btn, done) {
+    var s = text + '\n' + url;
+    (navigator.clipboard ? navigator.clipboard.writeText(s) : Promise.reject()).then(function () {
+      var old = btn.textContent; btn.textContent = done;
+      setTimeout(function () { btn.textContent = old; }, 2500);
+    }).catch(function () { window.prompt('コピーしてお使いください', s); });
+  }
+  box.querySelector('.sn').addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, text: text, url: url }).catch(function () {});
+    } else {
+      copy(this, 'コピーしました。インスタ等に貼り付けてください');
+    }
+  });
+  box.querySelector('.sc').addEventListener('click', function () { copy(this, 'コピーしました'); });
+});
 // メンバーで絞り込み
 document.querySelectorAll('.chip').forEach(function (c) {
   c.addEventListener('click', function () {

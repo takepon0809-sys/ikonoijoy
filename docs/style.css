@@ -148,6 +148,13 @@
     .mcard b{font-size:16px}
     .mcard .nx{font-size:12px}
   }
+  /* シェア */
+  .share{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .sh{font:inherit;font-size:12px;font-weight:bold;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;line-height:1.4}
+  .sx{background:#111;color:#fff;border-color:#111}
+  .sn{background:linear-gradient(45deg,#f9a03f,#e1306c 50%,#833ab4);color:#fff;border:none}
+  .sh:hover{opacity:.85}
+  .mhero .share{margin-top:10px}
   /* アーカイブ */
   .monthnav{display:flex;justify-content:space-between;gap:8px;margin:0 0 16px;font-size:14px}
   .monthnav a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
