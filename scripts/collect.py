@@ -64,6 +64,30 @@ def kind_of(cat, title):
     return "tv"
 
 
+def fetch_month(y, m):
+    """公式カレンダー1か月分の予定。"""
+    page = fetch(f"{BASE}/schedule/calender/{y}/{m}/")
+    body = page[page.find('class="calendarBody"'):]
+    entries = []
+    for day, cell in CELL_RE.findall(body):
+        if not day:
+            continue
+        d = date(y, m, int(day))
+        for sid, cat, tit in ENTRY_RE.findall(cell):
+            title = clean(tit)
+            entries.append({
+                "id": f"sch-{sid}-{d.isoformat()}",
+                "detail_id": sid,
+                "date": d.isoformat(),
+                "category": cat.strip(),
+                "kind": kind_of(cat, title),
+                "title": title,
+                "members": members_in(title),
+                "url": f"{BASE}/schedule/detail/{sid}",
+            })
+    return entries
+
+
 def collect_schedule(today):
     months = [(today.year, today.month)]
     nxt = (today.replace(day=1) + timedelta(days=32))
@@ -72,25 +96,20 @@ def collect_schedule(today):
     for i, (y, m) in enumerate(months):
         if i:
             polite_sleep()
-        page = fetch(f"{BASE}/schedule/calender/{y}/{m}/")
-        body = page[page.find('class="calendarBody"'):]
-        for day, cell in CELL_RE.findall(body):
-            if not day:
-                continue
-            d = date(y, m, int(day))
-            for sid, cat, tit in ENTRY_RE.findall(cell):
-                title = clean(tit)
-                entries.append({
-                    "id": f"sch-{sid}-{d.isoformat()}",
-                    "detail_id": sid,
-                    "date": d.isoformat(),
-                    "category": cat.strip(),
-                    "kind": kind_of(cat, title),
-                    "title": title,
-                    "members": members_in(title),
-                    "url": f"{BASE}/schedule/detail/{sid}",
-                })
-    return entries
+        entries += fetch_month(y, m)
+    return entries, months
+
+
+def merge_archive(entries, months):
+    """過去の予定を state/archive.json に積み上げる。
+    取得した月は丸ごと最新の内容に置き換える（中止・削除された予定を消すため）。"""
+    archive = load_json("archive.json", [])
+    fetched = {f"{y:04d}-{m:02d}" for y, m in months}
+    keep = [a for a in archive if a["date"][:7] not in fetched]
+    slim = [{k: v for k, v in x.items() if k != "detail_id"} for x in entries]
+    merged = sorted(keep + slim, key=lambda x: (x["date"], x["id"]))
+    save_json("archive.json", merged)
+    return merged
 
 
 TIME_RE = re.compile(r"【\s*(?:時\s*間|放送時間|配信時間|開演|時刻)\s*】\s*([^<【]+)")
@@ -187,8 +206,9 @@ def main():
             print(f"{name} failed:", ex)
             results[name] = load_json("data.json", {}).get(name, [])
     try:
-        schedule = collect_schedule(today)
+        schedule, months = collect_schedule(today)
         add_times(schedule, today)
+        merge_archive(schedule, months)
     except Exception as ex:
         print("schedule failed:", ex)
         schedule = load_json("data.json", {}).get("schedule", [])

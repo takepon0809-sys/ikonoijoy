@@ -15,6 +15,11 @@
       <p class="note">個人の出演に加えて、グループでの出演も載せています</p>
       {{SCHEDULE}}
     </div>
+    <div class="card past" id="past">
+      <h2><span class="dot" style="background:var(--sub)"></span>{{NAME}}の最近の出演（記録 {{PAST_COUNT}}件）</h2>
+      {{PAST}}
+      <a class="more-link" href="{{ROOT}}archive/">月ごとの過去の予定を見る ›</a>
+    </div>
     <div class="card news" id="news">
       <h2><span class="dot" style="background:var(--mint)"></span>{{NAME}}の最新ニュース・動画</h2>
       <ul>{{NEWS}}</ul>

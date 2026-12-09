@@ -168,6 +168,40 @@ def schedule_html(data, today, span=SCHEDULE_DAYS):
     return "".join(rows)
 
 
+def days_html(entries, today):
+    """予定のリストを日付ごとに並べた HTML（アーカイブ用）。"""
+    days = {}
+    for x in entries:
+        days.setdefault(date.fromisoformat(x["date"]), []).append(x)
+    rows = []
+    for d in sorted(days):
+        evs = []
+        for s in sorted(days[d], key=lambda x: x.get("time") or "99"):
+            meta = [x for x in (s.get("time", ""), member_text(s["members"])) if x]
+            evs.append(
+                f'<a class="ev" href="{e(s["url"])}" target="_blank" rel="noopener" '
+                f'data-members="{member_attr(s["members"])}">'
+                f'<span class="tag {s["kind"]}">{KIND_LABEL[s["kind"]]}</span>'
+                f'<div><div class="t">{e(s["title"])}</div>'
+                f'<div class="m">{e(" ／ ".join(meta))}</div></div></a>')
+        rows.append(
+            f'<div class="day"><div class="date"><b>{d.day}</b>'
+            f'<span>{d.month}月({"月火水木金土日"[d.weekday()]})</span></div>'
+            f'<div>{"".join(evs)}</div></div>')
+    return "".join(rows) or '<p class="empty">この月の記録はありません</p>'
+
+
+def past_html(entries, root, limit=10):
+    """メンバーページ用の「最近の出演」。新しい順。"""
+    items = sorted(entries, key=lambda x: x["date"], reverse=True)[:limit]
+    if not items:
+        return '<p class="empty">まだ記録がありません</p>'
+    lis = "".join(
+        f'<li><span class="pd">{date_label(date.fromisoformat(x["date"]))}<br>{date.fromisoformat(x["date"]).year}</span>'
+        f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["title"])}</a></li>' for x in items)
+    return f'<ul>{lis}</ul>'
+
+
 def news_html(data, now, limit=14):
     items = sorted(data["news"] + data["youtube"], key=lambda x: x["date"], reverse=True)[:limit]
     if not items:
@@ -326,6 +360,9 @@ def main():
                      "=LOVE（イコールラブ）メンバー10人それぞれの出演予定・最新ニュースのページ一覧です。",
                      fill(read_tpl("members_index_body.html"), {"CARDS": "".join(cards)})))
 
+    archive = load_json("archive.json", [])
+    archive_past = [x for x in archive if x["date"] < today.isoformat()]
+
     # メンバーごとのページ
     member_tpl = read_tpl("member_body.html")
     for m in MEMBERS:
@@ -342,11 +379,52 @@ def main():
             "NAME": e(m), "YOMI": e(p["yomi"]), "SNS": "".join(sns),
             "TODAY": today_html(md, today), "SCHEDULE": schedule_html(md, today, span=45),
             "NEWS": news_html(md, now, limit=20), "RELEASES": releases_html(md, today, cfg),
-            "OTHERS": others})
+            "OTHERS": others,
+            "PAST": past_html([x for x in archive_past if m in x["members"]], "../../"),
+            "PAST_COUNT": str(sum(1 for x in archive_past if m in x["members"]))})
         urls.append(page(f"members/{slug_of(p)}/index.html", "../../",
                          f"{m}の出演予定・スケジュール｜{title}（=LOVE 非公式）",
                          f"=LOVE（イコールラブ）{m}のTV・ラジオ・雑誌・配信の出演予定と最新ニュースを"
                          "公式情報から自動でまとめています（非公式ファンサイト）。", body))
+
+    # 過去の予定（アーカイブ）
+    by_month = {}
+    for x in archive_past:
+        by_month.setdefault(x["date"][:7], []).append(x)
+    months = sorted(by_month)
+    arc_tpl = read_tpl("archive_body.html")
+    chips_html = ('<div class="chips"><button class="chip on" data-m="">全員</button>'
+                  + chips + '</div>')
+    for i, ym in enumerate(months):
+        y, mo = map(int, ym.split("-"))
+        prev_l = (f'<a href="../{months[i-1]}/">‹ {int(months[i-1][5:])}月</a>' if i > 0 else "")
+        next_l = (f'<a href="../{months[i+1]}/">{int(months[i+1][5:])}月 ›</a>' if i + 1 < len(months) else "")
+        nav = f'<div class="monthnav">{prev_l}<span></span>{next_l}</div>'
+        body = fill(arc_tpl, {
+            "CRUMB": f" › {y}年{mo}月", "HEADING": f"{y}年{mo}月の出演・イベント記録",
+            "SUB": f"=LOVE（イコールラブ）とメンバーの{y}年{mo}月の予定 {len(by_month[ym])}件",
+            "CHIPS": chips_html, "MONTHNAV": nav, "LIST": days_html(by_month[ym], today)})
+        urls.append(page(f"archive/{ym}/index.html", "../../",
+                         f"{y}年{mo}月の=LOVE 出演・イベント記録｜{title}（非公式）",
+                         f"=LOVE（イコールラブ）とメンバーの{y}年{mo}月のTV・ラジオ・雑誌・ライブなどの"
+                         f"出演記録 {len(by_month[ym])}件をまとめています。", body))
+    years = {}
+    for ym in months:
+        years.setdefault(ym[:4], []).append(ym)
+    blocks = []
+    for y in sorted(years, reverse=True):
+        links = "".join(f'<a href="{ym}/">{int(ym[5:])}月<small>{len(by_month[ym])}件</small></a>'
+                        for ym in sorted(years[y], reverse=True))
+        blocks.append(f'<div class="year"><h2>{y}年</h2><div class="months">{links}</div></div>')
+    body = fill(arc_tpl, {
+        "CRUMB": "", "HEADING": "過去の予定（アーカイブ）",
+        "SUB": f"公式スケジュールに載った予定を月ごとに残しています（{months[0][:4]}年〜・全{len(archive_past)}件）"
+               if months else "まだ記録がありません",
+        "CHIPS": "", "MONTHNAV": "", "LIST": "".join(blocks)})
+    body = body.replace('<div class="card" id="archive">', '<div id="archive">')
+    urls.append(page("archive/index.html", "../", f"過去の予定（アーカイブ）｜{title}（=LOVE 非公式）",
+                     "=LOVE（イコールラブ）とメンバーの過去の出演・イベントを月ごとにまとめたアーカイブです。",
+                     body))
 
     # CSS・検索エンジン向けファイル
     write_page("style.css", css)
