@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:04+09:00",
+ "updated_at": "2026-12-10T20:34+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -994,6 +994,19 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
+   "id": "not-equal-me-news-8396",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "グッズ",
+   "date": "2026-12-10",
+   "title": "≪物販情報≫≠ME GRAND CONCERT",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8396"
+  },
+  {
    "id": "not-equal-me-news-8370",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1123,19 +1136,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8116"
-  },
-  {
-   "id": "not-equal-me-news-8382",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "グッズ",
-   "date": "2026-12-03",
-   "title": "生写真セット(フランス②)発売！",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8382"
   },
   {
    "id": "nearly-equal-joy-news-4215",
@@ -1503,6 +1503,21 @@
    "url": "https://www.youtube.com/shorts/iol33RJffaA"
   },
   {
+   "id": "not-equal-me-yt-z6RnOrxB7MQ",
+   "src": "not-equal-me",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-10",
+   "title": "≠ME 13thシングル #君の青に成る 1サビダンス #尾木波菜 ver です💎⟡.⋆各種ダウンロード・ストリーミングサービスにて先行配信中🎧˒˒ぜひチェック🪄◝✩ #ノイミー #shorts",
+   "members": [
+    "尾木波菜"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/z6RnOrxB7MQ"
+  },
+  {
    "id": "not-equal-me-yt-Jd_jYE0V_jI",
    "src": "not-equal-me",
    "source": "YouTube",
@@ -1701,21 +1716,6 @@
     "not-equal-me"
    ],
    "url": "https://www.youtube.com/shorts/ZB9Um5NeXPM"
-  },
-  {
-   "id": "not-equal-me-yt-q2qYwVu1d98",
-   "src": "not-equal-me",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-12-04",
-   "title": "『名無しのシンデレラ』Member Focus #落合希来里 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
-   "members": [
-    "落合希来里"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://www.youtube.com/shorts/q2qYwVu1d98"
   },
   {
    "id": "nearly-equal-joy-yt-v0TauJ4lY1I",
