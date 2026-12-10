@@ -163664,6 +163664,22 @@
   "time": "21:00～21:30"
  },
  {
+  "id": "not-equal-me-sch-8371-2026-12-10",
+  "src": "not-equal-me",
+  "date": "2026-12-10",
+  "category": "メディア",
+  "kind": "stream",
+  "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#3 ※鈴木瞳美",
+  "members": [
+   "鈴木瞳美"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8371",
+  "time": ""
+ },
+ {
   "id": "equal-love-sch-10750-2026-12-11",
   "src": "equal-love",
   "date": "2026-12-11",

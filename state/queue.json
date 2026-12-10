@@ -126,5 +126,33 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/news/detail/8414"
+ },
+ {
+  "id": "not-equal-me-news-8370",
+  "src": "not-equal-me",
+  "source": "公式サイト",
+  "category": "メディア",
+  "date": "2026-12-10",
+  "title": "【出演情報】YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#3 ※鈴木瞳美",
+  "members": [
+   "鈴木瞳美"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/news/detail/8370"
+ },
+ {
+  "id": "nearly-equal-joy-news-4215",
+  "src": "nearly-equal-joy",
+  "source": "公式サイト",
+  "category": "",
+  "date": "2026-12-10",
+  "title": "≪物販情報≫12月12日(土)ツーショット撮影会",
+  "members": [],
+  "groups": [
+   "nearly-equal-joy"
+  ],
+  "url": "https://nearly-equal-joy.jp/news/detail/4215"
  }
 ]
