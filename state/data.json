@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:04+09:00",
+ "updated_at": "2026-12-10T23:34+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1136,6 +1136,22 @@
    "url": "https://not-equal-me.jp/news/detail/8392"
   },
   {
+   "id": "nearly-equal-joy-news-4213",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-10",
+   "title": "【出演情報】CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4213"
+  },
+  {
    "id": "nearly-equal-joy-news-4215",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1264,22 +1280,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4200"
-  },
-  {
-   "id": "nearly-equal-joy-news-4205",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-07",
-   "title": "【掲載情報】「BOMB 1月号」※逢田珠里依、藤沢莉子",
-   "members": [
-    "逢田珠里依",
-    "藤沢莉子"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4205"
   }
  ],
  "youtube": [
@@ -3178,24 +3178,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4174-2026-12-07",
-   "detail_id": "4174",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-07",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4174",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4172-2026-12-07",
    "detail_id": "4172",
    "src": "nearly-equal-joy",
@@ -3228,6 +3210,24 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4174-2026-12-07",
+   "detail_id": "4174",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4174",
    "time": ""
   },
   {
@@ -3282,21 +3282,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4140-2026-12-09",
-   "detail_id": "4140",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4180-2026-12-09",
    "detail_id": "4180",
    "src": "nearly-equal-joy",
@@ -3309,6 +3294,21 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4180",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4140-2026-12-09",
+   "detail_id": "4140",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
    "time": ""
   },
   {
@@ -3409,6 +3409,21 @@
    "time": "18:30～21:30"
   },
   {
+   "id": "nearly-equal-joy-sch-2765-2026-12-15",
+   "detail_id": "2765",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「火曜はじょ〜いドン！」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
+   "time": "19:00～19:50"
+  },
+  {
    "id": "nearly-equal-joy-sch-4201-2026-12-15",
    "detail_id": "4201",
    "src": "nearly-equal-joy",
@@ -3425,21 +3440,6 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4201",
    "time": "15:00～19:00"
-  },
-  {
-   "id": "nearly-equal-joy-sch-2765-2026-12-15",
-   "detail_id": "2765",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-15",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "SHOWROOM「火曜はじょ〜いドン！」",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
-   "time": "19:00～19:50"
   },
   {
    "id": "nearly-equal-joy-sch-4217-2026-12-16",
@@ -3475,6 +3475,24 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4208",
    "time": "20:30～21:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4214-2026-12-17",
+   "detail_id": "4214",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4214",
+   "time": "22:00～23:30"
   },
   {
    "id": "nearly-equal-joy-sch-2827-2026-12-18",
