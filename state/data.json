@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:34+09:00",
+ "updated_at": "2026-12-11T00:04+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -846,8 +846,21 @@
    ]
   }
  ],
- "profiles_date": "2026-12-10",
+ "profiles_date": "2026-12-11",
  "news": [
+  {
+   "id": "equal-love-news-12528",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-11",
+   "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12528"
+  },
   {
    "id": "equal-love-news-12530",
    "src": "equal-love",
@@ -973,25 +986,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12510"
-  },
-  {
-   "id": "equal-love-news-12508",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-01",
-   "title": "「AOKIレディースフレッシャーズ」の新キャンペーンキャラクターに大谷映美里、大場花菜、音嶋莉沙、髙松瞳、野口衣織の就任が決定！",
-   "members": [
-    "大谷映美里",
-    "大場花菜",
-    "音嶋莉沙",
-    "髙松瞳",
-    "野口衣織"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12508"
   },
   {
    "id": "not-equal-me-news-8397",
@@ -1937,23 +1931,6 @@
  ],
  "schedule": [
   {
-   "id": "equal-love-sch-12495-2026-12-01",
-   "detail_id": "12495",
-   "src": "equal-love",
-   "date": "2026-12-01",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
-   "members": [
-    "齋藤樹愛羅"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12495",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12511-2026-12-01",
    "detail_id": "12511",
    "src": "equal-love",
@@ -1968,6 +1945,23 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12511",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12495-2026-12-01",
+   "detail_id": "12495",
+   "src": "equal-love",
+   "date": "2026-12-01",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
+   "members": [
+    "齋藤樹愛羅"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12495",
    "time": ""
   },
   {
@@ -1986,6 +1980,23 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-10749-2026-12-04",
+   "detail_id": "10749",
+   "src": "equal-love",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10749",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12472-2026-12-04",
    "detail_id": "12472",
    "src": "equal-love",
@@ -2001,23 +2012,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12472",
-   "time": ""
-  },
-  {
-   "id": "equal-love-sch-10749-2026-12-04",
-   "detail_id": "10749",
-   "src": "equal-love",
-   "date": "2026-12-04",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "Artistspoken「イマフレランチ」※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/10749",
    "time": ""
   },
   {
@@ -2121,23 +2115,6 @@
    "time": "19:00～19:50"
   },
   {
-   "id": "equal-love-sch-12501-2026-12-11",
-   "detail_id": "12501",
-   "src": "equal-love",
-   "date": "2026-12-11",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
-   "members": [
-    "野口衣織"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12501",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-10750-2026-12-11",
    "detail_id": "10750",
    "src": "equal-love",
@@ -2155,6 +2132,23 @@
    "time": "12:00〜"
   },
   {
+   "id": "equal-love-sch-12501-2026-12-11",
+   "detail_id": "12501",
+   "src": "equal-love",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
+   "members": [
+    "野口衣織"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12501",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12505-2026-12-12",
    "detail_id": "12505",
    "src": "equal-love",
@@ -2170,21 +2164,6 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12505",
    "time": "21:00〜21:54"
-  },
-  {
-   "id": "equal-love-sch-12469-2026-12-12",
-   "detail_id": "12469",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12469",
-   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-12521-2026-12-12",
@@ -2219,19 +2198,19 @@
    "time": "23:00～23:30"
   },
   {
-   "id": "equal-love-sch-12507-2026-12-14",
-   "detail_id": "12507",
+   "id": "equal-love-sch-12469-2026-12-12",
+   "detail_id": "12469",
    "src": "equal-love",
-   "date": "2026-12-14",
+   "date": "2026-12-12",
    "category": "メディア",
-   "kind": "tv",
-   "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE",
+   "kind": "stream",
+   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
    "members": [],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/12507",
-   "time": "18:30～21:30"
+   "url": "https://equal-love.jp/schedule/detail/12469",
+   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-10455-2026-12-14",
@@ -2247,6 +2226,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/10455",
    "time": "19:40〜20:00"
+  },
+  {
+   "id": "equal-love-sch-12507-2026-12-14",
+   "detail_id": "12507",
+   "src": "equal-love",
+   "date": "2026-12-14",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12507",
+   "time": "18:30～21:30"
   },
   {
    "id": "equal-love-sch-10751-2026-12-18",
@@ -2313,6 +2307,21 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-12282-2026-12-23",
+   "detail_id": "12282",
+   "src": "equal-love",
+   "date": "2026-12-23",
+   "category": "リリース",
+   "kind": "release",
+   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12282",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12531-2026-12-23",
    "detail_id": "12531",
    "src": "equal-love",
@@ -2331,21 +2340,6 @@
    "time": "19:00〜21:54"
   },
   {
-   "id": "equal-love-sch-12282-2026-12-23",
-   "detail_id": "12282",
-   "src": "equal-love",
-   "date": "2026-12-23",
-   "category": "リリース",
-   "kind": "release",
-   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12282",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12503-2026-12-25",
    "detail_id": "12503",
    "src": "equal-love",
@@ -2358,7 +2352,7 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12503",
-   "time": ""
+   "time": "16:30～23:10"
   },
   {
    "id": "equal-love-sch-10752-2026-12-25",
@@ -2375,6 +2369,21 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/10752",
+   "time": "12:00〜"
+  },
+  {
+   "id": "equal-love-sch-12529-2026-12-28",
+   "detail_id": "12529",
+   "src": "equal-love",
+   "date": "2026-12-28",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12529",
    "time": ""
   },
   {
@@ -3573,7 +3582,7 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/2828",
-   "time": ""
+   "time": "23:30〜24:00"
   },
   {
    "id": "nearly-equal-joy-sch-3823-2026-12-25",
@@ -3588,7 +3597,7 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
-   "time": ""
+   "time": "開場18:00 開演19:00"
   },
   {
    "id": "nearly-equal-joy-sch-4080-2026-12-30",

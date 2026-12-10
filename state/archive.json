@@ -164231,7 +164231,7 @@
    "equal-love"
   ],
   "url": "https://equal-love.jp/schedule/detail/10752",
-  "time": ""
+  "time": "12:00〜"
  },
  {
   "id": "equal-love-sch-12503-2026-12-25",
@@ -164245,7 +164245,7 @@
    "equal-love"
   ],
   "url": "https://equal-love.jp/schedule/detail/12503",
-  "time": ""
+  "time": "16:30～23:10"
  },
  {
   "id": "nearly-equal-joy-sch-2828-2026-12-25",
@@ -164259,7 +164259,7 @@
    "nearly-equal-joy"
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/2828",
-  "time": ""
+  "time": "23:30〜24:00"
  },
  {
   "id": "nearly-equal-joy-sch-3823-2026-12-25",
@@ -164273,7 +164273,7 @@
    "nearly-equal-joy"
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
-  "time": ""
+  "time": "開場18:00 開演19:00"
  },
  {
   "id": "not-equal-me-sch-6499-2026-12-26",
@@ -164319,6 +164319,20 @@
    "equal-love"
   ],
   "url": "https://equal-love.jp/schedule/detail/10457",
+  "time": ""
+ },
+ {
+  "id": "equal-love-sch-12529-2026-12-28",
+  "src": "equal-love",
+  "date": "2026-12-28",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+  "members": [],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/schedule/detail/12529",
   "time": ""
  },
  {
