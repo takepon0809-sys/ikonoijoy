@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T11:33+09:00",
+ "updated_at": "2026-12-10T12:03+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -994,6 +994,19 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
+   "id": "not-equal-me-news-8416",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-10",
+   "title": "≠ME 13thシングル「君の青に成る」デジタル配信キャンペーン実施決定！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8416"
+  },
+  {
    "id": "not-equal-me-news-8398",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1118,19 +1131,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8280"
-  },
-  {
-   "id": "not-equal-me-news-8269",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-11-30",
-   "title": "ブログページリニューアルのお知らせ",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8269"
   },
   {
    "id": "nearly-equal-joy-news-4216",
