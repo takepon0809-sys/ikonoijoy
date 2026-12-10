@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:33+09:00",
+ "updated_at": "2026-12-10T17:03+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -994,6 +994,22 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
+   "id": "not-equal-me-news-8390",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-10",
+   "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテムの販売が決定！",
+   "members": [
+    "尾木波菜",
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8390"
+  },
+  {
    "id": "not-equal-me-news-8399",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1115,19 +1131,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8376"
-  },
-  {
-   "id": "not-equal-me-news-8372",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-02",
-   "title": "【出演情報】KNBテレビ「ワンエフ」※≠ME",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8372"
   },
   {
    "id": "nearly-equal-joy-news-4224",
@@ -2862,6 +2865,24 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8117",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8391-2026-12-16",
+   "detail_id": "8391",
+   "src": "not-equal-me",
+   "date": "2026-12-16",
+   "category": "メディア",
+   "kind": "release",
+   "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテム発売記念インスタライブ※尾木波菜、鈴木瞳美",
+   "members": [
+    "尾木波菜",
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8391",
+   "time": "19:00〜"
   },
   {
    "id": "not-equal-me-sch-6498-2026-12-19",
