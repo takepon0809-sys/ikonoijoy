@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:34+09:00",
+ "updated_at": "2026-12-10T21:04+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -994,6 +994,19 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
+   "id": "not-equal-me-news-8397",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "グッズ",
+   "date": "2026-12-10",
+   "title": "「≠ME GRAND CONCERT」プレミアムチケットグッズのお知らせ",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8397"
+  },
+  {
    "id": "not-equal-me-news-8396",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1121,21 +1134,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8392"
-  },
-  {
-   "id": "not-equal-me-news-8116",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-08",
-   "title": "【掲載情報】双葉社「EX大衆1・2月合併号」※落合希来里",
-   "members": [
-    "落合希来里"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8116"
   },
   {
    "id": "nearly-equal-joy-news-4215",
@@ -1718,6 +1716,36 @@
    "url": "https://www.youtube.com/shorts/ZB9Um5NeXPM"
   },
   {
+   "id": "nearly-equal-joy-yt-MpRqcHQgSvg",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-10",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Poster Image ver.  / 江角怜音（ESUMI RENON） #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/MpRqcHQgSvg"
+  },
+  {
+   "id": "nearly-equal-joy-yt-7723vIuOUcw",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-10",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 藤沢莉子（FUJISAWA RIKO） #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "藤沢莉子"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/7723vIuOUcw"
+  },
+  {
    "id": "nearly-equal-joy-yt-v0TauJ4lY1I",
    "src": "nearly-equal-joy",
    "source": "YouTube",
@@ -1905,34 +1933,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://www.youtube.com/shorts/lj1UqnGfeqo"
-  },
-  {
-   "id": "nearly-equal-joy-yt-RvEvAgxQrAA",
-   "src": "nearly-equal-joy",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-11-29",
-   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Break ver.  / 髙橋 舞（TAKAHASHI MAI）#ニアジョイ #ロックスター様 #shorts",
-   "members": [
-    "髙橋舞"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://www.youtube.com/shorts/RvEvAgxQrAA"
-  },
-  {
-   "id": "nearly-equal-joy-yt-Xb9Ji2e9MRM",
-   "src": "nearly-equal-joy",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-11-28",
-   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」香川公演『どんな君も どんな夜も』披露  #必殺ウインクガール  #shorts",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://www.youtube.com/shorts/Xb9Ji2e9MRM"
   }
  ],
  "schedule": [
