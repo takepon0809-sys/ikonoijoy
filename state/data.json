@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T17:34+09:00",
+ "updated_at": "2026-12-10T18:04+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -994,6 +994,22 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
+   "id": "not-equal-me-news-8414",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-10",
+   "title": "【出演情報】ニコニコ生放送「ノイミーの休日＋」※河口夏音、冨田菜々風",
+   "members": [
+    "河口夏音",
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8414"
+  },
+  {
    "id": "not-equal-me-news-8390",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1118,19 +1134,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8375"
-  },
-  {
-   "id": "not-equal-me-news-8376",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "握手会",
-   "date": "2026-12-03",
-   "title": "≠ME 13thシングル ノイミー盤発売記念 個別お話し会・ツーショット撮影会開催決定！",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8376"
   },
   {
    "id": "nearly-equal-joy-news-4224",
@@ -2883,6 +2886,24 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8391",
    "time": "19:00〜"
+  },
+  {
+   "id": "not-equal-me-sch-8415-2026-12-17",
+   "detail_id": "8415",
+   "src": "not-equal-me",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニコニコ生放送「ノイミーの休日＋」※河口夏音、冨田菜々風",
+   "members": [
+    "河口夏音",
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8415",
+   "time": "18:00～"
   },
   {
    "id": "not-equal-me-sch-6498-2026-12-19",

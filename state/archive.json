@@ -163969,6 +163969,23 @@
   "time": "20:30～21:00"
  },
  {
+  "id": "not-equal-me-sch-8415-2026-12-17",
+  "src": "not-equal-me",
+  "date": "2026-12-17",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ニコニコ生放送「ノイミーの休日＋」※河口夏音、冨田菜々風",
+  "members": [
+   "河口夏音",
+   "冨田菜々風"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8415",
+  "time": "18:00～"
+ },
+ {
   "id": "equal-love-sch-10751-2026-12-18",
   "src": "equal-love",
   "date": "2026-12-18",

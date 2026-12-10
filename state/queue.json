@@ -110,5 +110,21 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/news/detail/8390"
+ },
+ {
+  "id": "not-equal-me-news-8414",
+  "src": "not-equal-me",
+  "source": "公式サイト",
+  "category": "メディア",
+  "date": "2026-12-10",
+  "title": "【出演情報】ニコニコ生放送「ノイミーの休日＋」※河口夏音、冨田菜々風",
+  "members": [
+   "河口夏音",
+   "冨田菜々風"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/news/detail/8414"
  }
 ]
