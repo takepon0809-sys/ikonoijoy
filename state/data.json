@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:35+09:00",
+ "updated_at": "2026-12-11T08:05+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2845,6 +2845,23 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8371",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6566-2026-12-11",
+   "detail_id": "6566",
+   "src": "not-equal-me",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+   "members": [
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6566",
+   "time": "23:30～24:00"
   },
   {
    "id": "not-equal-me-sch-6497-2026-12-12",

@@ -163726,6 +163726,22 @@
   "time": "23:30〜24:00"
  },
  {
+  "id": "not-equal-me-sch-6566-2026-12-11",
+  "src": "not-equal-me",
+  "date": "2026-12-11",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+  "members": [
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/6566",
+  "time": "23:30～24:00"
+ },
+ {
   "id": "equal-love-sch-12469-2026-12-12",
   "src": "equal-love",
   "date": "2026-12-12",
