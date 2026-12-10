@@ -163648,6 +163648,22 @@
   "time": "19:00～19:50"
  },
  {
+  "id": "not-equal-me-sch-7775-2026-12-10",
+  "src": "not-equal-me",
+  "date": "2026-12-10",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+  "members": [
+   "蟹沢萌子"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/7775",
+  "time": "21:00～21:30"
+ },
+ {
   "id": "equal-love-sch-10750-2026-12-11",
   "src": "equal-love",
   "date": "2026-12-11",
