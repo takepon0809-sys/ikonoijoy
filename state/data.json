@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:33+09:00",
+ "updated_at": "2026-12-10T16:03+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1130,6 +1130,19 @@
    "url": "https://not-equal-me.jp/news/detail/8372"
   },
   {
+   "id": "nearly-equal-joy-news-4224",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-10",
+   "title": "「≒JOY 6thシングル発売記念 ツーショット撮影会」イベント会場にて、≒JOY CD購入＆映像商品予約抽選会開催決定！",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4224"
+  },
+  {
    "id": "nearly-equal-joy-news-4216",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1261,19 +1274,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4196"
-  },
-  {
-   "id": "nearly-equal-joy-news-4190",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-07",
-   "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」  発売記念オンライン個別サイン会開催決定!!",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4190"
   }
  ],
  "youtube": [
