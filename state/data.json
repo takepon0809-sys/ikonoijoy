@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:33+09:00",
+ "updated_at": "2026-12-10T14:03+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -994,6 +994,19 @@
    "url": "https://equal-love.jp/news/detail/12508"
   },
   {
+   "id": "not-equal-me-news-8399",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "握手会",
+   "date": "2026-12-10",
+   "title": "2027年2月3日（水）発売　≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント開催決定！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8399"
+  },
+  {
    "id": "not-equal-me-news-8416",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1115,22 +1128,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8372"
-  },
-  {
-   "id": "not-equal-me-news-8280",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-01",
-   "title": "【≠ME Official Fan Club】谷崎早耶・蟹沢萌子バースデーコンテンツ更新！",
-   "members": [
-    "蟹沢萌子",
-    "谷崎早耶"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8280"
   },
   {
    "id": "nearly-equal-joy-news-4216",
