@@ -163758,6 +163758,24 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8420-2026-12-11",
+  "src": "not-equal-me",
+  "date": "2026-12-11",
+  "category": "メディア",
+  "kind": "magazine",
+  "title": "「音楽ナタリー」※尾木波菜、鈴木瞳美、永田詩央里",
+  "members": [
+   "尾木波菜",
+   "鈴木瞳美",
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8420",
+  "time": ""
+ },
+ {
   "id": "equal-love-sch-12469-2026-12-12",
   "src": "equal-love",
   "date": "2026-12-12",
@@ -164000,6 +164018,23 @@
   "time": "19:00〜"
  },
  {
+  "id": "nearly-equal-joy-sch-4187-2026-12-17",
+  "src": "nearly-equal-joy",
+  "date": "2026-12-17",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
+  "members": [
+   "大西葵",
+   "髙橋舞"
+  ],
+  "groups": [
+   "nearly-equal-joy"
+  ],
+  "url": "https://nearly-equal-joy.jp/schedule/detail/4187",
+  "time": "18:00〜18:30"
+ },
+ {
   "id": "nearly-equal-joy-sch-4208-2026-12-17",
   "src": "nearly-equal-joy",
   "date": "2026-12-17",
@@ -164236,6 +164271,23 @@
   "time": "19:00〜21:54"
  },
  {
+  "id": "nearly-equal-joy-sch-4188-2026-12-24",
+  "src": "nearly-equal-joy",
+  "date": "2026-12-24",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
+  "members": [
+   "大西葵",
+   "髙橋舞"
+  ],
+  "groups": [
+   "nearly-equal-joy"
+  ],
+  "url": "https://nearly-equal-joy.jp/schedule/detail/4188",
+  "time": "18:00〜18:30"
+ },
+ {
   "id": "not-equal-me-sch-8030-2026-12-24",
   "src": "not-equal-me",
   "date": "2026-12-24",
@@ -164410,6 +164462,24 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8387-2027-01-08",
+  "src": "not-equal-me",
+  "date": "2027-01-08",
+  "category": "メディア",
+  "kind": "magazine",
+  "title": "「月刊アニメディア2027年2月号」※尾木波菜、鈴木瞳美、永田詩央里",
+  "members": [
+   "尾木波菜",
+   "鈴木瞳美",
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8387",
+  "time": ""
+ },
+ {
   "id": "equal-love-sch-12390-2027-01-10",
   "src": "equal-love",
   "date": "2027-01-10",
@@ -164454,6 +164524,24 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8385-2027-01-13",
+  "src": "not-equal-me",
+  "date": "2027-01-13",
+  "category": "ライブ/イベント",
+  "kind": "live",
+  "title": "『アイカツスターズ！～星々のProgress～』舞台挨拶付き完成披露上映会※尾木波菜、鈴木瞳美、永田詩央里",
+  "members": [
+   "尾木波菜",
+   "鈴木瞳美",
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8385",
+  "time": ""
+ },
+ {
   "id": "nearly-equal-joy-sch-4191-2027-01-14",
   "src": "nearly-equal-joy",
   "date": "2027-01-14",
@@ -164493,6 +164581,24 @@
    "equal-love"
   ],
   "url": "https://equal-love.jp/schedule/detail/11618",
+  "time": ""
+ },
+ {
+  "id": "not-equal-me-sch-8384-2027-01-22",
+  "src": "not-equal-me",
+  "date": "2027-01-22",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "新作映画『アイカツスターズ！～星々のProgress～』※尾木波菜、鈴木瞳美、永田詩央里",
+  "members": [
+   "尾木波菜",
+   "鈴木瞳美",
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8384",
   "time": ""
  },
  {
