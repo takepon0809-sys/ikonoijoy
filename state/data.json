@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T12:36+09:00",
+ "updated_at": "2026-12-11T13:06+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1138,6 +1138,19 @@
    "url": "https://not-equal-me.jp/news/detail/8416"
   },
   {
+   "id": "nearly-equal-joy-news-4183",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-11",
+   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演 配信チケット発売のお知らせ",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4183"
+  },
+  {
    "id": "nearly-equal-joy-news-4186",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1269,19 +1282,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4202"
-  },
-  {
-   "id": "nearly-equal-joy-news-4203",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-07",
-   "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4203"
   }
  ],
  "youtube": [
