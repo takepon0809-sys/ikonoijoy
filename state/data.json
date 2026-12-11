@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:36+09:00",
+ "updated_at": "2026-12-11T17:06+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1140,6 +1140,22 @@
    "url": "https://not-equal-me.jp/news/detail/8416"
   },
   {
+   "id": "nearly-equal-joy-news-4211",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-11",
+   "title": "【出演情報】テレビ朝日(関東ローカル)「ゲームズ・ボンド」※逢田珠里依、小澤愛実",
+   "members": [
+    "逢田珠里依",
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4211"
+  },
+  {
    "id": "nearly-equal-joy-news-4183",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1269,21 +1285,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4199"
-  },
-  {
-   "id": "nearly-equal-joy-news-4202",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-08",
-   "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」マリアンネ役で小澤愛実の出演決定！",
-   "members": [
-    "小澤愛実"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4202"
   }
  ],
  "youtube": [
@@ -3771,6 +3772,24 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
    "time": "開場18:00 開演19:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4212-2026-12-27",
+   "detail_id": "4212",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-27",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ朝日(関東ローカル)「ゲームズ・ボンド」※逢田珠里依、小澤愛実",
+   "members": [
+    "逢田珠里依",
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4212",
+   "time": ""
   },
   {
    "id": "nearly-equal-joy-sch-4080-2026-12-30",
