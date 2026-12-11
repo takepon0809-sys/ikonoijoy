@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:36+09:00",
+ "updated_at": "2026-12-11T18:07+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-11",
  "news": [
   {
+   "id": "equal-love-news-12539",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-11",
+   "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12539"
+  },
+  {
    "id": "equal-love-news-12527",
    "src": "equal-love",
    "source": "公式サイト",
@@ -977,17 +990,17 @@
    "url": "https://equal-love.jp/news/detail/12515"
   },
   {
-   "id": "equal-love-news-12514",
-   "src": "equal-love",
+   "id": "not-equal-me-news-8417",
+   "src": "not-equal-me",
    "source": "公式サイト",
-   "category": "ライブ/イベント",
-   "date": "2026-12-03",
-   "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット受付開始のお知らせ",
+   "category": "メディア",
+   "date": "2026-12-11",
+   "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※≠ME",
    "members": [],
    "groups": [
-    "equal-love"
+    "not-equal-me"
    ],
-   "url": "https://equal-love.jp/news/detail/12514"
+   "url": "https://not-equal-me.jp/news/detail/8417"
   },
   {
    "id": "not-equal-me-news-8419",
@@ -1125,19 +1138,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8399"
-  },
-  {
-   "id": "not-equal-me-news-8416",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-10",
-   "title": "≠ME 13thシングル「君の青に成る」デジタル配信キャンペーン実施決定！",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8416"
   },
   {
    "id": "nearly-equal-joy-news-4211",
@@ -1942,23 +1942,6 @@
  ],
  "schedule": [
   {
-   "id": "equal-love-sch-12511-2026-12-01",
-   "detail_id": "12511",
-   "src": "equal-love",
-   "date": "2026-12-01",
-   "category": "メディア",
-   "kind": "magazine",
-   "title": "光文社「FLASH」※瀧脇笙古",
-   "members": [
-    "瀧脇笙古"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12511",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12495-2026-12-01",
    "detail_id": "12495",
    "src": "equal-love",
@@ -1973,6 +1956,23 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12495",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12511-2026-12-01",
+   "detail_id": "12511",
+   "src": "equal-love",
+   "date": "2026-12-01",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "光文社「FLASH」※瀧脇笙古",
+   "members": [
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12511",
    "time": ""
   },
   {
@@ -1991,23 +1991,6 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-10749-2026-12-04",
-   "detail_id": "10749",
-   "src": "equal-love",
-   "date": "2026-12-04",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "Artistspoken「イマフレランチ」※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/10749",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12472-2026-12-04",
    "detail_id": "12472",
    "src": "equal-love",
@@ -2023,6 +2006,23 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12472",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-10749-2026-12-04",
+   "detail_id": "10749",
+   "src": "equal-love",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10749",
    "time": ""
   },
   {
@@ -2126,21 +2126,21 @@
    "time": "19:00～19:50"
   },
   {
-   "id": "equal-love-sch-12547-2026-12-11",
-   "detail_id": "12547",
+   "id": "equal-love-sch-10750-2026-12-11",
+   "detail_id": "10750",
    "src": "equal-love",
    "date": "2026-12-11",
    "category": "メディア",
-   "kind": "magazine",
-   "title": "宝島社「sweet 1月号」※髙松瞳",
+   "kind": "stream",
+   "title": "Artistspoken「イマフレランチ」※大場花菜",
    "members": [
-    "髙松瞳"
+    "大場花菜"
    ],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/12547",
-   "time": ""
+   "url": "https://equal-love.jp/schedule/detail/10750",
+   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-12501-2026-12-11",
@@ -2160,68 +2160,21 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-10750-2026-12-11",
-   "detail_id": "10750",
+   "id": "equal-love-sch-12547-2026-12-11",
+   "detail_id": "12547",
    "src": "equal-love",
    "date": "2026-12-11",
    "category": "メディア",
-   "kind": "stream",
-   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "kind": "magazine",
+   "title": "宝島社「sweet 1月号」※髙松瞳",
    "members": [
-    "大場花菜"
+    "髙松瞳"
    ],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/10750",
-   "time": "12:00〜"
-  },
-  {
-   "id": "equal-love-sch-12505-2026-12-12",
-   "detail_id": "12505",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "テレビ東京「出没！アド街ック天国」※瀧脇笙古",
-   "members": [
-    "瀧脇笙古"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12505",
-   "time": "21:00〜21:54"
-  },
-  {
-   "id": "equal-love-sch-12523-2026-12-12",
-   "detail_id": "12523",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "NHK総合「Venue101」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12523",
-   "time": "23:00～23:30"
-  },
-  {
-   "id": "equal-love-sch-12469-2026-12-12",
-   "detail_id": "12469",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12469",
-   "time": "12:00〜"
+   "url": "https://equal-love.jp/schedule/detail/12547",
+   "time": ""
   },
   {
    "id": "equal-love-sch-12521-2026-12-12",
@@ -2241,19 +2194,51 @@
    "time": "19:56～20:54"
   },
   {
-   "id": "equal-love-sch-10455-2026-12-14",
-   "detail_id": "10455",
+   "id": "equal-love-sch-12505-2026-12-12",
+   "detail_id": "12505",
    "src": "equal-love",
-   "date": "2026-12-14",
+   "date": "2026-12-12",
    "category": "メディア",
-   "kind": "radio",
-   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "kind": "tv",
+   "title": "テレビ東京「出没！アド街ック天国」※瀧脇笙古",
+   "members": [
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12505",
+   "time": "21:00〜21:54"
+  },
+  {
+   "id": "equal-love-sch-12469-2026-12-12",
+   "detail_id": "12469",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
    "members": [],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/10455",
-   "time": "19:40〜20:00"
+   "url": "https://equal-love.jp/schedule/detail/12469",
+   "time": "12:00〜"
+  },
+  {
+   "id": "equal-love-sch-12523-2026-12-12",
+   "detail_id": "12523",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "NHK総合「Venue101」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12523",
+   "time": "23:00～23:30"
   },
   {
    "id": "equal-love-sch-12507-2026-12-14",
@@ -2269,6 +2254,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12507",
    "time": "18:30～21:30"
+  },
+  {
+   "id": "equal-love-sch-10455-2026-12-14",
+   "detail_id": "10455",
+   "src": "equal-love",
+   "date": "2026-12-14",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10455",
+   "time": "19:40〜20:00"
   },
   {
    "id": "equal-love-sch-10751-2026-12-18",
@@ -2400,6 +2400,21 @@
    "time": "12:00〜"
   },
   {
+   "id": "equal-love-sch-10457-2026-12-28",
+   "detail_id": "10457",
+   "src": "equal-love",
+   "date": "2026-12-28",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10457",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12529-2026-12-28",
    "detail_id": "12529",
    "src": "equal-love",
@@ -2415,18 +2430,18 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-10457-2026-12-28",
-   "detail_id": "10457",
+   "id": "equal-love-sch-12540-2026-12-30",
+   "detail_id": "12540",
    "src": "equal-love",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "category": "メディア",
-   "kind": "radio",
-   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "kind": "tv",
+   "title": "TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
    "members": [],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/10457",
+   "url": "https://equal-love.jp/schedule/detail/12540",
    "time": ""
   },
   {
@@ -3095,6 +3110,21 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/6373",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8418-2026-12-30",
+   "detail_id": "8418",
+   "src": "not-equal-me",
+   "date": "2026-12-30",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「第68回 輝く！日本レコード大賞」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8418",
    "time": ""
   },
   {
