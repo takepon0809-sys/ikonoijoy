@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T13:36+09:00",
+ "updated_at": "2026-12-11T14:06+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,21 @@
  "profiles_date": "2026-12-11",
  "news": [
   {
+   "id": "equal-love-news-12546",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-11",
+   "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
+   "members": [
+    "髙松瞳"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12546"
+  },
+  {
    "id": "equal-love-news-12528",
    "src": "equal-love",
    "source": "公式サイト",
@@ -971,21 +986,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12509"
-  },
-  {
-   "id": "equal-love-news-12510",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-01",
-   "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
-   "members": [
-    "瀧脇笙古"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12510"
   },
   {
    "id": "not-equal-me-news-8419",
@@ -2040,6 +2040,23 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-12310-2026-12-06",
+   "detail_id": "12310",
+   "src": "equal-love",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12310",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-11192-2026-12-06",
    "detail_id": "11192",
    "src": "equal-love",
@@ -2056,23 +2073,6 @@
     "not-equal-me"
    ],
    "url": "https://equal-love.jp/schedule/detail/11192",
-   "time": ""
-  },
-  {
-   "id": "equal-love-sch-12310-2026-12-06",
-   "detail_id": "12310",
-   "src": "equal-love",
-   "date": "2026-12-06",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12310",
    "time": ""
   },
   {
@@ -2123,21 +2123,21 @@
    "time": "19:00～19:50"
   },
   {
-   "id": "equal-love-sch-10750-2026-12-11",
-   "detail_id": "10750",
+   "id": "equal-love-sch-12547-2026-12-11",
+   "detail_id": "12547",
    "src": "equal-love",
    "date": "2026-12-11",
    "category": "メディア",
-   "kind": "stream",
-   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "kind": "magazine",
+   "title": "宝島社「sweet 1月号」※髙松瞳",
    "members": [
-    "大場花菜"
+    "髙松瞳"
    ],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/10750",
-   "time": "12:00〜"
+   "url": "https://equal-love.jp/schedule/detail/12547",
+   "time": ""
   },
   {
    "id": "equal-love-sch-12501-2026-12-11",
@@ -2157,6 +2157,23 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-10750-2026-12-11",
+   "detail_id": "10750",
+   "src": "equal-love",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10750",
+   "time": "12:00〜"
+  },
+  {
    "id": "equal-love-sch-12505-2026-12-12",
    "detail_id": "12505",
    "src": "equal-love",
@@ -2172,23 +2189,6 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12505",
    "time": "21:00〜21:54"
-  },
-  {
-   "id": "equal-love-sch-12521-2026-12-12",
-   "detail_id": "12521",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
-   "members": [
-    "齋藤樹愛羅"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12521",
-   "time": "19:56～20:54"
   },
   {
    "id": "equal-love-sch-12523-2026-12-12",
@@ -2219,6 +2219,23 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12469",
    "time": "12:00〜"
+  },
+  {
+   "id": "equal-love-sch-12521-2026-12-12",
+   "detail_id": "12521",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
+   "members": [
+    "齋藤樹愛羅"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12521",
+   "time": "19:56～20:54"
   },
   {
    "id": "equal-love-sch-10455-2026-12-14",
@@ -2315,21 +2332,6 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-12282-2026-12-23",
-   "detail_id": "12282",
-   "src": "equal-love",
-   "date": "2026-12-23",
-   "category": "リリース",
-   "kind": "release",
-   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12282",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12531-2026-12-23",
    "detail_id": "12531",
    "src": "equal-love",
@@ -2346,6 +2348,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12531",
    "time": "19:00〜21:54"
+  },
+  {
+   "id": "equal-love-sch-12282-2026-12-23",
+   "detail_id": "12282",
+   "src": "equal-love",
+   "date": "2026-12-23",
+   "category": "リリース",
+   "kind": "release",
+   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12282",
+   "time": ""
   },
   {
    "id": "equal-love-sch-12503-2026-12-25",
