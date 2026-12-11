@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T15:36+09:00",
+ "updated_at": "2026-12-11T16:06+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,21 @@
  "profiles_date": "2026-12-11",
  "news": [
   {
+   "id": "equal-love-news-12527",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-11",
+   "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
+   "members": [
+    "音嶋莉沙"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12527"
+  },
+  {
    "id": "equal-love-news-12546",
    "src": "equal-love",
    "source": "公式サイト",
@@ -973,19 +988,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12514"
-  },
-  {
-   "id": "equal-love-news-12509",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "グッズ",
-   "date": "2026-12-02",
-   "title": "生写真セット(21stcw「夏名残サマーチューン」)発売！",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12509"
   },
   {
    "id": "not-equal-me-news-8419",
