@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:37+09:00",
+ "updated_at": "2026-12-11T19:07+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1140,6 +1140,32 @@
    "url": "https://not-equal-me.jp/news/detail/8399"
   },
   {
+   "id": "nearly-equal-joy-news-4222",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-11",
+   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演プレミアムチケットグッズのお知らせ",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4222"
+  },
+  {
+   "id": "nearly-equal-joy-news-4227",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-11",
+   "title": "≪物販情報≫≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4227"
+  },
+  {
    "id": "nearly-equal-joy-news-4211",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1256,35 +1282,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4209"
-  },
-  {
-   "id": "nearly-equal-joy-news-4207",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-08",
-   "title": "【出演情報】FM AICHI「中電シーティーアイWelcome Generation」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4207"
-  },
-  {
-   "id": "nearly-equal-joy-news-4199",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-08",
-   "title": "『IKONOIJOY Puzzle No.1決定戦 本戦』FC限定チケット受付開始のお知らせ",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4199"
   }
  ],
  "youtube": [
