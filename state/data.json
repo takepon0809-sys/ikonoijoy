@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:36+09:00",
+ "updated_at": "2026-12-11T10:06+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2844,6 +2844,23 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8371",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7582-2026-12-11",
+   "detail_id": "7582",
+   "src": "not-equal-me",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7582",
    "time": ""
   },
   {

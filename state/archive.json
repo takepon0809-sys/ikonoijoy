@@ -163742,6 +163742,22 @@
   "time": "23:30～24:00"
  },
  {
+  "id": "not-equal-me-sch-7582-2026-12-11",
+  "src": "not-equal-me",
+  "date": "2026-12-11",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+  "members": [
+   "櫻井もも"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/7582",
+  "time": ""
+ },
+ {
   "id": "equal-love-sch-12469-2026-12-12",
   "src": "equal-love",
   "date": "2026-12-12",
