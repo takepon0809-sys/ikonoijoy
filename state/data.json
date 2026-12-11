@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T05:38+09:00",
+ "updated_at": "2026-12-12T06:08+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2738,23 +2738,6 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-6370-2026-12-06",
-   "detail_id": "6370",
-   "src": "not-equal-me",
-   "date": "2026-12-06",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
-   "members": [
-    "谷崎早耶"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/6370",
-   "time": ""
-  },
-  {
    "id": "not-equal-me-sch-7542-2026-12-06",
    "detail_id": "7542",
    "src": "not-equal-me",
@@ -2791,6 +2774,23 @@
    "time": ""
   },
   {
+   "id": "not-equal-me-sch-6370-2026-12-06",
+   "detail_id": "6370",
+   "src": "not-equal-me",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6370",
+   "time": ""
+  },
+  {
    "id": "not-equal-me-sch-7745-2026-12-07",
    "detail_id": "7745",
    "src": "not-equal-me",
@@ -2804,6 +2804,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7745",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6288-2026-12-09",
+   "detail_id": "6288",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6288",
+   "time": "毎週水曜日25:00〜26:00"
   },
   {
    "id": "not-equal-me-sch-7391-2026-12-09",
@@ -2821,21 +2836,6 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7391",
    "time": ""
-  },
-  {
-   "id": "not-equal-me-sch-6288-2026-12-09",
-   "detail_id": "6288",
-   "src": "not-equal-me",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/6288",
-   "time": "毎週水曜日25:00〜26:00"
   },
   {
    "id": "not-equal-me-sch-8113-2026-12-09",
@@ -2957,6 +2957,23 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8420",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7873-2026-12-12",
+   "detail_id": "7873",
+   "src": "not-equal-me",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+   "members": [
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7873",
+   "time": "24:00〜25:30"
   },
   {
    "id": "not-equal-me-sch-6497-2026-12-12",
