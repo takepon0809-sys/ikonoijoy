@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:40+09:00",
+ "updated_at": "2026-12-12T20:10+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-12",
  "news": [
   {
+   "id": "equal-love-news-12541",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-12",
+   "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12541"
+  },
+  {
    "id": "equal-love-news-12532",
    "src": "equal-love",
    "source": "公式サイト",
@@ -977,17 +990,17 @@
    "url": "https://equal-love.jp/news/detail/12517"
   },
   {
-   "id": "equal-love-news-12522",
-   "src": "equal-love",
+   "id": "not-equal-me-news-8421",
+   "src": "not-equal-me",
    "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-05",
-   "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
+   "category": "お知らせ",
+   "date": "2026-12-12",
+   "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
    "members": [],
    "groups": [
-    "equal-love"
+    "not-equal-me"
    ],
-   "url": "https://equal-love.jp/news/detail/12522"
+   "url": "https://not-equal-me.jp/news/detail/8421"
   },
   {
    "id": "not-equal-me-news-8422",
@@ -1129,20 +1142,17 @@
    "url": "https://not-equal-me.jp/news/detail/8370"
   },
   {
-   "id": "not-equal-me-news-8414",
-   "src": "not-equal-me",
+   "id": "nearly-equal-joy-news-4228",
+   "src": "nearly-equal-joy",
    "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-10",
-   "title": "【出演情報】ニコニコ生放送「ノイミーの休日＋」※河口夏音、冨田菜々風",
-   "members": [
-    "河口夏音",
-    "冨田菜々風"
-   ],
+   "category": "",
+   "date": "2026-12-12",
+   "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
+   "members": [],
    "groups": [
-    "not-equal-me"
+    "nearly-equal-joy"
    ],
-   "url": "https://not-equal-me.jp/news/detail/8414"
+   "url": "https://nearly-equal-joy.jp/news/detail/4228"
   },
   {
    "id": "nearly-equal-joy-news-4222",
@@ -1271,22 +1281,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4216"
-  },
-  {
-   "id": "nearly-equal-joy-news-4209",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-08",
-   "title": "【出演情報】FM AICHI「沢井里奈のさわやか#さわーたいむ」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4209"
   }
  ],
  "youtube": [
