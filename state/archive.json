@@ -164607,6 +164607,22 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8389-2027-01-03",
+  "src": "not-equal-me",
+  "date": "2027-01-03",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
+  "members": [
+   "櫻井もも"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8389",
+  "time": ""
+ },
+ {
   "id": "not-equal-me-sch-8387-2027-01-08",
   "src": "not-equal-me",
   "date": "2027-01-08",

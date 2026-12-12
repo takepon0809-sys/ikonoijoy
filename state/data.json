@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:40+09:00",
+ "updated_at": "2026-12-12T21:10+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -990,6 +990,21 @@
    "url": "https://equal-love.jp/news/detail/12517"
   },
   {
+   "id": "not-equal-me-news-8388",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-12",
+   "title": "【出演情報】日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8388"
+  },
+  {
    "id": "not-equal-me-news-8421",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1125,21 +1140,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8396"
-  },
-  {
-   "id": "not-equal-me-news-8370",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-10",
-   "title": "【出演情報】YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#3 ※鈴木瞳美",
-   "members": [
-    "鈴木瞳美"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8370"
   },
   {
    "id": "nearly-equal-joy-news-4228",
@@ -1715,6 +1715,36 @@
    "url": "https://www.youtube.com/shorts/Snez1g-c5c8"
   },
   {
+   "id": "nearly-equal-joy-yt-zm7DG_CdQjc",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-12",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Poster Image ver.  / 逢田珠里依（AIDA JURII） #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "逢田珠里依"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/zm7DG_CdQjc"
+  },
+  {
+   "id": "nearly-equal-joy-yt-8Eeo3ipXUe4",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-12",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 小澤愛実（OZAWA AIMI）#ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "小澤愛実"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/8Eeo3ipXUe4"
+  },
+  {
    "id": "nearly-equal-joy-yt-2dgszoA7C9Y",
    "src": "nearly-equal-joy",
    "source": "YouTube",
@@ -1902,36 +1932,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://www.youtube.com/watch?v=AdJQFi1D80c"
-  },
-  {
-   "id": "nearly-equal-joy-yt-2xykkuFtgao",
-   "src": "nearly-equal-joy",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-12-03",
-   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 江角怜音（ESUMI RENON） #ニアジョイ #ロックスター様 #shorts",
-   "members": [
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://www.youtube.com/shorts/2xykkuFtgao"
-  },
-  {
-   "id": "nearly-equal-joy-yt-jrJOw3cRAQ4",
-   "src": "nearly-equal-joy",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-12-02",
-   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Break ver.  / 大信田美月（OSHIDA MITSUKI）#ニアジョイ #ロックスター様 #shorts",
-   "members": [
-    "大信田美月"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://www.youtube.com/shorts/jrJOw3cRAQ4"
   }
  ],
  "schedule": [
@@ -3191,6 +3191,23 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8423",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8389-2027-01-03",
+   "detail_id": "8389",
+   "src": "not-equal-me",
+   "date": "2027-01-03",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8389",
    "time": ""
   },
   {
