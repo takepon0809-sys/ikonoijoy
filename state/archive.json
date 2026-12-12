@@ -164229,6 +164229,22 @@
   "time": "24:00～24:30"
  },
  {
+  "id": "not-equal-me-sch-8413-2026-12-19",
+  "src": "not-equal-me",
+  "date": "2026-12-19",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "TBS系「王様のブランチ」※尾木波菜",
+  "members": [
+   "尾木波菜"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8413",
+  "time": "09:30〜14:00"
+ },
+ {
   "id": "nearly-equal-joy-sch-3979-2026-12-20",
   "src": "nearly-equal-joy",
   "date": "2026-12-20",

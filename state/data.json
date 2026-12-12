@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T13:39+09:00",
+ "updated_at": "2026-12-12T14:09+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -992,6 +992,21 @@
    "url": "https://equal-love.jp/news/detail/12520"
   },
   {
+   "id": "not-equal-me-news-8412",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-12",
+   "title": "【出演情報】TBS系「王様のブランチ」※尾木波菜",
+   "members": [
+    "尾木波菜"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8412"
+  },
+  {
    "id": "not-equal-me-news-8417",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1127,19 +1142,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8390"
-  },
-  {
-   "id": "not-equal-me-news-8399",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "握手会",
-   "date": "2026-12-10",
-   "title": "2027年2月3日（水）発売　≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント開催決定！",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8399"
   },
   {
    "id": "nearly-equal-joy-news-4222",
@@ -3078,6 +3080,23 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/6498",
    "time": "24:00～24:30"
+  },
+  {
+   "id": "not-equal-me-sch-8413-2026-12-19",
+   "detail_id": "8413",
+   "src": "not-equal-me",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「王様のブランチ」※尾木波菜",
+   "members": [
+    "尾木波菜"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8413",
+   "time": "09:30〜14:00"
   },
   {
    "id": "not-equal-me-sch-6372-2026-12-20",
