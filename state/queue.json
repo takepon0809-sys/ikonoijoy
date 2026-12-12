@@ -507,5 +507,37 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/news/detail/8412"
+ },
+ {
+  "id": "equal-love-news-12532",
+  "src": "equal-love",
+  "source": "公式サイト",
+  "category": "グッズ",
+  "date": "2026-12-12",
+  "title": "生写真セット(ぬいぐるみマスコット②)発売！",
+  "members": [],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/news/detail/12532"
+ },
+ {
+  "id": "not-equal-me-news-8422",
+  "src": "not-equal-me",
+  "source": "公式サイト",
+  "category": "メディア",
+  "date": "2026-12-12",
+  "title": "【出演情報】フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
+  "members": [
+   "蟹沢萌子",
+   "櫻井もも",
+   "鈴木瞳美",
+   "冨田菜々風",
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/news/detail/8422"
  }
 ]

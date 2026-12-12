@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T18:40+09:00",
+ "updated_at": "2026-12-12T19:10+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-12",
  "news": [
   {
+   "id": "equal-love-news-12532",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "グッズ",
+   "date": "2026-12-12",
+   "title": "生写真セット(ぬいぐるみマスコット②)発売！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12532"
+  },
+  {
    "id": "equal-love-news-12535",
    "src": "equal-love",
    "source": "公式サイト",
@@ -977,19 +990,23 @@
    "url": "https://equal-love.jp/news/detail/12522"
   },
   {
-   "id": "equal-love-news-12520",
-   "src": "equal-love",
+   "id": "not-equal-me-news-8422",
+   "src": "not-equal-me",
    "source": "公式サイト",
    "category": "メディア",
-   "date": "2026-12-05",
-   "title": "【出演情報】日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
+   "date": "2026-12-12",
+   "title": "【出演情報】フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
    "members": [
-    "齋藤樹愛羅"
+    "蟹沢萌子",
+    "櫻井もも",
+    "鈴木瞳美",
+    "冨田菜々風",
+    "永田詩央里"
    ],
    "groups": [
-    "equal-love"
+    "not-equal-me"
    ],
-   "url": "https://equal-love.jp/news/detail/12520"
+   "url": "https://not-equal-me.jp/news/detail/8422"
   },
   {
    "id": "not-equal-me-news-8412",
@@ -1126,22 +1143,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8414"
-  },
-  {
-   "id": "not-equal-me-news-8390",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-10",
-   "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテムの販売が決定！",
-   "members": [
-    "尾木波菜",
-    "鈴木瞳美"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8390"
   },
   {
    "id": "nearly-equal-joy-news-4222",
@@ -3177,6 +3178,27 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8418",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8423-2027-01-01",
+   "detail_id": "8423",
+   "src": "not-equal-me",
+   "date": "2027-01-01",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
+   "members": [
+    "蟹沢萌子",
+    "櫻井もも",
+    "鈴木瞳美",
+    "冨田菜々風",
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8423",
    "time": ""
   },
   {

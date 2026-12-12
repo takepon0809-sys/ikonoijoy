@@ -164587,6 +164587,26 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8423-2027-01-01",
+  "src": "not-equal-me",
+  "date": "2027-01-01",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
+  "members": [
+   "蟹沢萌子",
+   "櫻井もも",
+   "鈴木瞳美",
+   "冨田菜々風",
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8423",
+  "time": ""
+ },
+ {
   "id": "not-equal-me-sch-8387-2027-01-08",
   "src": "not-equal-me",
   "date": "2027-01-08",
