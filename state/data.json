@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:10+09:00",
+ "updated_at": "2026-12-12T19:40+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1291,6 +1291,19 @@
  ],
  "youtube": [
   {
+   "id": "equal-love-yt--Ek030kiS4w",
+   "src": "equal-love",
+   "source": "YouTube",
+   "category": "動画",
+   "date": "2026-12-12",
+   "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://www.youtube.com/watch?v=-Ek030kiS4w"
+  },
+  {
    "id": "equal-love-yt-jr_IEdOX6lc",
    "src": "equal-love",
    "source": "YouTube",
@@ -1491,21 +1504,6 @@
     "equal-love"
    ],
    "url": "https://www.youtube.com/watch?v=T4cqqbKfGcA"
-  },
-  {
-   "id": "equal-love-yt-iol33RJffaA",
-   "src": "equal-love",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-09-01",
-   "title": "8/26発売 21stシングル表題曲「恋、はじめました。」MV白ドレスver.🧸゛先行配信&MV公開中💘ぜひチェックお願いします🎧⟡.·‪#恋はじめました‬#イコールラブ ‪#イコラブ‬#大谷映美里🩷",
-   "members": [
-    "大谷映美里"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://www.youtube.com/shorts/iol33RJffaA"
   },
   {
    "id": "not-equal-me-yt-vMED98agVRw",
