@@ -163914,6 +163914,24 @@
   "time": "24:00〜25:30"
  },
  {
+  "id": "equal-love-sch-11193-2026-12-13",
+  "src": "equal-love",
+  "date": "2026-12-13",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
+  "members": [
+   "齋藤樹愛羅",
+   "櫻井もも"
+  ],
+  "groups": [
+   "equal-love",
+   "not-equal-me"
+  ],
+  "url": "https://equal-love.jp/schedule/detail/11193",
+  "time": "21:00～21:30"
+ },
+ {
   "id": "nearly-equal-joy-sch-3978-2026-12-13",
   "src": "nearly-equal-joy",
   "date": "2026-12-13",
@@ -163942,6 +163960,24 @@
   ],
   "url": "https://not-equal-me.jp/schedule/detail/6371",
   "time": "23:30～24:00"
+ },
+ {
+  "id": "not-equal-me-sch-7153-2026-12-13",
+  "src": "not-equal-me",
+  "date": "2026-12-13",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+  "members": [
+   "齋藤樹愛羅",
+   "櫻井もも"
+  ],
+  "groups": [
+   "equal-love",
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/7153",
+  "time": "21:00～21:30"
  },
  {
   "id": "equal-love-sch-10455-2026-12-14",
