@@ -163932,6 +163932,22 @@
   "time": "21:00～21:30"
  },
  {
+  "id": "equal-love-sch-12311-2026-12-13",
+  "src": "equal-love",
+  "date": "2026-12-13",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+  "members": [
+   "大場花菜"
+  ],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/schedule/detail/12311",
+  "time": "25:00～25:30"
+ },
+ {
   "id": "nearly-equal-joy-sch-3978-2026-12-13",
   "src": "nearly-equal-joy",
   "date": "2026-12-13",
@@ -163944,6 +163960,22 @@
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/3978",
   "time": ""
+ },
+ {
+  "id": "nearly-equal-joy-sch-4020-2026-12-13",
+  "src": "nearly-equal-joy",
+  "date": "2026-12-13",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
+  "members": [
+   "江角怜音"
+  ],
+  "groups": [
+   "nearly-equal-joy"
+  ],
+  "url": "https://nearly-equal-joy.jp/schedule/detail/4020",
+  "time": "24:00～25:30"
  },
  {
   "id": "not-equal-me-sch-6371-2026-12-13",
