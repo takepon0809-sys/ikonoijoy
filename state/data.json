@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T07:44+09:00",
+ "updated_at": "2026-12-14T08:14+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,21 @@
  "profiles_date": "2026-12-14",
  "news": [
   {
+   "id": "equal-love-news-12548",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-14",
+   "title": "【出演情報】Netflixシリーズ「フジヤマBOY」小雪役として大谷映美里の出演が決定！",
+   "members": [
+    "大谷映美里"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12548"
+  },
+  {
    "id": "equal-love-news-12541",
    "src": "equal-love",
    "source": "公式サイト",
@@ -975,19 +990,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12524"
-  },
-  {
-   "id": "equal-love-news-12517",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "ライブ/イベント",
-   "date": "2026-12-07",
-   "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」特殊席＆注釈付き一般席＆ステージ見切れ席＆ステージバック席販売決定・FC販売受付開始のお知らせ",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12517"
   },
   {
    "id": "not-equal-me-news-8388",
@@ -2553,6 +2555,23 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/11618",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12549-2027-01-21",
+   "detail_id": "12549",
+   "src": "equal-love",
+   "date": "2027-01-21",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "Netflixシリーズ「フジヤマBOY」※大谷映美里",
+   "members": [
+    "大谷映美里"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12549",
    "time": ""
   },
   {
