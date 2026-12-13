@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T19:42+09:00",
+ "updated_at": "2026-12-13T20:12+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1142,6 +1142,19 @@
    "url": "https://not-equal-me.jp/news/detail/8396"
   },
   {
+   "id": "nearly-equal-joy-news-4226",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-13",
+   "title": "生写真セット(「サマーツインテール」ジャケット衣装)発売！",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4226"
+  },
+  {
    "id": "nearly-equal-joy-news-4228",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1266,21 +1279,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4224"
-  },
-  {
-   "id": "nearly-equal-joy-news-4216",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-09",
-   "title": "【出演情報】テレビ埼玉「マチコミ」※藤沢莉子",
-   "members": [
-    "藤沢莉子"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4216"
   }
  ],
  "youtube": [
