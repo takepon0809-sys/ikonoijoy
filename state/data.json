@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:05+09:00",
+ "updated_at": "2026-12-14T21:35+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,32 @@
  "profiles_date": "2026-12-14",
  "news": [
   {
+   "id": "equal-love-news-12554",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-14",
+   "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12554"
+  },
+  {
+   "id": "equal-love-news-12552",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "ライブ/イベント",
+   "date": "2026-12-14",
+   "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に＝LOVEの出演が決定！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12552"
+  },
+  {
    "id": "equal-love-news-12548",
    "src": "equal-love",
    "source": "公式サイト",
@@ -961,35 +987,43 @@
    "url": "https://equal-love.jp/news/detail/12528"
   },
   {
-   "id": "equal-love-news-12530",
-   "src": "equal-love",
+   "id": "not-equal-me-news-8427",
+   "src": "not-equal-me",
    "source": "公式サイト",
    "category": "メディア",
-   "date": "2026-12-09",
-   "title": "【出演情報】テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
-   "members": [
-    "音嶋莉沙",
-    "瀧脇笙古"
-   ],
+   "date": "2026-12-14",
+   "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※≠ME",
+   "members": [],
    "groups": [
-    "equal-love"
+    "not-equal-me"
    ],
-   "url": "https://equal-love.jp/news/detail/12530"
+   "url": "https://not-equal-me.jp/news/detail/8427"
   },
   {
-   "id": "equal-love-news-12524",
-   "src": "equal-love",
+   "id": "not-equal-me-news-8426",
+   "src": "not-equal-me",
    "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-08",
-   "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」ラウラ役で野口衣織の出演決定！",
-   "members": [
-    "野口衣織"
-   ],
+   "category": "ライブ/イベント",
+   "date": "2026-12-14",
+   "title": "「CDTVライブ！ライブ！春の大感謝祭2027」※≠ME",
+   "members": [],
    "groups": [
-    "equal-love"
+    "not-equal-me"
    ],
-   "url": "https://equal-love.jp/news/detail/12524"
+   "url": "https://not-equal-me.jp/news/detail/8426"
+  },
+  {
+   "id": "not-equal-me-news-8425",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "ライブ/イベント",
+   "date": "2026-12-14",
+   "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に≠MEの出演が決定！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8425"
   },
   {
    "id": "not-equal-me-news-8388",
@@ -1101,47 +1135,17 @@
    "url": "https://not-equal-me.jp/news/detail/8386"
   },
   {
-   "id": "not-equal-me-news-8383",
-   "src": "not-equal-me",
+   "id": "nearly-equal-joy-news-4235",
+   "src": "nearly-equal-joy",
    "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-11",
-   "title": "【出演情報】新作映画『アイカツスターズ！～星々のProgress～』に尾木波菜、鈴木瞳美、永田詩央里が声優として出演決定！また、舞台挨拶付き完成披露上映会の開催が決定！",
-   "members": [
-    "尾木波菜",
-    "鈴木瞳美",
-    "永田詩央里"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8383"
-  },
-  {
-   "id": "not-equal-me-news-8397",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "グッズ",
-   "date": "2026-12-10",
-   "title": "「≠ME GRAND CONCERT」プレミアムチケットグッズのお知らせ",
+   "category": "",
+   "date": "2026-12-14",
+   "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に≒JOYの出演が決定！",
    "members": [],
    "groups": [
-    "not-equal-me"
+    "nearly-equal-joy"
    ],
-   "url": "https://not-equal-me.jp/news/detail/8397"
-  },
-  {
-   "id": "not-equal-me-news-8396",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "グッズ",
-   "date": "2026-12-10",
-   "title": "≪物販情報≫≠ME GRAND CONCERT",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8396"
+   "url": "https://nearly-equal-joy.jp/news/detail/4235"
   },
   {
    "id": "nearly-equal-joy-news-4223",
@@ -1265,22 +1269,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4186"
-  },
-  {
-   "id": "nearly-equal-joy-news-4213",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-10",
-   "title": "【出演情報】CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4213"
   }
  ],
  "youtube": [
@@ -1940,23 +1928,6 @@
  ],
  "schedule": [
   {
-   "id": "equal-love-sch-12511-2026-12-01",
-   "detail_id": "12511",
-   "src": "equal-love",
-   "date": "2026-12-01",
-   "category": "メディア",
-   "kind": "magazine",
-   "title": "光文社「FLASH」※瀧脇笙古",
-   "members": [
-    "瀧脇笙古"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12511",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12495-2026-12-01",
    "detail_id": "12495",
    "src": "equal-love",
@@ -1974,6 +1945,23 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-12511-2026-12-01",
+   "detail_id": "12511",
+   "src": "equal-love",
+   "date": "2026-12-01",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "光文社「FLASH」※瀧脇笙古",
+   "members": [
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12511",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12386-2026-12-02",
    "detail_id": "12386",
    "src": "equal-love",
@@ -1986,23 +1974,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12386",
-   "time": ""
-  },
-  {
-   "id": "equal-love-sch-10749-2026-12-04",
-   "detail_id": "10749",
-   "src": "equal-love",
-   "date": "2026-12-04",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "Artistspoken「イマフレランチ」※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/10749",
    "time": ""
   },
   {
@@ -2024,6 +1995,23 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-10749-2026-12-04",
+   "detail_id": "10749",
+   "src": "equal-love",
+   "date": "2026-12-04",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10749",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12496-2026-12-05",
    "detail_id": "12496",
    "src": "equal-love",
@@ -2038,6 +2026,23 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12496",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12310-2026-12-06",
+   "detail_id": "12310",
+   "src": "equal-love",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12310",
    "time": ""
   },
   {
@@ -2057,23 +2062,6 @@
     "not-equal-me"
    ],
    "url": "https://equal-love.jp/schedule/detail/11192",
-   "time": ""
-  },
-  {
-   "id": "equal-love-sch-12310-2026-12-06",
-   "detail_id": "12310",
-   "src": "equal-love",
-   "date": "2026-12-06",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12310",
    "time": ""
   },
   {
@@ -2141,6 +2129,23 @@
    "time": "12:00〜"
   },
   {
+   "id": "equal-love-sch-12501-2026-12-11",
+   "detail_id": "12501",
+   "src": "equal-love",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
+   "members": [
+    "野口衣織"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12501",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12547-2026-12-11",
    "detail_id": "12547",
    "src": "equal-love",
@@ -2158,21 +2163,38 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-12501-2026-12-11",
-   "detail_id": "12501",
+   "id": "equal-love-sch-12521-2026-12-12",
+   "detail_id": "12521",
    "src": "equal-love",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "category": "メディア",
-   "kind": "stream",
-   "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
+   "kind": "tv",
+   "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
    "members": [
-    "野口衣織"
+    "齋藤樹愛羅"
    ],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/12501",
-   "time": ""
+   "url": "https://equal-love.jp/schedule/detail/12521",
+   "time": "19:56～20:54"
+  },
+  {
+   "id": "equal-love-sch-12505-2026-12-12",
+   "detail_id": "12505",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ東京「出没！アド街ック天国」※瀧脇笙古",
+   "members": [
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12505",
+   "time": "21:00〜21:54"
   },
   {
    "id": "equal-love-sch-12469-2026-12-12",
@@ -2205,57 +2227,6 @@
    "time": "23:00～23:30"
   },
   {
-   "id": "equal-love-sch-12505-2026-12-12",
-   "detail_id": "12505",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "テレビ東京「出没！アド街ック天国」※瀧脇笙古",
-   "members": [
-    "瀧脇笙古"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12505",
-   "time": "21:00〜21:54"
-  },
-  {
-   "id": "equal-love-sch-12521-2026-12-12",
-   "detail_id": "12521",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
-   "members": [
-    "齋藤樹愛羅"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12521",
-   "time": "19:56～20:54"
-  },
-  {
-   "id": "equal-love-sch-12311-2026-12-13",
-   "detail_id": "12311",
-   "src": "equal-love",
-   "date": "2026-12-13",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12311",
-   "time": "25:00～25:30"
-  },
-  {
    "id": "equal-love-sch-11193-2026-12-13",
    "detail_id": "11193",
    "src": "equal-love",
@@ -2273,6 +2244,23 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/11193",
    "time": "21:00～21:30"
+  },
+  {
+   "id": "equal-love-sch-12311-2026-12-13",
+   "detail_id": "12311",
+   "src": "equal-love",
+   "date": "2026-12-13",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12311",
+   "time": "25:00～25:30"
   },
   {
    "id": "equal-love-sch-12507-2026-12-14",
@@ -2322,23 +2310,6 @@
    "time": "12:00〜"
   },
   {
-   "id": "equal-love-sch-12536-2026-12-19",
-   "detail_id": "12536",
-   "src": "equal-love",
-   "date": "2026-12-19",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "フジテレビ「PITARI」※野口衣織",
-   "members": [
-    "野口衣織"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12536",
-   "time": "13:30〜15:00"
-  },
-  {
    "id": "equal-love-sch-12398-2026-12-19",
    "detail_id": "12398",
    "src": "equal-love",
@@ -2356,6 +2327,23 @@
    "time": "20:00～"
   },
   {
+   "id": "equal-love-sch-12536-2026-12-19",
+   "detail_id": "12536",
+   "src": "equal-love",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ「PITARI」※野口衣織",
+   "members": [
+    "野口衣織"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12536",
+   "time": "13:30〜15:00"
+  },
+  {
    "id": "equal-love-sch-10456-2026-12-21",
    "detail_id": "10456",
    "src": "equal-love",
@@ -2369,6 +2357,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/10456",
    "time": "19:40〜20:00"
+  },
+  {
+   "id": "equal-love-sch-12555-2026-12-21",
+   "detail_id": "12555",
+   "src": "equal-love",
+   "date": "2026-12-21",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12555",
+   "time": "18:00～22:00"
   },
   {
    "id": "equal-love-sch-12393-2026-12-22",
@@ -2451,21 +2454,6 @@
    "time": "12:00〜"
   },
   {
-   "id": "equal-love-sch-12529-2026-12-28",
-   "detail_id": "12529",
-   "src": "equal-love",
-   "date": "2026-12-28",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12529",
-   "time": "17:30〜22:54"
-  },
-  {
    "id": "equal-love-sch-10457-2026-12-28",
    "detail_id": "10457",
    "src": "equal-love",
@@ -2479,6 +2467,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/10457",
    "time": "19:40〜20:00"
+  },
+  {
+   "id": "equal-love-sch-12529-2026-12-28",
+   "detail_id": "12529",
+   "src": "equal-love",
+   "date": "2026-12-28",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12529",
+   "time": "17:30〜22:54"
   },
   {
    "id": "equal-love-sch-12540-2026-12-30",
@@ -3198,6 +3201,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/6372",
    "time": "23:30～24:00"
+  },
+  {
+   "id": "not-equal-me-sch-8428-2026-12-21",
+   "detail_id": "8428",
+   "src": "not-equal-me",
+   "date": "2026-12-21",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8428",
+   "time": "18:00～22:00"
   },
   {
    "id": "not-equal-me-sch-8030-2026-12-24",
