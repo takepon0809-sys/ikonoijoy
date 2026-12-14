@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T08:51+09:00",
+ "updated_at": "2026-12-14T14:04+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2622,23 +2622,6 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-8271-2026-12-03",
-   "detail_id": "8271",
-   "src": "not-equal-me",
-   "date": "2026-12-03",
-   "category": "メディア",
-   "kind": "release",
-   "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
-   "members": [
-    "谷崎早耶"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/8271",
-   "time": ""
-  },
-  {
    "id": "not-equal-me-sch-8120-2026-12-03",
    "detail_id": "8120",
    "src": "not-equal-me",
@@ -2656,20 +2639,20 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-8275-2026-12-03",
-   "detail_id": "8275",
+   "id": "not-equal-me-sch-8271-2026-12-03",
+   "detail_id": "8271",
    "src": "not-equal-me",
    "date": "2026-12-03",
    "category": "メディア",
-   "kind": "stream",
-   "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
+   "kind": "release",
+   "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
    "members": [
-    "鈴木瞳美"
+    "谷崎早耶"
    ],
    "groups": [
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/8275",
+   "url": "https://not-equal-me.jp/schedule/detail/8271",
    "time": ""
   },
   {
@@ -2687,6 +2670,23 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7774",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8275-2026-12-03",
+   "detail_id": "8275",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
+   "members": [
+    "鈴木瞳美"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8275",
    "time": ""
   },
   {
@@ -2756,23 +2756,6 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-6496-2026-12-05",
-   "detail_id": "6496",
-   "src": "not-equal-me",
-   "date": "2026-12-05",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
-   "members": [
-    "冨田菜々風"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/6496",
-   "time": ""
-  },
-  {
    "id": "not-equal-me-sch-7872-2026-12-05",
    "detail_id": "7872",
    "src": "not-equal-me",
@@ -2787,6 +2770,23 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7872",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6496-2026-12-05",
+   "detail_id": "6496",
+   "src": "not-equal-me",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6496",
    "time": ""
   },
   {
@@ -2890,21 +2890,6 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-8113-2026-12-09",
-   "detail_id": "8113",
-   "src": "not-equal-me",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/8113",
-   "time": "18:30〜21:54"
-  },
-  {
    "id": "not-equal-me-sch-8393-2026-12-09",
    "detail_id": "8393",
    "src": "not-equal-me",
@@ -2922,6 +2907,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8393",
    "time": "05:25〜"
+  },
+  {
+   "id": "not-equal-me-sch-8113-2026-12-09",
+   "detail_id": "8113",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8113",
+   "time": "18:30〜21:54"
   },
   {
    "id": "not-equal-me-sch-8371-2026-12-10",
@@ -3079,6 +3079,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7153",
    "time": "21:00～21:30"
+  },
+  {
+   "id": "not-equal-me-sch-7746-2026-12-14",
+   "detail_id": "7746",
+   "src": "not-equal-me",
+   "date": "2026-12-14",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ(関東ローカル)『≠ME 名無しのシンデレラ』",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7746",
+   "time": "25:15〜"
   },
   {
    "id": "not-equal-me-sch-8117-2026-12-15",
@@ -3443,23 +3458,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4058-2026-12-05",
-   "detail_id": "4058",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-05",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
-   "members": [
-    "市原愛弓"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4058",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4158-2026-12-05",
    "detail_id": "4158",
    "src": "nearly-equal-joy",
@@ -3476,6 +3474,23 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4158",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4058-2026-12-05",
+   "detail_id": "4058",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+   "members": [
+    "市原愛弓"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4058",
    "time": ""
   },
   {
@@ -3514,24 +3529,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4172-2026-12-07",
-   "detail_id": "4172",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-07",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4172",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4002-2026-12-07",
    "detail_id": "4002",
    "src": "nearly-equal-joy",
@@ -3564,6 +3561,24 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4174",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4172-2026-12-07",
+   "detail_id": "4172",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4172",
    "time": ""
   },
   {
@@ -3600,21 +3615,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4140-2026-12-09",
-   "detail_id": "4140",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4206-2026-12-09",
    "detail_id": "4206",
    "src": "nearly-equal-joy",
@@ -3630,6 +3630,36 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4206",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4140-2026-12-09",
+   "detail_id": "4140",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4180-2026-12-09",
+   "detail_id": "4180",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4180",
    "time": ""
   },
   {
@@ -3649,21 +3679,6 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4182",
    "time": "14:00〜16:50"
-  },
-  {
-   "id": "nearly-equal-joy-sch-4180-2026-12-09",
-   "detail_id": "4180",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4180",
-   "time": ""
   },
   {
    "id": "nearly-equal-joy-sch-4178-2026-12-10",
@@ -3764,6 +3779,23 @@
    "time": ""
   },
   {
+   "id": "nearly-equal-joy-sch-4003-2026-12-14",
+   "detail_id": "4003",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-14",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+   "members": [
+    "山野愛月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4003",
+   "time": "23:30～25:00"
+  },
+  {
    "id": "nearly-equal-joy-sch-4204-2026-12-14",
    "detail_id": "4204",
    "src": "nearly-equal-joy",
@@ -3777,21 +3809,6 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4204",
    "time": "18:30～21:30"
-  },
-  {
-   "id": "nearly-equal-joy-sch-2765-2026-12-15",
-   "detail_id": "2765",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-15",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "SHOWROOM「火曜はじょ〜いドン！」",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
-   "time": "19:00～19:50"
   },
   {
    "id": "nearly-equal-joy-sch-4201-2026-12-15",
@@ -3812,6 +3829,21 @@
    "time": "15:00～19:00"
   },
   {
+   "id": "nearly-equal-joy-sch-2765-2026-12-15",
+   "detail_id": "2765",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「火曜はじょ〜いドン！」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
+   "time": "19:00～19:50"
+  },
+  {
    "id": "nearly-equal-joy-sch-4217-2026-12-16",
    "detail_id": "4217",
    "src": "nearly-equal-joy",
@@ -3827,24 +3859,6 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4217",
    "time": "16:30〜17:30"
-  },
-  {
-   "id": "nearly-equal-joy-sch-4187-2026-12-17",
-   "detail_id": "4187",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-17",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
-   "members": [
-    "大西葵",
-    "髙橋舞"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4187",
-   "time": "18:00〜18:30"
   },
   {
    "id": "nearly-equal-joy-sch-4208-2026-12-17",
@@ -3881,6 +3895,24 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4214",
    "time": "22:00～23:30"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4187-2026-12-17",
+   "detail_id": "4187",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
+   "members": [
+    "大西葵",
+    "髙橋舞"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4187",
+   "time": "18:00〜18:30"
   },
   {
    "id": "nearly-equal-joy-sch-2827-2026-12-18",

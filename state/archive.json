@@ -164040,6 +164040,22 @@
   "time": "18:30～21:30"
  },
  {
+  "id": "nearly-equal-joy-sch-4003-2026-12-14",
+  "src": "nearly-equal-joy",
+  "date": "2026-12-14",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+  "members": [
+   "山野愛月"
+  ],
+  "groups": [
+   "nearly-equal-joy"
+  ],
+  "url": "https://nearly-equal-joy.jp/schedule/detail/4003",
+  "time": "23:30～25:00"
+ },
+ {
   "id": "nearly-equal-joy-sch-4204-2026-12-14",
   "src": "nearly-equal-joy",
   "date": "2026-12-14",
@@ -164052,6 +164068,20 @@
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/4204",
   "time": "18:30～21:30"
+ },
+ {
+  "id": "not-equal-me-sch-7746-2026-12-14",
+  "src": "not-equal-me",
+  "date": "2026-12-14",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "フジテレビ(関東ローカル)『≠ME 名無しのシンデレラ』",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/7746",
+  "time": "25:15〜"
  },
  {
   "id": "nearly-equal-joy-sch-2765-2026-12-15",
