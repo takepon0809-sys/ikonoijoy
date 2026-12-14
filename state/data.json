@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T16:34+09:00",
+ "updated_at": "2026-12-14T17:04+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1144,6 +1144,19 @@
    "url": "https://not-equal-me.jp/news/detail/8396"
   },
   {
+   "id": "nearly-equal-joy-news-4233",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-14",
+   "title": "【出演情報】「第5回 IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC」に≒JOYの出演が決定しました！",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4233"
+  },
+  {
    "id": "nearly-equal-joy-news-4226",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1268,19 +1281,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4215"
-  },
-  {
-   "id": "nearly-equal-joy-news-4224",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-10",
-   "title": "「≒JOY 6thシングル発売記念 ツーショット撮影会」イベント会場にて、≒JOY CD購入＆映像商品予約抽選会開催決定！",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4224"
   }
  ],
  "youtube": [
