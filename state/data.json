@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:05+09:00",
+ "updated_at": "2026-12-14T19:35+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1144,6 +1144,19 @@
    "url": "https://not-equal-me.jp/news/detail/8396"
   },
   {
+   "id": "nearly-equal-joy-news-4223",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-14",
+   "title": "「二十歳のつどい 2027」開催決定！",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4223"
+  },
+  {
    "id": "nearly-equal-joy-news-4233",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1268,19 +1281,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4213"
-  },
-  {
-   "id": "nearly-equal-joy-news-4215",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-10",
-   "title": "≪物販情報≫12月12日(土)ツーショット撮影会",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4215"
   }
  ],
  "youtube": [
