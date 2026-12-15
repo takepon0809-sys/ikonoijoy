@@ -164177,6 +164177,20 @@
   "time": "16:30〜17:30"
  },
  {
+  "id": "not-equal-me-sch-6289-2026-12-16",
+  "src": "not-equal-me",
+  "date": "2026-12-16",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/6289",
+  "time": "毎週水曜日25:00〜26:00"
+ },
+ {
   "id": "not-equal-me-sch-8391-2026-12-16",
   "src": "not-equal-me",
   "date": "2026-12-16",
@@ -164700,7 +164714,7 @@
    "equal-love"
   ],
   "url": "https://equal-love.jp/schedule/detail/12540",
-  "time": ""
+  "time": "17:30～22:00"
  },
  {
   "id": "nearly-equal-joy-sch-4080-2026-12-30",
@@ -164714,7 +164728,7 @@
    "nearly-equal-joy"
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/4080",
-  "time": ""
+  "time": "開場09:30 開演12:00"
  },
  {
   "id": "not-equal-me-sch-8418-2026-12-30",
@@ -164728,7 +164742,7 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/schedule/detail/8418",
-  "time": ""
+  "time": "17:30～22:00"
  },
  {
   "id": "equal-love-sch-12409-2026-12-31",
