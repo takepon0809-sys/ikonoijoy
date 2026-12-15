@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:37+09:00",
+ "updated_at": "2026-12-15T14:07+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -987,6 +987,32 @@
    "url": "https://equal-love.jp/news/detail/12528"
   },
   {
+   "id": "not-equal-me-news-8434",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "握手会",
+   "date": "2026-12-15",
+   "title": "【ニックネーム事前登録のご案内】≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤発売記念「≠MEオリジナルポストカードサイン会」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8434"
+  },
+  {
+   "id": "not-equal-me-news-8433",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "握手会",
+   "date": "2026-12-15",
+   "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤 第6販売（最終）のお知らせ",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8433"
+  },
+  {
    "id": "not-equal-me-news-8429",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1101,36 +1127,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8412"
-  },
-  {
-   "id": "not-equal-me-news-8417",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-11",
-   "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※≠ME",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8417"
-  },
-  {
-   "id": "not-equal-me-news-8419",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-11",
-   "title": "【掲載情報】「音楽ナタリー」※尾木波菜、鈴木瞳美、永田詩央里",
-   "members": [
-    "尾木波菜",
-    "鈴木瞳美",
-    "永田詩央里"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8419"
   },
   {
    "id": "nearly-equal-joy-news-4229",
