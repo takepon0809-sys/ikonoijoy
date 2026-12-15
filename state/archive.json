@@ -164084,6 +164084,22 @@
   "time": "25:15〜"
  },
  {
+  "id": "equal-love-sch-12526-2026-12-15",
+  "src": "equal-love",
+  "date": "2026-12-15",
+  "category": "メディア",
+  "kind": "magazine",
+  "title": "双葉社「EX大衆1・2月合併号」※大場花菜",
+  "members": [
+   "大場花菜"
+  ],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/schedule/detail/12526",
+  "time": ""
+ },
+ {
   "id": "nearly-equal-joy-sch-2765-2026-12-15",
   "src": "nearly-equal-joy",
   "date": "2026-12-15",
@@ -164113,6 +164129,20 @@
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/4201",
   "time": "15:00～19:00"
+ },
+ {
+  "id": "not-equal-me-sch-6235-2026-12-15",
+  "src": "not-equal-me",
+  "date": "2026-12-15",
+  "category": "メディア",
+  "kind": "stream",
+  "title": "SHOWROOM「のいみーのいみ。」",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/6235",
+  "time": "20:00～20:50"
  },
  {
   "id": "not-equal-me-sch-8117-2026-12-15",
@@ -164746,6 +164776,22 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/schedule/detail/8389",
+  "time": ""
+ },
+ {
+  "id": "not-equal-me-sch-8430-2027-01-03",
+  "src": "not-equal-me",
+  "date": "2027-01-03",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ 新春SP」※蟹沢萌子",
+  "members": [
+   "蟹沢萌子"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8430",
   "time": ""
  },
  {
