@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:36+09:00",
+ "updated_at": "2026-12-15T12:06+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1133,6 +1133,21 @@
    "url": "https://not-equal-me.jp/news/detail/8419"
   },
   {
+   "id": "nearly-equal-joy-news-4239",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-15",
+   "title": "Rilly ėmulie 2027 New Season Collection モデルを藤沢莉子が務めさせていただくことが決定いたしました！",
+   "members": [
+    "藤沢莉子"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4239"
+  },
+  {
    "id": "nearly-equal-joy-news-4235",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1251,22 +1266,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4183"
-  },
-  {
-   "id": "nearly-equal-joy-news-4186",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-11",
-   "title": "【出演情報】ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
-   "members": [
-    "大西葵",
-    "髙橋舞"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4186"
   }
  ],
  "youtube": [
