@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T12:36+09:00",
+ "updated_at": "2026-12-15T13:07+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1133,6 +1133,19 @@
    "url": "https://not-equal-me.jp/news/detail/8419"
   },
   {
+   "id": "nearly-equal-joy-news-4229",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-15",
+   "title": "≒JOY 6thシングル『ロックスター様』発売記念  個別お話し会・ツーショット撮影会  第10次～第12次応募受付 & 追加枠販売決定!!",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4229"
+  },
+  {
    "id": "nearly-equal-joy-news-4239",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1253,19 +1266,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4211"
-  },
-  {
-   "id": "nearly-equal-joy-news-4183",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-11",
-   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演 配信チケット発売のお知らせ",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4183"
   }
  ],
  "youtube": [
@@ -4141,8 +4141,8 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4045-2027-01-11",
-   "detail_id": "4045",
+   "id": "nearly-equal-joy-sch-4232-2027-01-11",
+   "detail_id": "4232",
    "src": "nearly-equal-joy",
    "date": "2027-01-11",
    "category": "握手会",
@@ -4152,7 +4152,7 @@
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4045",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4232",
    "time": ""
   },
   {
