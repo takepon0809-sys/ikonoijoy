@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:37+09:00",
+ "updated_at": "2026-12-15T15:07+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -987,6 +987,21 @@
    "url": "https://equal-love.jp/news/detail/12528"
   },
   {
+   "id": "not-equal-me-news-8435",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-15",
+   "title": "【出演情報】ABSラジオ「≠ME永田詩央里のけれけれ‐新春90分スペシャル‐」※永田詩央里",
+   "members": [
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8435"
+  },
+  {
    "id": "not-equal-me-news-8434",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1112,21 +1127,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8422"
-  },
-  {
-   "id": "not-equal-me-news-8412",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-12",
-   "title": "【出演情報】TBS系「王様のブランチ」※尾木波菜",
-   "members": [
-    "尾木波菜"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8412"
   },
   {
    "id": "nearly-equal-joy-news-4229",
@@ -3325,6 +3325,23 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8423",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8436-2027-01-01",
+   "detail_id": "8436",
+   "src": "not-equal-me",
+   "date": "2027-01-01",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ABSラジオ「≠ME永田詩央里のけれけれ‐新春90分スペシャル‐」※永田詩央里",
+   "members": [
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8436",
    "time": ""
   },
   {

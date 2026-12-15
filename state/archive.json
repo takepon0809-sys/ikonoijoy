@@ -164763,6 +164763,22 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8436-2027-01-01",
+  "src": "not-equal-me",
+  "date": "2027-01-01",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "ABSラジオ「≠ME永田詩央里のけれけれ‐新春90分スペシャル‐」※永田詩央里",
+  "members": [
+   "永田詩央里"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8436",
+  "time": ""
+ },
+ {
   "id": "not-equal-me-sch-8389-2027-01-03",
   "src": "not-equal-me",
   "date": "2027-01-03",
