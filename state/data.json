@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:40+09:00",
+ "updated_at": "2026-12-16T18:10+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1123,6 +1123,21 @@
    "url": "https://not-equal-me.jp/news/detail/8421"
   },
   {
+   "id": "nearly-equal-joy-news-4237",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-16",
+   "title": "【掲載情報】「LARME 071」※山田杏佳",
+   "members": [
+    "山田杏佳"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4237"
+  },
+  {
    "id": "nearly-equal-joy-news-4229",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1240,22 +1255,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4227"
-  },
-  {
-   "id": "nearly-equal-joy-news-4211",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-11",
-   "title": "【出演情報】テレビ朝日(関東ローカル)「ゲームズ・ボンド」※逢田珠里依、小澤愛実",
-   "members": [
-    "逢田珠里依",
-    "小澤愛実"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4211"
   }
  ],
  "youtube": [
@@ -3616,6 +3615,23 @@
    "time": ""
   },
   {
+   "id": "nearly-equal-joy-sch-4019-2026-12-06",
+   "detail_id": "4019",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
+   "members": [
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4019",
+   "time": ""
+  },
+  {
    "id": "nearly-equal-joy-sch-4119-2026-12-06",
    "detail_id": "4119",
    "src": "nearly-equal-joy",
@@ -3634,23 +3650,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4019-2026-12-06",
-   "detail_id": "4019",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-06",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
-   "members": [
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4019",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4002-2026-12-07",
    "detail_id": "4002",
    "src": "nearly-equal-joy",
@@ -3665,6 +3664,24 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4176-2026-12-07",
+   "detail_id": "4176",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4176",
    "time": ""
   },
   {
@@ -3704,24 +3721,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4176-2026-12-07",
-   "detail_id": "4176",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-07",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4176",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-2764-2026-12-08",
    "detail_id": "2764",
    "src": "nearly-equal-joy",
@@ -3755,19 +3754,22 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4140-2026-12-09",
-   "detail_id": "4140",
+   "id": "nearly-equal-joy-sch-4182-2026-12-09",
+   "detail_id": "4182",
    "src": "nearly-equal-joy",
    "date": "2026-12-09",
    "category": "メディア",
-   "kind": "tv",
-   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-   "members": [],
+   "kind": "radio",
+   "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+   "members": [
+    "市原愛弓",
+    "江角怜音"
+   ],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
-   "time": ""
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4182",
+   "time": "14:00〜16:50"
   },
   {
    "id": "nearly-equal-joy-sch-4180-2026-12-09",
@@ -3785,22 +3787,19 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4182-2026-12-09",
-   "detail_id": "4182",
+   "id": "nearly-equal-joy-sch-4140-2026-12-09",
+   "detail_id": "4140",
    "src": "nearly-equal-joy",
    "date": "2026-12-09",
    "category": "メディア",
-   "kind": "radio",
-   "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
-   "members": [
-    "市原愛弓",
-    "江角怜音"
-   ],
+   "kind": "tv",
+   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+   "members": [],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4182",
-   "time": "14:00〜16:50"
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
+   "time": ""
   },
   {
    "id": "nearly-equal-joy-sch-4178-2026-12-10",
@@ -3869,6 +3868,21 @@
    "time": ""
   },
   {
+   "id": "nearly-equal-joy-sch-3978-2026-12-13",
+   "detail_id": "3978",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-13",
+   "category": "握手会",
+   "kind": "release",
+   "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3978",
+   "time": ""
+  },
+  {
    "id": "nearly-equal-joy-sch-4020-2026-12-13",
    "detail_id": "4020",
    "src": "nearly-equal-joy",
@@ -3884,21 +3898,6 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4020",
    "time": "24:00～25:30"
-  },
-  {
-   "id": "nearly-equal-joy-sch-3978-2026-12-13",
-   "detail_id": "3978",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-13",
-   "category": "握手会",
-   "kind": "release",
-   "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/3978",
-   "time": ""
   },
   {
    "id": "nearly-equal-joy-sch-4003-2026-12-14",
@@ -3983,6 +3982,24 @@
    "time": "16:30〜17:30"
   },
   {
+   "id": "nearly-equal-joy-sch-4214-2026-12-17",
+   "detail_id": "4214",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4214",
+   "time": "22:00～23:30"
+  },
+  {
    "id": "nearly-equal-joy-sch-4208-2026-12-17",
    "detail_id": "4208",
    "src": "nearly-equal-joy",
@@ -4001,22 +4018,21 @@
    "time": "20:30～21:00"
   },
   {
-   "id": "nearly-equal-joy-sch-4214-2026-12-17",
-   "detail_id": "4214",
+   "id": "nearly-equal-joy-sch-4238-2026-12-17",
+   "detail_id": "4238",
    "src": "nearly-equal-joy",
    "date": "2026-12-17",
    "category": "メディア",
-   "kind": "radio",
-   "title": "CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
+   "kind": "tv",
+   "title": "「LARME 071」※山田杏佳",
    "members": [
-    "天野香乃愛",
-    "江角怜音"
+    "山田杏佳"
    ],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4214",
-   "time": "22:00～23:30"
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4238",
+   "time": ""
   },
   {
    "id": "nearly-equal-joy-sch-4187-2026-12-17",
