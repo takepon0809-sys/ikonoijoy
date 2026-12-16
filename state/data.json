@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:10+09:00",
+ "updated_at": "2026-12-16T17:40+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,32 @@
  "profiles_date": "2026-12-16",
  "news": [
   {
+   "id": "equal-love-news-12550",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-16",
+   "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』リリース記念　CDショップでのイコラブ応援キャンペーン決定！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12550"
+  },
+  {
+   "id": "equal-love-news-12551",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-16",
+   "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』 店舗購入者特典決定！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12551"
+  },
+  {
    "id": "equal-love-news-12554",
    "src": "equal-love",
    "source": "公式サイト",
@@ -957,34 +983,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12527"
-  },
-  {
-   "id": "equal-love-news-12546",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-11",
-   "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
-   "members": [
-    "髙松瞳"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12546"
-  },
-  {
-   "id": "equal-love-news-12528",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-11",
-   "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12528"
   },
   {
    "id": "not-equal-me-news-8437",
