@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T09:39+09:00",
+ "updated_at": "2026-12-16T10:09+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2905,21 +2905,6 @@
    "time": "05:25〜"
   },
   {
-   "id": "not-equal-me-sch-8113-2026-12-09",
-   "detail_id": "8113",
-   "src": "not-equal-me",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/8113",
-   "time": "18:30〜21:54"
-  },
-  {
    "id": "not-equal-me-sch-6288-2026-12-09",
    "detail_id": "6288",
    "src": "not-equal-me",
@@ -2933,6 +2918,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/6288",
    "time": "毎週水曜日25:00〜26:00"
+  },
+  {
+   "id": "not-equal-me-sch-8113-2026-12-09",
+   "detail_id": "8113",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8113",
+   "time": "18:30〜21:54"
   },
   {
    "id": "not-equal-me-sch-7775-2026-12-10",
@@ -2986,23 +2986,6 @@
    "time": "23:30～24:00"
   },
   {
-   "id": "not-equal-me-sch-7582-2026-12-11",
-   "detail_id": "7582",
-   "src": "not-equal-me",
-   "date": "2026-12-11",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-   "members": [
-    "櫻井もも"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/7582",
-   "time": ""
-  },
-  {
    "id": "not-equal-me-sch-8420-2026-12-11",
    "detail_id": "8420",
    "src": "not-equal-me",
@@ -3019,6 +3002,23 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8420",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-7582-2026-12-11",
+   "detail_id": "7582",
+   "src": "not-equal-me",
+   "date": "2026-12-11",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7582",
    "time": ""
   },
   {
@@ -3170,6 +3170,23 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8391",
    "time": "19:00〜"
+  },
+  {
+   "id": "not-equal-me-sch-7392-2026-12-16",
+   "detail_id": "7392",
+   "src": "not-equal-me",
+   "date": "2026-12-16",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7392",
+   "time": ""
   },
   {
    "id": "not-equal-me-sch-8415-2026-12-17",

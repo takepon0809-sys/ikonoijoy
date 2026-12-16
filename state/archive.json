@@ -164191,6 +164191,22 @@
   "time": "毎週水曜日25:00〜26:00"
  },
  {
+  "id": "not-equal-me-sch-7392-2026-12-16",
+  "src": "not-equal-me",
+  "date": "2026-12-16",
+  "category": "メディア",
+  "kind": "tv",
+  "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+  "members": [
+   "櫻井もも"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/7392",
+  "time": ""
+ },
+ {
   "id": "not-equal-me-sch-8391-2026-12-16",
   "src": "not-equal-me",
   "date": "2026-12-16",
