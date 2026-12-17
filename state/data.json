@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:43+09:00",
+ "updated_at": "2026-12-17T20:13+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-17",
  "news": [
   {
+   "id": "equal-love-news-12566",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-17",
+   "title": "＝LOVE『恋、はじめました。』コンサート音源配信決定！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12566"
+  },
+  {
    "id": "equal-love-news-12567",
    "src": "equal-love",
    "source": "公式サイト",
@@ -968,19 +981,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12535"
-  },
-  {
-   "id": "equal-love-news-12539",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-11",
-   "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12539"
   },
   {
    "id": "not-equal-me-news-8437",
@@ -1257,6 +1257,19 @@
  ],
  "youtube": [
   {
+   "id": "equal-love-yt-WJsW1LmLNNY",
+   "src": "equal-love",
+   "source": "YouTube",
+   "category": "動画",
+   "date": "2026-12-17",
+   "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://www.youtube.com/watch?v=WJsW1LmLNNY"
+  },
+  {
    "id": "equal-love-yt--Ek030kiS4w",
    "src": "equal-love",
    "source": "YouTube",
@@ -1459,17 +1472,19 @@
    "url": "https://www.youtube.com/watch?v=-acS8BRlNuE"
   },
   {
-   "id": "equal-love-yt-T4cqqbKfGcA",
-   "src": "equal-love",
+   "id": "not-equal-me-yt-oQsJrFdbjiY",
+   "src": "not-equal-me",
    "source": "YouTube",
-   "category": "動画",
-   "date": "2026-09-06",
-   "title": "＝LOVE（イコールラブ）/ 21st Single『Making of 恋、はじめました。』",
-   "members": [],
-   "groups": [
-    "equal-love"
+   "category": "ショート",
+   "date": "2026-12-17",
+   "title": "≠ME 13thシングル #君の青に成る 1サビダンス #鈴木瞳美 ver です︎︎💎⟡.⋆各種ダウンロード・ストリーミングサービスにて先行配信中🎧˒˒ #ノイミー #shorts",
+   "members": [
+    "鈴木瞳美"
    ],
-   "url": "https://www.youtube.com/watch?v=T4cqqbKfGcA"
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://www.youtube.com/shorts/oQsJrFdbjiY"
   },
   {
    "id": "not-equal-me-yt-wF7Q04ibIQg",
@@ -1672,21 +1687,6 @@
     "not-equal-me"
    ],
    "url": "https://www.youtube.com/shorts/OQAKYYDf8tY"
-  },
-  {
-   "id": "not-equal-me-yt-uAuvk-oIWT0",
-   "src": "not-equal-me",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-12-06",
-   "title": "『名無しのシンデレラ』Member Focus #鈴木瞳美 いよいよ来週12/7深夜に≠ME新メンバー発表！フジテレビ #名無しのシンデレラ ぜひご覧ください！#ノイミー #shorts",
-   "members": [
-    "鈴木瞳美"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://www.youtube.com/shorts/uAuvk-oIWT0"
   },
   {
    "id": "nearly-equal-joy-yt-RwTnPdy3dEo",

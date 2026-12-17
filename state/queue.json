@@ -388,5 +388,46 @@
    "equal-love"
   ],
   "url": "https://equal-love.jp/news/detail/12567"
+ },
+ {
+  "id": "equal-love-news-12566",
+  "src": "equal-love",
+  "source": "公式サイト",
+  "category": "お知らせ",
+  "date": "2026-12-17",
+  "title": "＝LOVE『恋、はじめました。』コンサート音源配信決定！",
+  "members": [],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/news/detail/12566"
+ },
+ {
+  "id": "equal-love-yt-WJsW1LmLNNY",
+  "src": "equal-love",
+  "source": "YouTube",
+  "category": "動画",
+  "date": "2026-12-17",
+  "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
+  "members": [],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://www.youtube.com/watch?v=WJsW1LmLNNY"
+ },
+ {
+  "id": "not-equal-me-yt-oQsJrFdbjiY",
+  "src": "not-equal-me",
+  "source": "YouTube",
+  "category": "ショート",
+  "date": "2026-12-17",
+  "title": "≠ME 13thシングル #君の青に成る 1サビダンス #鈴木瞳美 ver です︎︎💎⟡.⋆各種ダウンロード・ストリーミングサービスにて先行配信中🎧˒˒ #ノイミー #shorts",
+  "members": [
+   "鈴木瞳美"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://www.youtube.com/shorts/oQsJrFdbjiY"
  }
 ]
