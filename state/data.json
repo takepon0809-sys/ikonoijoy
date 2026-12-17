@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T17:13+09:00",
+ "updated_at": "2026-12-17T17:43+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1123,6 +1123,19 @@
    "url": "https://not-equal-me.jp/news/detail/8421"
   },
   {
+   "id": "nearly-equal-joy-news-4240",
+   "src": "nearly-equal-joy",
+   "source": "公式サイト",
+   "category": "",
+   "date": "2026-12-17",
+   "title": "【FC会員限定】新グッズ発売！",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/news/detail/4240"
+  },
+  {
    "id": "nearly-equal-joy-news-4237",
    "src": "nearly-equal-joy",
    "source": "公式サイト",
@@ -1242,19 +1255,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4222"
-  },
-  {
-   "id": "nearly-equal-joy-news-4227",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-11",
-   "title": "≪物販情報≫≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4227"
   }
  ],
  "youtube": [
