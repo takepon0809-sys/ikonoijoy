@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T20:43+09:00",
+ "updated_at": "2026-12-17T21:13+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-17",
  "news": [
   {
+   "id": "equal-love-news-12561",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-17",
+   "title": "【出演情報】日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12561"
+  },
+  {
    "id": "equal-love-news-12566",
    "src": "equal-love",
    "source": "公式サイト",
@@ -966,21 +979,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12532"
-  },
-  {
-   "id": "equal-love-news-12535",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-12",
-   "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
-   "members": [
-    "野口衣織"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12535"
   },
   {
    "id": "not-equal-me-news-8437",
@@ -2444,19 +2442,19 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-12503-2026-12-25",
-   "detail_id": "12503",
+   "id": "equal-love-sch-12562-2026-12-24",
+   "detail_id": "12562",
    "src": "equal-love",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "category": "メディア",
    "kind": "tv",
-   "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+   "title": "日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
    "members": [],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/12503",
-   "time": "16:30～23:10"
+   "url": "https://equal-love.jp/schedule/detail/12562",
+   "time": "18:30～23:00"
   },
   {
    "id": "equal-love-sch-10752-2026-12-25",
@@ -2474,6 +2472,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/10752",
    "time": "12:00〜"
+  },
+  {
+   "id": "equal-love-sch-12503-2026-12-25",
+   "detail_id": "12503",
+   "src": "equal-love",
+   "date": "2026-12-25",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12503",
+   "time": "16:30～23:10"
   },
   {
    "id": "equal-love-sch-10457-2026-12-28",
