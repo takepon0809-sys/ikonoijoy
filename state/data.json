@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:44+09:00",
+ "updated_at": "2026-12-17T22:15+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -1687,6 +1687,36 @@
    "url": "https://www.youtube.com/shorts/OQAKYYDf8tY"
   },
   {
+   "id": "nearly-equal-joy-yt-MrwNPLM0B6k",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-17",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Poster Image ver.  / 大信田美月（OSHIDA MITSUKI） #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "大信田美月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/MrwNPLM0B6k"
+  },
+  {
+   "id": "nearly-equal-joy-yt-y_0xgnTWOQg",
+   "src": "nearly-equal-joy",
+   "source": "YouTube",
+   "category": "ショート",
+   "date": "2026-12-17",
+   "title": "≒JOY 6thシングル表題曲『ロックスター様』Guitar Image ver.  / 山野愛月（YAMANO ARISU）  #ニアジョイ #ロックスター様 #shorts",
+   "members": [
+    "山野愛月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://www.youtube.com/shorts/y_0xgnTWOQg"
+  },
+  {
    "id": "nearly-equal-joy-yt-RwTnPdy3dEo",
    "src": "nearly-equal-joy",
    "source": "YouTube",
@@ -1880,36 +1910,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://www.youtube.com/shorts/v0TauJ4lY1I"
-  },
-  {
-   "id": "nearly-equal-joy-yt-yn-kPCm7yp4",
-   "src": "nearly-equal-joy",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-12-08",
-   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 山田杏佳（YAMADA MOMOKA）  #ニアジョイ #ロックスター様 #shorts",
-   "members": [
-    "山田杏佳"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://www.youtube.com/shorts/yn-kPCm7yp4"
-  },
-  {
-   "id": "nearly-equal-joy-yt-WTw1mudmbWA",
-   "src": "nearly-equal-joy",
-   "source": "YouTube",
-   "category": "ショート",
-   "date": "2026-12-07",
-   "title": "≒JOY 6thシングル表題曲『ロックスター様』Dance Focus ver.  / 山野愛月（YAMANO ARISU）  #ニアジョイ #ロックスター様 #shorts",
-   "members": [
-    "山野愛月"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://www.youtube.com/shorts/WTw1mudmbWA"
   }
  ],
  "schedule": [
