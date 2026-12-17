@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:42+09:00",
+ "updated_at": "2026-12-17T12:12+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2187,21 +2187,6 @@
    "time": "21:00〜21:54"
   },
   {
-   "id": "equal-love-sch-12469-2026-12-12",
-   "detail_id": "12469",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12469",
-   "time": "12:00〜"
-  },
-  {
    "id": "equal-love-sch-12523-2026-12-12",
    "detail_id": "12523",
    "src": "equal-love",
@@ -2215,6 +2200,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12523",
    "time": "23:00～23:30"
+  },
+  {
+   "id": "equal-love-sch-12469-2026-12-12",
+   "detail_id": "12469",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12469",
+   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-11193-2026-12-13",
@@ -2297,6 +2297,23 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12526",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-10700-2026-12-17",
+   "detail_id": "10700",
+   "src": "equal-love",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "「S Cawaii! 2027年2月号」※音嶋莉沙",
+   "members": [
+    "音嶋莉沙"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10700",
    "time": ""
   },
   {
