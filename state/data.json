@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T07:45+09:00",
+ "updated_at": "2026-12-18T08:14+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2657,23 +2657,6 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-7390-2026-12-02",
-   "detail_id": "7390",
-   "src": "not-equal-me",
-   "date": "2026-12-02",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-   "members": [
-    "櫻井もも"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/7390",
-   "time": ""
-  },
-  {
    "id": "not-equal-me-sch-6287-2026-12-02",
    "detail_id": "6287",
    "src": "not-equal-me",
@@ -2689,37 +2672,20 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-8282-2026-12-03",
-   "detail_id": "8282",
+   "id": "not-equal-me-sch-7390-2026-12-02",
+   "detail_id": "7390",
    "src": "not-equal-me",
-   "date": "2026-12-03",
+   "date": "2026-12-02",
    "category": "メディア",
    "kind": "tv",
-   "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+   "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
    "members": [
     "櫻井もも"
    ],
    "groups": [
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/8282",
-   "time": ""
-  },
-  {
-   "id": "not-equal-me-sch-8275-2026-12-03",
-   "detail_id": "8275",
-   "src": "not-equal-me",
-   "date": "2026-12-03",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
-   "members": [
-    "鈴木瞳美"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/8275",
+   "url": "https://not-equal-me.jp/schedule/detail/7390",
    "time": ""
   },
   {
@@ -2740,6 +2706,23 @@
    "time": ""
   },
   {
+   "id": "not-equal-me-sch-7774-2026-12-03",
+   "detail_id": "7774",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+   "members": [
+    "蟹沢萌子"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/7774",
+   "time": ""
+  },
+  {
    "id": "not-equal-me-sch-8120-2026-12-03",
    "detail_id": "8120",
    "src": "not-equal-me",
@@ -2757,20 +2740,37 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-7774-2026-12-03",
-   "detail_id": "7774",
+   "id": "not-equal-me-sch-8275-2026-12-03",
+   "detail_id": "8275",
    "src": "not-equal-me",
    "date": "2026-12-03",
    "category": "メディア",
-   "kind": "radio",
-   "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+   "kind": "stream",
+   "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
    "members": [
-    "蟹沢萌子"
+    "鈴木瞳美"
    ],
    "groups": [
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/7774",
+   "url": "https://not-equal-me.jp/schedule/detail/8275",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8282-2026-12-03",
+   "detail_id": "8282",
+   "src": "not-equal-me",
+   "date": "2026-12-03",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+   "members": [
+    "櫻井もも"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8282",
    "time": ""
   },
   {
@@ -2857,20 +2857,22 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-6370-2026-12-06",
-   "detail_id": "6370",
+   "id": "not-equal-me-sch-7152-2026-12-06",
+   "detail_id": "7152",
    "src": "not-equal-me",
    "date": "2026-12-06",
    "category": "メディア",
    "kind": "radio",
-   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
    "members": [
-    "谷崎早耶"
+    "齋藤樹愛羅",
+    "櫻井もも"
    ],
    "groups": [
+    "equal-love",
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/6370",
+   "url": "https://not-equal-me.jp/schedule/detail/7152",
    "time": ""
   },
   {
@@ -2891,22 +2893,20 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-7152-2026-12-06",
-   "detail_id": "7152",
+   "id": "not-equal-me-sch-6370-2026-12-06",
+   "detail_id": "6370",
    "src": "not-equal-me",
    "date": "2026-12-06",
    "category": "メディア",
    "kind": "radio",
-   "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
    "members": [
-    "齋藤樹愛羅",
-    "櫻井もも"
+    "谷崎早耶"
    ],
    "groups": [
-    "equal-love",
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/7152",
+   "url": "https://not-equal-me.jp/schedule/detail/6370",
    "time": ""
   },
   {
@@ -2923,6 +2923,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7745",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8113-2026-12-09",
+   "detail_id": "8113",
+   "src": "not-equal-me",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8113",
+   "time": "18:30〜21:54"
   },
   {
    "id": "not-equal-me-sch-7391-2026-12-09",
@@ -2976,38 +2991,6 @@
    "time": "毎週水曜日25:00〜26:00"
   },
   {
-   "id": "not-equal-me-sch-8113-2026-12-09",
-   "detail_id": "8113",
-   "src": "not-equal-me",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/8113",
-   "time": "18:30〜21:54"
-  },
-  {
-   "id": "not-equal-me-sch-7775-2026-12-10",
-   "detail_id": "7775",
-   "src": "not-equal-me",
-   "date": "2026-12-10",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
-   "members": [
-    "蟹沢萌子"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/7775",
-   "time": "21:00～21:30"
-  },
-  {
    "id": "not-equal-me-sch-8371-2026-12-10",
    "detail_id": "8371",
    "src": "not-equal-me",
@@ -3025,21 +3008,21 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-6566-2026-12-11",
-   "detail_id": "6566",
+   "id": "not-equal-me-sch-7775-2026-12-10",
+   "detail_id": "7775",
    "src": "not-equal-me",
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "category": "メディア",
    "kind": "radio",
-   "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+   "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
    "members": [
-    "永田詩央里"
+    "蟹沢萌子"
    ],
    "groups": [
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/6566",
-   "time": "23:30～24:00"
+   "url": "https://not-equal-me.jp/schedule/detail/7775",
+   "time": "21:00～21:30"
   },
   {
    "id": "not-equal-me-sch-8420-2026-12-11",
@@ -3078,21 +3061,21 @@
    "time": ""
   },
   {
-   "id": "not-equal-me-sch-6497-2026-12-12",
-   "detail_id": "6497",
+   "id": "not-equal-me-sch-6566-2026-12-11",
+   "detail_id": "6566",
    "src": "not-equal-me",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "category": "メディア",
    "kind": "radio",
-   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
    "members": [
-    "冨田菜々風"
+    "永田詩央里"
    ],
    "groups": [
     "not-equal-me"
    ],
-   "url": "https://not-equal-me.jp/schedule/detail/6497",
-   "time": "24:00～24:30"
+   "url": "https://not-equal-me.jp/schedule/detail/6566",
+   "time": "23:30～24:00"
   },
   {
    "id": "not-equal-me-sch-7873-2026-12-12",
@@ -3110,6 +3093,40 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7873",
    "time": "24:00〜25:30"
+  },
+  {
+   "id": "not-equal-me-sch-6497-2026-12-12",
+   "detail_id": "6497",
+   "src": "not-equal-me",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+   "members": [
+    "冨田菜々風"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6497",
+   "time": "24:00～24:30"
+  },
+  {
+   "id": "not-equal-me-sch-6371-2026-12-13",
+   "detail_id": "6371",
+   "src": "not-equal-me",
+   "date": "2026-12-13",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+   "members": [
+    "谷崎早耶"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6371",
+   "time": "23:30～24:00"
   },
   {
    "id": "not-equal-me-sch-7153-2026-12-13",
@@ -3131,23 +3148,6 @@
    "time": "21:00～21:30"
   },
   {
-   "id": "not-equal-me-sch-6371-2026-12-13",
-   "detail_id": "6371",
-   "src": "not-equal-me",
-   "date": "2026-12-13",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
-   "members": [
-    "谷崎早耶"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/6371",
-   "time": "23:30～24:00"
-  },
-  {
    "id": "not-equal-me-sch-7746-2026-12-14",
    "detail_id": "7746",
    "src": "not-equal-me",
@@ -3161,21 +3161,6 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7746",
    "time": "25:15〜"
-  },
-  {
-   "id": "not-equal-me-sch-6235-2026-12-15",
-   "detail_id": "6235",
-   "src": "not-equal-me",
-   "date": "2026-12-15",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "SHOWROOM「のいみーのいみ。」",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/6235",
-   "time": "20:00～20:50"
   },
   {
    "id": "not-equal-me-sch-8117-2026-12-15",
@@ -3193,6 +3178,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8117",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-6235-2026-12-15",
+   "detail_id": "6235",
+   "src": "not-equal-me",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「のいみーのいみ。」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6235",
+   "time": "20:00～20:50"
   },
   {
    "id": "not-equal-me-sch-6289-2026-12-16",
@@ -3263,6 +3263,23 @@
    "time": "18:00～"
   },
   {
+   "id": "not-equal-me-sch-6567-2026-12-18",
+   "detail_id": "6567",
+   "src": "not-equal-me",
+   "date": "2026-12-18",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+   "members": [
+    "永田詩央里"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6567",
+   "time": "23:30～24:00"
+  },
+  {
    "id": "not-equal-me-sch-6498-2026-12-19",
    "detail_id": "6498",
    "src": "not-equal-me",
@@ -3329,21 +3346,6 @@
    "time": "18:00～22:00"
   },
   {
-   "id": "not-equal-me-sch-8030-2026-12-24",
-   "detail_id": "8030",
-   "src": "not-equal-me",
-   "date": "2026-12-24",
-   "category": "ライブ/イベント",
-   "kind": "live",
-   "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/8030",
-   "time": "開場16:30 開演18:00"
-  },
-  {
    "id": "not-equal-me-sch-8439-2026-12-24",
    "detail_id": "8439",
    "src": "not-equal-me",
@@ -3359,6 +3361,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8439",
    "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8030-2026-12-24",
+   "detail_id": "8030",
+   "src": "not-equal-me",
+   "date": "2026-12-24",
+   "category": "ライブ/イベント",
+   "kind": "live",
+   "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8030",
+   "time": "開場16:30 開演18:00"
   },
   {
    "id": "not-equal-me-sch-6499-2026-12-26",
