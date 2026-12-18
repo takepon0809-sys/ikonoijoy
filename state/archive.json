@@ -165060,6 +165060,24 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8443-2027-01-11",
+  "src": "not-equal-me",
+  "date": "2027-01-11",
+  "category": "ライブ/イベント",
+  "kind": "live",
+  "title": "グループお見送り会※林澪花、宮野陽菜、吉野心春",
+  "members": [
+   "林澪花",
+   "宮野陽菜",
+   "吉野心春"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8443",
+  "time": ""
+ },
+ {
   "id": "not-equal-me-sch-8385-2027-01-13",
   "src": "not-equal-me",
   "date": "2027-01-13",
@@ -165089,6 +165107,20 @@
    "nearly-equal-joy"
   ],
   "url": "https://nearly-equal-joy.jp/schedule/detail/4191",
+  "time": ""
+ },
+ {
+  "id": "not-equal-me-sch-8445-2027-01-16",
+  "src": "not-equal-me",
+  "date": "2027-01-16",
+  "category": "ライブ/イベント",
+  "kind": "release",
+  "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8445",
   "time": ""
  },
  {
@@ -165154,6 +165186,20 @@
   "time": ""
  },
  {
+  "id": "not-equal-me-sch-8446-2027-01-23",
+  "src": "not-equal-me",
+  "date": "2027-01-23",
+  "category": "ライブ/イベント",
+  "kind": "release",
+  "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8446",
+  "time": ""
+ },
+ {
   "id": "nearly-equal-joy-sch-3980-2027-01-24",
   "src": "nearly-equal-joy",
   "date": "2027-01-24",
@@ -165195,6 +165241,34 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/schedule/detail/7752",
+  "time": ""
+ },
+ {
+  "id": "not-equal-me-sch-8449-2027-01-30",
+  "src": "not-equal-me",
+  "date": "2027-01-30",
+  "category": "ライブ/イベント",
+  "kind": "release",
+  "title": "≠ME 13thシングル「君の青に成る」発売記念スペシャルリリースイベント",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8449",
+  "time": ""
+ },
+ {
+  "id": "not-equal-me-sch-8447-2027-01-31",
+  "src": "not-equal-me",
+  "date": "2027-01-31",
+  "category": "ライブ/イベント",
+  "kind": "release",
+  "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+  "members": [],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/8447",
   "time": ""
  }
 ]

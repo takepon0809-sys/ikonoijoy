@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:16+09:00",
+ "updated_at": "2026-12-18T17:46+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -986,6 +986,45 @@
    "url": "https://equal-love.jp/news/detail/12554"
   },
   {
+   "id": "not-equal-me-news-8448",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "ライブ/イベント",
+   "date": "2026-12-18",
+   "title": "≠ME 13thシングル「君の青に成る」発売記念スペシャルリリースイベント開催決定！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8448"
+  },
+  {
+   "id": "not-equal-me-news-8444",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "ライブ/イベント",
+   "date": "2026-12-18",
+   "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント開催決定のお知らせ",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8444"
+  },
+  {
+   "id": "not-equal-me-news-8442",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "ライブ/イベント",
+   "date": "2026-12-18",
+   "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤発売記念「スペシャルツーショット撮影会」＆「≠MEオリジナルポストカードサイン会」＠幕張メッセにて≠ME新メンバー3名のグループお見送り会実施決定！",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8442"
+  },
+  {
    "id": "not-equal-me-news-8440",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1081,47 +1120,6 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/news/detail/8427"
-  },
-  {
-   "id": "not-equal-me-news-8426",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "ライブ/イベント",
-   "date": "2026-12-14",
-   "title": "「CDTVライブ！ライブ！春の大感謝祭2027」※≠ME",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8426"
-  },
-  {
-   "id": "not-equal-me-news-8425",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "ライブ/イベント",
-   "date": "2026-12-14",
-   "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に≠MEの出演が決定！",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8425"
-  },
-  {
-   "id": "not-equal-me-news-8388",
-   "src": "not-equal-me",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-12",
-   "title": "【出演情報】日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
-   "members": [
-    "櫻井もも"
-   ],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/news/detail/8388"
   },
   {
    "id": "nearly-equal-joy-news-4241",
@@ -3578,6 +3576,25 @@
    "time": ""
   },
   {
+   "id": "not-equal-me-sch-8443-2027-01-11",
+   "detail_id": "8443",
+   "src": "not-equal-me",
+   "date": "2027-01-11",
+   "category": "ライブ/イベント",
+   "kind": "live",
+   "title": "グループお見送り会※林澪花、宮野陽菜、吉野心春",
+   "members": [
+    "林澪花",
+    "宮野陽菜",
+    "吉野心春"
+   ],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8443",
+   "time": ""
+  },
+  {
    "id": "not-equal-me-sch-8385-2027-01-13",
    "detail_id": "8385",
    "src": "not-equal-me",
@@ -3594,6 +3611,21 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8385",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8445-2027-01-16",
+   "detail_id": "8445",
+   "src": "not-equal-me",
+   "date": "2027-01-16",
+   "category": "ライブ/イベント",
+   "kind": "release",
+   "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8445",
    "time": ""
   },
   {
@@ -3616,6 +3648,21 @@
    "time": ""
   },
   {
+   "id": "not-equal-me-sch-8446-2027-01-23",
+   "detail_id": "8446",
+   "src": "not-equal-me",
+   "date": "2027-01-23",
+   "category": "ライブ/イベント",
+   "kind": "release",
+   "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8446",
+   "time": ""
+  },
+  {
    "id": "not-equal-me-sch-7752-2027-01-29",
    "detail_id": "7752",
    "src": "not-equal-me",
@@ -3630,6 +3677,36 @@
     "not-equal-me"
    ],
    "url": "https://not-equal-me.jp/schedule/detail/7752",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8449-2027-01-30",
+   "detail_id": "8449",
+   "src": "not-equal-me",
+   "date": "2027-01-30",
+   "category": "ライブ/イベント",
+   "kind": "release",
+   "title": "≠ME 13thシングル「君の青に成る」発売記念スペシャルリリースイベント",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8449",
+   "time": ""
+  },
+  {
+   "id": "not-equal-me-sch-8447-2027-01-31",
+   "detail_id": "8447",
+   "src": "not-equal-me",
+   "date": "2027-01-31",
+   "category": "ライブ/イベント",
+   "kind": "release",
+   "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8447",
    "time": ""
   },
   {
