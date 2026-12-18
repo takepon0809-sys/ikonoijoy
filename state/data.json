@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:47+09:00",
+ "updated_at": "2026-12-19T08:18+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -2021,23 +2021,6 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-12310-2026-12-06",
-   "detail_id": "12310",
-   "src": "equal-love",
-   "date": "2026-12-06",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12310",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-11192-2026-12-06",
    "detail_id": "11192",
    "src": "equal-love",
@@ -2054,6 +2037,23 @@
     "not-equal-me"
    ],
    "url": "https://equal-love.jp/schedule/detail/11192",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12310-2026-12-06",
+   "detail_id": "12310",
+   "src": "equal-love",
+   "date": "2026-12-06",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12310",
    "time": ""
   },
   {
@@ -2155,23 +2155,6 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-12521-2026-12-12",
-   "detail_id": "12521",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
-   "members": [
-    "齋藤樹愛羅"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12521",
-   "time": "19:56～20:54"
-  },
-  {
    "id": "equal-love-sch-12505-2026-12-12",
    "detail_id": "12505",
    "src": "equal-love",
@@ -2189,19 +2172,21 @@
    "time": "21:00〜21:54"
   },
   {
-   "id": "equal-love-sch-12469-2026-12-12",
-   "detail_id": "12469",
+   "id": "equal-love-sch-12521-2026-12-12",
+   "detail_id": "12521",
    "src": "equal-love",
    "date": "2026-12-12",
    "category": "メディア",
-   "kind": "stream",
-   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
-   "members": [],
+   "kind": "tv",
+   "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
+   "members": [
+    "齋藤樹愛羅"
+   ],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/12469",
-   "time": "12:00〜"
+   "url": "https://equal-love.jp/schedule/detail/12521",
+   "time": "19:56～20:54"
   },
   {
    "id": "equal-love-sch-12523-2026-12-12",
@@ -2217,6 +2202,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12523",
    "time": "23:00～23:30"
+  },
+  {
+   "id": "equal-love-sch-12469-2026-12-12",
+   "detail_id": "12469",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12469",
+   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-11193-2026-12-13",
@@ -2351,6 +2351,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12398",
    "time": "20:00～"
+  },
+  {
+   "id": "equal-love-sch-10689-2026-12-19",
+   "detail_id": "10689",
+   "src": "equal-love",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ朝日「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10689",
+   "time": "27:00～27:30"
   },
   {
    "id": "equal-love-sch-12536-2026-12-19",
