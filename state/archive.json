@@ -164465,6 +164465,22 @@
   "time": "24:00～24:30"
  },
  {
+  "id": "not-equal-me-sch-7874-2026-12-19",
+  "src": "not-equal-me",
+  "date": "2026-12-19",
+  "category": "メディア",
+  "kind": "radio",
+  "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+  "members": [
+   "鈴木瞳美"
+  ],
+  "groups": [
+   "not-equal-me"
+  ],
+  "url": "https://not-equal-me.jp/schedule/detail/7874",
+  "time": "24:00〜25:30"
+ },
+ {
   "id": "not-equal-me-sch-8413-2026-12-19",
   "src": "not-equal-me",
   "date": "2026-12-19",
