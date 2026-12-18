@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:16+09:00",
+ "updated_at": "2026-12-18T20:46+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-18",
  "news": [
   {
+   "id": "equal-love-news-12576",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "お知らせ",
+   "date": "2026-12-18",
+   "title": "＝LOVE『恋、はじめました。』コンサート音源 LINE MUSICキャンペーン実施決定！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12576"
+  },
+  {
    "id": "equal-love-news-12560",
    "src": "equal-love",
    "source": "公式サイト",
@@ -974,19 +987,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12566"
-  },
-  {
-   "id": "equal-love-news-12567",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "グッズ",
-   "date": "2026-12-17",
-   "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前販売 追加受付のお知らせ",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12567"
   },
   {
    "id": "not-equal-me-news-8448",
