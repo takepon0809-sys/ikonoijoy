@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:45+09:00",
+ "updated_at": "2026-12-18T16:16+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-18",
  "news": [
   {
+   "id": "equal-love-news-12574",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-18",
+   "title": "【出演情報】テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12574"
+  },
+  {
    "id": "equal-love-news-12569",
    "src": "equal-love",
    "source": "公式サイト",
@@ -971,21 +984,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12552"
-  },
-  {
-   "id": "equal-love-news-12548",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-14",
-   "title": "【出演情報】Netflixシリーズ「フジヤマBOY」小雪役として大谷映美里の出演が決定！",
-   "members": [
-    "大谷映美里"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12548"
   },
   {
    "id": "not-equal-me-news-8440",
@@ -2371,21 +2369,6 @@
    "time": "13:30〜15:00"
   },
   {
-   "id": "equal-love-sch-10456-2026-12-21",
-   "detail_id": "10456",
-   "src": "equal-love",
-   "date": "2026-12-21",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "ニッポン放送「＝LOVEのイコラフ」",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/10456",
-   "time": "19:40〜20:00"
-  },
-  {
    "id": "equal-love-sch-12555-2026-12-21",
    "detail_id": "12555",
    "src": "equal-love",
@@ -2401,6 +2384,21 @@
    "time": "18:00～22:00"
   },
   {
+   "id": "equal-love-sch-10456-2026-12-21",
+   "detail_id": "10456",
+   "src": "equal-love",
+   "date": "2026-12-21",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10456",
+   "time": "19:40〜20:00"
+  },
+  {
    "id": "equal-love-sch-12393-2026-12-22",
    "detail_id": "12393",
    "src": "equal-love",
@@ -2413,6 +2411,21 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/schedule/detail/12393",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12282-2026-12-23",
+   "detail_id": "12282",
+   "src": "equal-love",
+   "date": "2026-12-23",
+   "category": "リリース",
+   "kind": "release",
+   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12282",
    "time": ""
   },
   {
@@ -2432,21 +2445,6 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12531",
    "time": "19:00〜21:54"
-  },
-  {
-   "id": "equal-love-sch-12282-2026-12-23",
-   "detail_id": "12282",
-   "src": "equal-love",
-   "date": "2026-12-23",
-   "category": "リリース",
-   "kind": "release",
-   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12282",
-   "time": ""
   },
   {
    "id": "equal-love-sch-12562-2026-12-24",
@@ -2496,19 +2494,19 @@
    "time": "16:30～23:10"
   },
   {
-   "id": "equal-love-sch-10457-2026-12-28",
-   "detail_id": "10457",
+   "id": "equal-love-sch-12575-2026-12-25",
+   "detail_id": "12575",
    "src": "equal-love",
-   "date": "2026-12-28",
+   "date": "2026-12-25",
    "category": "メディア",
-   "kind": "radio",
-   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "kind": "tv",
+   "title": "テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
    "members": [],
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/10457",
-   "time": "19:40〜20:00"
+   "url": "https://equal-love.jp/schedule/detail/12575",
+   "time": "24:40～"
   },
   {
    "id": "equal-love-sch-12529-2026-12-28",
@@ -2524,6 +2522,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12529",
    "time": "17:30〜22:54"
+  },
+  {
+   "id": "equal-love-sch-10457-2026-12-28",
+   "detail_id": "10457",
+   "src": "equal-love",
+   "date": "2026-12-28",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "ニッポン放送「＝LOVEのイコラフ」",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10457",
+   "time": "19:40〜20:00"
   },
   {
    "id": "equal-love-sch-12540-2026-12-30",
