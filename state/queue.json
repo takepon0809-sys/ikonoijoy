@@ -462,5 +462,31 @@
    "not-equal-me"
   ],
   "url": "https://not-equal-me.jp/news/detail/8442"
+ },
+ {
+  "id": "equal-love-news-12568",
+  "src": "equal-love",
+  "source": "公式サイト",
+  "category": "ライブ/イベント",
+  "date": "2026-12-18",
+  "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」一般先行チケット受付開始のお知らせ",
+  "members": [],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/news/detail/12568"
+ },
+ {
+  "id": "equal-love-news-12558",
+  "src": "equal-love",
+  "source": "公式サイト",
+  "category": "メディア",
+  "date": "2026-12-18",
+  "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+  "members": [],
+  "groups": [
+   "equal-love"
+  ],
+  "url": "https://equal-love.jp/news/detail/12558"
  }
 ]

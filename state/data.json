@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:46+09:00",
+ "updated_at": "2026-12-18T18:16+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,32 @@
  "profiles_date": "2026-12-18",
  "news": [
   {
+   "id": "equal-love-news-12568",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "ライブ/イベント",
+   "date": "2026-12-18",
+   "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」一般先行チケット受付開始のお知らせ",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12568"
+  },
+  {
+   "id": "equal-love-news-12558",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-18",
+   "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12558"
+  },
+  {
    "id": "equal-love-news-12572",
    "src": "equal-love",
    "source": "公式サイト",
@@ -958,32 +984,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12550"
-  },
-  {
-   "id": "equal-love-news-12551",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-16",
-   "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』 店舗購入者特典決定！",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12551"
-  },
-  {
-   "id": "equal-love-news-12554",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-14",
-   "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12554"
   },
   {
    "id": "not-equal-me-news-8448",
@@ -2333,23 +2333,6 @@
    "time": "12:00〜"
   },
   {
-   "id": "equal-love-sch-12536-2026-12-19",
-   "detail_id": "12536",
-   "src": "equal-love",
-   "date": "2026-12-19",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "フジテレビ「PITARI」※野口衣織",
-   "members": [
-    "野口衣織"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12536",
-   "time": "13:30〜15:00"
-  },
-  {
    "id": "equal-love-sch-12398-2026-12-19",
    "detail_id": "12398",
    "src": "equal-love",
@@ -2365,6 +2348,23 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12398",
    "time": "20:00～"
+  },
+  {
+   "id": "equal-love-sch-12536-2026-12-19",
+   "detail_id": "12536",
+   "src": "equal-love",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "フジテレビ「PITARI」※野口衣織",
+   "members": [
+    "野口衣織"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12536",
+   "time": "13:30〜15:00"
   },
   {
    "id": "equal-love-sch-12555-2026-12-21",
@@ -2477,6 +2477,21 @@
    "time": "12:00〜"
   },
   {
+   "id": "equal-love-sch-12559-2026-12-25",
+   "detail_id": "12559",
+   "src": "equal-love",
+   "date": "2026-12-25",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12559",
+   "time": "16:30～23:10"
+  },
+  {
    "id": "equal-love-sch-12575-2026-12-25",
    "detail_id": "12575",
    "src": "equal-love",
@@ -2490,21 +2505,6 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12575",
    "time": "24:40～"
-  },
-  {
-   "id": "equal-love-sch-12503-2026-12-25",
-   "detail_id": "12503",
-   "src": "equal-love",
-   "date": "2026-12-25",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12503",
-   "time": "16:30～23:10"
   },
   {
    "id": "equal-love-sch-12529-2026-12-28",
