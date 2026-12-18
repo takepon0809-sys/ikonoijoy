@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:56+09:00",
+ "updated_at": "2026-12-18T15:15+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -988,6 +988,19 @@
    "url": "https://equal-love.jp/news/detail/12548"
   },
   {
+   "id": "not-equal-me-news-8440",
+   "src": "not-equal-me",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-18",
+   "title": "【出演情報】KNBテレビ「TGC TOYAMA 2026 〜新アリーナで叶う 夢のステージ〜」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/news/detail/8440"
+  },
+  {
    "id": "not-equal-me-news-8437",
    "src": "not-equal-me",
    "source": "公式サイト",
@@ -1113,17 +1126,17 @@
    "url": "https://not-equal-me.jp/news/detail/8388"
   },
   {
-   "id": "not-equal-me-news-8421",
-   "src": "not-equal-me",
+   "id": "nearly-equal-joy-news-4241",
+   "src": "nearly-equal-joy",
    "source": "公式サイト",
-   "category": "お知らせ",
-   "date": "2026-12-12",
-   "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
+   "category": "",
+   "date": "2026-12-18",
+   "title": "【出演情報】テレビ西日本「TGC北九州2026舞台裏 めっちゃいいネ！福岡・北九州」※≒JOY",
    "members": [],
    "groups": [
-    "not-equal-me"
+    "nearly-equal-joy"
    ],
-   "url": "https://not-equal-me.jp/news/detail/8421"
+   "url": "https://nearly-equal-joy.jp/news/detail/4241"
   },
   {
    "id": "nearly-equal-joy-news-4240",
@@ -1245,19 +1258,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/news/detail/4228"
-  },
-  {
-   "id": "nearly-equal-joy-news-4222",
-   "src": "nearly-equal-joy",
-   "source": "公式サイト",
-   "category": "",
-   "date": "2026-12-11",
-   "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京公演プレミアムチケットグッズのお知らせ",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/news/detail/4222"
   }
  ],
  "youtube": [
@@ -3212,6 +3212,21 @@
    "time": ""
   },
   {
+   "id": "not-equal-me-sch-6289-2026-12-16",
+   "detail_id": "6289",
+   "src": "not-equal-me",
+   "date": "2026-12-16",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/6289",
+   "time": "毎週水曜日25:00〜26:00"
+  },
+  {
    "id": "not-equal-me-sch-8391-2026-12-16",
    "detail_id": "8391",
    "src": "not-equal-me",
@@ -3228,21 +3243,6 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/8391",
    "time": "19:00〜"
-  },
-  {
-   "id": "not-equal-me-sch-6289-2026-12-16",
-   "detail_id": "6289",
-   "src": "not-equal-me",
-   "date": "2026-12-16",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-   "members": [],
-   "groups": [
-    "not-equal-me"
-   ],
-   "url": "https://not-equal-me.jp/schedule/detail/6289",
-   "time": "毎週水曜日25:00〜26:00"
   },
   {
    "id": "not-equal-me-sch-8415-2026-12-17",
@@ -3295,6 +3295,21 @@
    ],
    "url": "https://not-equal-me.jp/schedule/detail/6567",
    "time": "23:30～24:00"
+  },
+  {
+   "id": "not-equal-me-sch-8441-2026-12-19",
+   "detail_id": "8441",
+   "src": "not-equal-me",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "KNBテレビ「TGC TOYAMA 2026 〜新アリーナで叶う 夢のステージ〜」※≠ME",
+   "members": [],
+   "groups": [
+    "not-equal-me"
+   ],
+   "url": "https://not-equal-me.jp/schedule/detail/8441",
+   "time": "14:30～15:00"
   },
   {
    "id": "not-equal-me-sch-6498-2026-12-19",
@@ -3708,23 +3723,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4019-2026-12-06",
-   "detail_id": "4019",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-06",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
-   "members": [
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4019",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-4119-2026-12-06",
    "detail_id": "4119",
    "src": "nearly-equal-joy",
@@ -3743,20 +3741,38 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4002-2026-12-07",
-   "detail_id": "4002",
+   "id": "nearly-equal-joy-sch-4019-2026-12-06",
+   "detail_id": "4019",
    "src": "nearly-equal-joy",
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "category": "メディア",
    "kind": "radio",
-   "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+   "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
    "members": [
-    "山野愛月"
+    "江角怜音"
    ],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4019",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4172-2026-12-07",
+   "detail_id": "4172",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4172",
    "time": ""
   },
   {
@@ -3796,21 +3812,20 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4172-2026-12-07",
-   "detail_id": "4172",
+   "id": "nearly-equal-joy-sch-4002-2026-12-07",
+   "detail_id": "4002",
    "src": "nearly-equal-joy",
    "date": "2026-12-07",
    "category": "メディア",
-   "kind": "tv",
-   "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+   "kind": "radio",
+   "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
    "members": [
-    "天野香乃愛",
-    "江角怜音"
+    "山野愛月"
    ],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4172",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
    "time": ""
   },
   {
@@ -3829,21 +3844,33 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4206-2026-12-09",
-   "detail_id": "4206",
+   "id": "nearly-equal-joy-sch-4140-2026-12-09",
+   "detail_id": "4140",
    "src": "nearly-equal-joy",
    "date": "2026-12-09",
    "category": "メディア",
-   "kind": "magazine",
-   "title": "「BOMB 1月号」※逢田珠里依、藤沢莉子",
-   "members": [
-    "逢田珠里依",
-    "藤沢莉子"
-   ],
+   "kind": "tv",
+   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+   "members": [],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4206",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4180-2026-12-09",
+   "detail_id": "4180",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4180",
    "time": ""
   },
   {
@@ -3865,33 +3892,21 @@
    "time": "14:00〜16:50"
   },
   {
-   "id": "nearly-equal-joy-sch-4180-2026-12-09",
-   "detail_id": "4180",
+   "id": "nearly-equal-joy-sch-4206-2026-12-09",
+   "detail_id": "4206",
    "src": "nearly-equal-joy",
    "date": "2026-12-09",
    "category": "メディア",
-   "kind": "tv",
-   "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
-   "members": [],
+   "kind": "magazine",
+   "title": "「BOMB 1月号」※逢田珠里依、藤沢莉子",
+   "members": [
+    "逢田珠里依",
+    "藤沢莉子"
+   ],
    "groups": [
     "nearly-equal-joy"
    ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4180",
-   "time": ""
-  },
-  {
-   "id": "nearly-equal-joy-sch-4140-2026-12-09",
-   "detail_id": "4140",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4206",
    "time": ""
   },
   {
@@ -4025,6 +4040,21 @@
    "time": "18:30～21:30"
   },
   {
+   "id": "nearly-equal-joy-sch-2765-2026-12-15",
+   "detail_id": "2765",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-15",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "SHOWROOM「火曜はじょ〜いドン！」",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
+   "time": "19:00～19:50"
+  },
+  {
    "id": "nearly-equal-joy-sch-4201-2026-12-15",
    "detail_id": "4201",
    "src": "nearly-equal-joy",
@@ -4041,21 +4071,6 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4201",
    "time": "15:00～19:00"
-  },
-  {
-   "id": "nearly-equal-joy-sch-2765-2026-12-15",
-   "detail_id": "2765",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-15",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "SHOWROOM「火曜はじょ〜いドン！」",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/2765",
-   "time": "19:00～19:50"
   },
   {
    "id": "nearly-equal-joy-sch-4217-2026-12-16",
@@ -4075,24 +4090,6 @@
    "time": "16:30〜17:30"
   },
   {
-   "id": "nearly-equal-joy-sch-4214-2026-12-17",
-   "detail_id": "4214",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-17",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4214",
-   "time": "22:00～23:30"
-  },
-  {
    "id": "nearly-equal-joy-sch-4208-2026-12-17",
    "detail_id": "4208",
    "src": "nearly-equal-joy",
@@ -4109,6 +4106,24 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4208",
    "time": "20:30～21:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4214-2026-12-17",
+   "detail_id": "4214",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-17",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4214",
+   "time": "22:00～23:30"
   },
   {
    "id": "nearly-equal-joy-sch-4238-2026-12-17",
@@ -4177,6 +4192,21 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4210",
    "time": "09:30～09:55"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4242-2026-12-19",
+   "detail_id": "4242",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ西日本「TGC北九州2026舞台裏 めっちゃいいネ！福岡・北九州」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4242",
+   "time": "13:00～14:00"
   },
   {
    "id": "nearly-equal-joy-sch-4121-2026-12-20",
