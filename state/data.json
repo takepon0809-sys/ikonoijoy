@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T08:18+09:00",
+ "updated_at": "2026-12-19T08:48+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -3760,21 +3760,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4169-2026-12-01",
-   "detail_id": "4169",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-01",
-   "category": "メディア",
-   "kind": "magazine",
-   "title": "「音楽ナタリー」※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4169",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-2763-2026-12-01",
    "detail_id": "2763",
    "src": "nearly-equal-joy",
@@ -3787,6 +3772,21 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/2763",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4169-2026-12-01",
+   "detail_id": "4169",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-01",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "「音楽ナタリー」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4169",
    "time": ""
   },
   {
@@ -3827,6 +3827,23 @@
    "time": ""
   },
   {
+   "id": "nearly-equal-joy-sch-4058-2026-12-05",
+   "detail_id": "4058",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-05",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+   "members": [
+    "市原愛弓"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4058",
+   "time": ""
+  },
+  {
    "id": "nearly-equal-joy-sch-4158-2026-12-05",
    "detail_id": "4158",
    "src": "nearly-equal-joy",
@@ -3843,23 +3860,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4158",
-   "time": ""
-  },
-  {
-   "id": "nearly-equal-joy-sch-4058-2026-12-05",
-   "detail_id": "4058",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-05",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
-   "members": [
-    "市原愛弓"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4058",
    "time": ""
   },
   {
@@ -3895,6 +3895,41 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4019",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4174-2026-12-07",
+   "detail_id": "4174",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
+   "members": [
+    "天野香乃愛",
+    "江角怜音"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4174",
+   "time": ""
+  },
+  {
+   "id": "nearly-equal-joy-sch-4002-2026-12-07",
+   "detail_id": "4002",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-07",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+   "members": [
+    "山野愛月"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
    "time": ""
   },
   {
@@ -3934,41 +3969,6 @@
    "time": ""
   },
   {
-   "id": "nearly-equal-joy-sch-4174-2026-12-07",
-   "detail_id": "4174",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-07",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
-   "members": [
-    "天野香乃愛",
-    "江角怜音"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4174",
-   "time": ""
-  },
-  {
-   "id": "nearly-equal-joy-sch-4002-2026-12-07",
-   "detail_id": "4002",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-07",
-   "category": "メディア",
-   "kind": "radio",
-   "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
-   "members": [
-    "山野愛月"
-   ],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4002",
-   "time": ""
-  },
-  {
    "id": "nearly-equal-joy-sch-2764-2026-12-08",
    "detail_id": "2764",
    "src": "nearly-equal-joy",
@@ -3981,21 +3981,6 @@
     "nearly-equal-joy"
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/2764",
-   "time": ""
-  },
-  {
-   "id": "nearly-equal-joy-sch-4140-2026-12-09",
-   "detail_id": "4140",
-   "src": "nearly-equal-joy",
-   "date": "2026-12-09",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-   "members": [],
-   "groups": [
-    "nearly-equal-joy"
-   ],
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
    "time": ""
   },
   {
@@ -4030,6 +4015,21 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4182",
    "time": "14:00〜16:50"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4140-2026-12-09",
+   "detail_id": "4140",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-09",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+   "members": [],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4140",
+   "time": ""
   },
   {
    "id": "nearly-equal-joy-sch-4206-2026-12-09",
@@ -4347,6 +4347,23 @@
    ],
    "url": "https://nearly-equal-joy.jp/schedule/detail/4242",
    "time": "13:00～14:00"
+  },
+  {
+   "id": "nearly-equal-joy-sch-4060-2026-12-19",
+   "detail_id": "4060",
+   "src": "nearly-equal-joy",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "radio",
+   "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+   "members": [
+    "市原愛弓"
+   ],
+   "groups": [
+    "nearly-equal-joy"
+   ],
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4060",
+   "time": "25:30～26:00"
   },
   {
    "id": "nearly-equal-joy-sch-4121-2026-12-20",
