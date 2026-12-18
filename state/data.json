@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:46+09:00",
+ "updated_at": "2026-12-18T17:16+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-18",
  "news": [
   {
+   "id": "equal-love-news-12572",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-18",
+   "title": "【出演情報】NHK「第77回NHK紅白歌合戦」に＝LOVEが初出場決定！！",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12572"
+  },
+  {
    "id": "equal-love-news-12574",
    "src": "equal-love",
    "source": "公式サイト",
@@ -971,19 +984,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12554"
-  },
-  {
-   "id": "equal-love-news-12552",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "ライブ/イベント",
-   "date": "2026-12-14",
-   "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に＝LOVEの出演が決定！",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12552"
   },
   {
    "id": "not-equal-me-news-8440",
@@ -2188,21 +2188,6 @@
    "time": "21:00〜21:54"
   },
   {
-   "id": "equal-love-sch-12523-2026-12-12",
-   "detail_id": "12523",
-   "src": "equal-love",
-   "date": "2026-12-12",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "NHK総合「Venue101」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12523",
-   "time": "23:00～23:30"
-  },
-  {
    "id": "equal-love-sch-12469-2026-12-12",
    "detail_id": "12469",
    "src": "equal-love",
@@ -2216,6 +2201,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12469",
    "time": "12:00〜"
+  },
+  {
+   "id": "equal-love-sch-12523-2026-12-12",
+   "detail_id": "12523",
+   "src": "equal-love",
+   "date": "2026-12-12",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "NHK総合「Venue101」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12523",
+   "time": "23:00～23:30"
   },
   {
    "id": "equal-love-sch-11193-2026-12-13",
@@ -2335,23 +2335,6 @@
    "time": "12:00〜"
   },
   {
-   "id": "equal-love-sch-12398-2026-12-19",
-   "detail_id": "12398",
-   "src": "equal-love",
-   "date": "2026-12-19",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "AT-X「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
-   "members": [
-    "野口衣織"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12398",
-   "time": "20:00～"
-  },
-  {
    "id": "equal-love-sch-12536-2026-12-19",
    "detail_id": "12536",
    "src": "equal-love",
@@ -2367,6 +2350,23 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12536",
    "time": "13:30〜15:00"
+  },
+  {
+   "id": "equal-love-sch-12398-2026-12-19",
+   "detail_id": "12398",
+   "src": "equal-love",
+   "date": "2026-12-19",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "AT-X「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
+   "members": [
+    "野口衣織"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12398",
+   "time": "20:00～"
   },
   {
    "id": "equal-love-sch-12555-2026-12-21",
@@ -2414,21 +2414,6 @@
    "time": ""
   },
   {
-   "id": "equal-love-sch-12282-2026-12-23",
-   "detail_id": "12282",
-   "src": "equal-love",
-   "date": "2026-12-23",
-   "category": "リリース",
-   "kind": "release",
-   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12282",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12531-2026-12-23",
    "detail_id": "12531",
    "src": "equal-love",
@@ -2445,6 +2430,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12531",
    "time": "19:00〜21:54"
+  },
+  {
+   "id": "equal-love-sch-12282-2026-12-23",
+   "detail_id": "12282",
+   "src": "equal-love",
+   "date": "2026-12-23",
+   "category": "リリース",
+   "kind": "release",
+   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12282",
+   "time": ""
   },
   {
    "id": "equal-love-sch-12562-2026-12-24",
@@ -2479,21 +2479,6 @@
    "time": "12:00〜"
   },
   {
-   "id": "equal-love-sch-12503-2026-12-25",
-   "detail_id": "12503",
-   "src": "equal-love",
-   "date": "2026-12-25",
-   "category": "メディア",
-   "kind": "tv",
-   "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12503",
-   "time": "16:30～23:10"
-  },
-  {
    "id": "equal-love-sch-12575-2026-12-25",
    "detail_id": "12575",
    "src": "equal-love",
@@ -2507,6 +2492,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12575",
    "time": "24:40～"
+  },
+  {
+   "id": "equal-love-sch-12503-2026-12-25",
+   "detail_id": "12503",
+   "src": "equal-love",
+   "date": "2026-12-25",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12503",
+   "time": "16:30～23:10"
   },
   {
    "id": "equal-love-sch-12529-2026-12-28",
@@ -2554,8 +2554,8 @@
    "time": "17:30～22:00"
   },
   {
-   "id": "equal-love-sch-12409-2026-12-31",
-   "detail_id": "12409",
+   "id": "equal-love-sch-12573-2026-12-31",
+   "detail_id": "12573",
    "src": "equal-love",
    "date": "2026-12-31",
    "category": "メディア",
@@ -2565,7 +2565,7 @@
    "groups": [
     "equal-love"
    ],
-   "url": "https://equal-love.jp/schedule/detail/12409",
+   "url": "https://equal-love.jp/schedule/detail/12573",
    "time": "19:20〜23:45"
   },
   {
