@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:48+09:00",
+ "updated_at": "2026-12-19T11:18+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,21 @@
  "profiles_date": "2026-12-19",
  "news": [
   {
+   "id": "equal-love-news-12512",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-19",
+   "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
+   "members": [
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12512"
+  },
+  {
    "id": "equal-love-news-12570",
    "src": "equal-love",
    "source": "公式サイト",
@@ -974,19 +989,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12533"
-  },
-  {
-   "id": "equal-love-news-12561",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-17",
-   "title": "【出演情報】日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12561"
   },
   {
    "id": "not-equal-me-news-8448",
@@ -2430,6 +2432,38 @@
    "time": ""
   },
   {
+   "id": "equal-love-sch-12513-2026-12-22",
+   "detail_id": "12513",
+   "src": "equal-love",
+   "date": "2026-12-22",
+   "category": "メディア",
+   "kind": "magazine",
+   "title": "光文社「FLASH」※瀧脇笙古",
+   "members": [
+    "瀧脇笙古"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12513",
+   "time": ""
+  },
+  {
+   "id": "equal-love-sch-12282-2026-12-23",
+   "detail_id": "12282",
+   "src": "equal-love",
+   "date": "2026-12-23",
+   "category": "リリース",
+   "kind": "release",
+   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12282",
+   "time": ""
+  },
+  {
    "id": "equal-love-sch-12531-2026-12-23",
    "detail_id": "12531",
    "src": "equal-love",
@@ -2448,21 +2482,6 @@
    "time": "19:00〜21:54"
   },
   {
-   "id": "equal-love-sch-12282-2026-12-23",
-   "detail_id": "12282",
-   "src": "equal-love",
-   "date": "2026-12-23",
-   "category": "リリース",
-   "kind": "release",
-   "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
-   "members": [],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/12282",
-   "time": ""
-  },
-  {
    "id": "equal-love-sch-12562-2026-12-24",
    "detail_id": "12562",
    "src": "equal-love",
@@ -2476,23 +2495,6 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12562",
    "time": "18:30～23:00"
-  },
-  {
-   "id": "equal-love-sch-10752-2026-12-25",
-   "detail_id": "10752",
-   "src": "equal-love",
-   "date": "2026-12-25",
-   "category": "メディア",
-   "kind": "stream",
-   "title": "Artistspoken「イマフレランチ」※大場花菜",
-   "members": [
-    "大場花菜"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/schedule/detail/10752",
-   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-12559-2026-12-25",
@@ -2538,6 +2540,23 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12575",
    "time": "24:40～"
+  },
+  {
+   "id": "equal-love-sch-10752-2026-12-25",
+   "detail_id": "10752",
+   "src": "equal-love",
+   "date": "2026-12-25",
+   "category": "メディア",
+   "kind": "stream",
+   "title": "Artistspoken「イマフレランチ」※大場花菜",
+   "members": [
+    "大場花菜"
+   ],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/10752",
+   "time": "12:00〜"
   },
   {
    "id": "equal-love-sch-12529-2026-12-28",
