@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T16:49+09:00",
+ "updated_at": "2026-12-19T17:19+09:00",
  "profiles": [
   {
    "name": "大谷映美里",
@@ -849,6 +849,19 @@
  "profiles_date": "2026-12-19",
  "news": [
   {
+   "id": "equal-love-news-12563",
+   "src": "equal-love",
+   "source": "公式サイト",
+   "category": "メディア",
+   "date": "2026-12-19",
+   "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/news/detail/12563"
+  },
+  {
    "id": "equal-love-news-12512",
    "src": "equal-love",
    "source": "公式サイト",
@@ -969,26 +982,6 @@
     "equal-love"
    ],
    "url": "https://equal-love.jp/news/detail/12569"
-  },
-  {
-   "id": "equal-love-news-12533",
-   "src": "equal-love",
-   "source": "公式サイト",
-   "category": "メディア",
-   "date": "2026-12-18",
-   "title": "【出演情報】ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
-   "members": [
-    "大谷映美里",
-    "齋藤樹愛羅",
-    "佐々木舞香",
-    "髙松瞳",
-    "野口衣織",
-    "山本杏奈"
-   ],
-   "groups": [
-    "equal-love"
-   ],
-   "url": "https://equal-love.jp/news/detail/12533"
   },
   {
    "id": "not-equal-me-news-8448",
@@ -2639,6 +2632,21 @@
    ],
    "url": "https://equal-love.jp/schedule/detail/12534",
    "time": "17:00〜21:00"
+  },
+  {
+   "id": "equal-love-sch-12564-2027-01-02",
+   "detail_id": "12564",
+   "src": "equal-love",
+   "date": "2027-01-02",
+   "category": "メディア",
+   "kind": "tv",
+   "title": "カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
+   "members": [],
+   "groups": [
+    "equal-love"
+   ],
+   "url": "https://equal-love.jp/schedule/detail/12564",
+   "time": "15:40〜18:25"
   },
   {
    "id": "equal-love-sch-12390-2027-01-10",
